@@ -790,6 +790,89 @@ body.red-alert .win.focused{border-color:#ff1e3c;box-shadow:0 0 54px rgba(255,30
   body.os #scanOverlay{opacity:.16}
 }
 /* DARK-SECTOR-V5-CSS:END */
+/* DARK-SECTOR-V6-CSS:START */
+/* ================= HACK THE EARTH (v6) ================= */
+.earth-wrap{position:relative;height:100%;min-height:420px;background:radial-gradient(ellipse at 50% 40%,#16040a 0%,#050208 55%,#000 100%);overflow:hidden;font-family:inherit}
+.earth-canvas{position:absolute;inset:0;cursor:crosshair;touch-action:none}
+.earth-canvas canvas{display:block}
+.earth-hud{position:absolute;inset:0;pointer-events:none;z-index:5}
+.earth-top{position:absolute;top:0;right:0;left:0;display:flex;align-items:center;gap:10px;padding:10px 14px;background:linear-gradient(180deg,rgba(0,0,0,.85),transparent);flex-wrap:wrap}
+.earth-title{font-size:22px;font-weight:900;letter-spacing:2px;color:#ff2e4d;text-shadow:0 0 14px rgba(255,46,77,.8),2px 0 #00e5ff,-2px 0 #ff2e4d;direction:ltr}
+.earth-sim{background:#ff2e4d;color:#fff;font-weight:800;font-size:12px;padding:2px 10px;border-radius:20px;box-shadow:0 0 12px rgba(255,46,77,.7)}
+.earth-stats{margin-inline-start:auto;display:flex;gap:14px;color:#ffd7dd;font-weight:800;font-size:14px;text-shadow:0 1px 4px #000}
+.earth-stats b{color:#ff5470;font-size:18px}
+.earth-threat{position:absolute;top:58px;right:14px;width:190px;color:#ffb3c0;font-size:12px;font-weight:800;text-shadow:0 1px 4px #000}
+.earth-threat .bar{height:10px;border:1px solid #ff2e4d;border-radius:6px;overflow:hidden;background:rgba(0,0,0,.6);margin-top:3px}
+.earth-threat .fill{height:100%;width:0;background:linear-gradient(90deg,#ffb300,#ff2e4d);transition:width .4s;box-shadow:0 0 10px #ff2e4d}
+.earth-coords{position:absolute;top:58px;left:14px;color:#9ff5e2;font-family:monospace;font-size:13px;font-weight:700;text-shadow:0 1px 4px #000;direction:ltr;text-align:left}
+.earth-regions{position:absolute;bottom:64px;right:0;left:0;display:flex;gap:6px;padding:6px 10px;overflow-x:auto;pointer-events:auto;scrollbar-width:thin}
+.earth-regions button{flex:0 0 auto;background:rgba(20,2,8,.85);color:#ffd7dd;border:1px solid rgba(255,46,77,.55);border-radius:20px;padding:6px 14px;font-weight:800;font-size:13px;cursor:pointer;font-family:inherit}
+.earth-regions button:hover,.earth-regions button.on{background:#ff2e4d;color:#fff;box-shadow:0 0 14px rgba(255,46,77,.8)}
+.earth-bottom{position:absolute;bottom:0;right:0;left:0;display:flex;align-items:center;gap:10px;padding:10px 14px;background:linear-gradient(0deg,rgba(0,0,0,.88),transparent);pointer-events:auto;flex-wrap:wrap}
+.earth-fire{background:linear-gradient(180deg,#ff5470,#c4002b);color:#fff;border:2px solid #ff8fa3;border-radius:14px;padding:12px 26px;font-size:18px;font-weight:900;cursor:pointer;font-family:inherit;box-shadow:0 0 22px rgba(255,46,77,.75);animation:earthPulse 1.6s infinite}
+.earth-fire:active{transform:scale(.96)}
+@keyframes earthPulse{0%,100%{box-shadow:0 0 14px rgba(255,46,77,.55)}50%{box-shadow:0 0 30px rgba(255,46,77,.95)}}
+.earth-btn{background:rgba(20,2,8,.85);color:#ffd7dd;border:1px solid rgba(255,46,77,.55);border-radius:10px;padding:9px 14px;font-weight:800;cursor:pointer;font-family:inherit;font-size:14px}
+.earth-btn:hover{background:rgba(255,46,77,.3)}
+.earth-log{margin-inline-start:auto;color:#ff9fb0;font-size:12.5px;font-weight:700;max-width:46%;text-align:left;text-shadow:0 1px 4px #000;direction:rtl}
+.earth-info{position:absolute;top:110px;right:14px;width:230px;background:rgba(10,0,4,.88);border:1px solid rgba(255,46,77,.6);border-radius:14px;padding:12px 14px;color:#ffe3e8;pointer-events:auto;box-shadow:0 0 24px rgba(255,46,77,.35);display:none}
+.earth-info.show{display:block}
+.earth-info h4{margin:0 0 6px;color:#ff5470;font-size:16px}
+.earth-info p{margin:3px 0;font-size:13px;line-height:1.6}
+.earth-marker-label{position:absolute;transform:translate(-50%,-130%);color:#fff;font-size:11.5px;font-weight:800;background:rgba(120,0,25,.75);border:1px solid rgba(255,120,150,.8);padding:1px 8px;border-radius:12px;pointer-events:none;white-space:nowrap;text-shadow:0 1px 3px #000;z-index:4}
+.earth-hackseq{position:absolute;inset:0;z-index:20;background:rgba(2,0,2,.96);display:flex;flex-direction:column;justify-content:center;padding:26px 34px;cursor:pointer}
+.earth-hackseq .hs-title{color:#ff2e4d;font-size:clamp(22px,4.5vw,40px);font-weight:900;letter-spacing:3px;direction:ltr;text-align:center;text-shadow:0 0 20px rgba(255,46,77,.9),3px 0 #00e5ff,-3px 0 #ff2e4d;margin-bottom:18px}
+.earth-hackseq .hs-lines{font-family:monospace;color:#39ff88;font-size:clamp(12px,1.8vw,16px);line-height:1.9;min-height:190px;text-shadow:0 0 8px rgba(57,255,136,.6)}
+.earth-hackseq .hs-lines .bad{color:#ff5470}
+.earth-hackseq .hs-bar{height:16px;border:2px solid #ff2e4d;border-radius:8px;overflow:hidden;margin-top:16px;background:#000}
+.earth-hackseq .hs-fill{height:100%;width:0;background:repeating-linear-gradient(45deg,#ff2e4d 0 14px,#8f001f 14px 28px);transition:width .25s}
+.earth-hackseq .hs-skip{text-align:center;color:#8a93a6;font-size:12.5px;margin-top:14px;font-weight:700}
+.earth-stamp{position:absolute;inset:0;display:none;align-items:center;justify-content:center;z-index:21;pointer-events:none}
+.earth-stamp span{border:5px solid #39ff88;color:#39ff88;font-size:clamp(26px,6vw,54px);font-weight:900;letter-spacing:4px;padding:10px 34px;border-radius:14px;transform:rotate(-9deg);background:rgba(0,20,8,.55);text-shadow:0 0 22px rgba(57,255,136,.9);box-shadow:0 0 34px rgba(57,255,136,.5);direction:ltr}
+.earth-stamp.show{display:flex}
+.earth-shake{animation:earthShake .32s}
+@keyframes earthShake{0%,100%{transform:translate(0,0)}25%{transform:translate(4px,-3px)}50%{transform:translate(-4px,3px)}75%{transform:translate(3px,2px)}}
+@media (max-width:640px){
+  .earth-title{font-size:16px}
+  .earth-stats{font-size:12px;gap:8px}.earth-stats b{font-size:15px}
+  .earth-threat{width:130px;top:92px}
+  .earth-coords{top:92px;font-size:11px}
+  .earth-info{top:150px;width:190px}
+  .earth-log{display:none}
+  .earth-fire{padding:11px 18px;font-size:16px}
+  .earth-hackseq{padding:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  .earth-fire{animation:none}
+  .earth-shake{animation:none}
+}
+
+/* real satellite map mode */
+.earth-map{position:absolute;inset:0;z-index:2;display:none;background:#04121f}
+.earth-map.show{display:block}
+.earth-map .leaflet-container{background:#04121f;font-family:inherit}
+.earth-map .leaflet-control-attribution{background:rgba(0,0,0,.65)!important;color:#9fb3c8!important;font-size:9.5px!important}
+.earth-map .leaflet-control-attribution a{color:#cfe3ff!important}
+.earth-map .leaflet-control-zoom a{background:rgba(20,2,8,.9)!important;color:#ffd7dd!important;border-color:rgba(255,46,77,.5)!important}
+.earth-map-badge{position:absolute;top:54px;left:50%;transform:translateX(-50%);z-index:6;display:none;background:rgba(0,30,20,.88);color:#9ff5c8;border:1px solid rgba(57,255,136,.6);border-radius:20px;padding:4px 16px;font-weight:800;font-size:13px;box-shadow:0 0 16px rgba(57,255,136,.35);white-space:nowrap}
+.earth-map-badge.show{display:block}
+.earth-places{position:absolute;bottom:108px;right:0;left:0;display:none;gap:6px;padding:6px 10px;overflow-x:auto;pointer-events:auto;z-index:6;scrollbar-width:thin}
+.earth-places.show{display:flex}
+.earth-places button{flex:0 0 auto;background:rgba(0,26,18,.88);color:#c8ffe0;border:1px solid rgba(57,255,136,.55);border-radius:20px;padding:6px 14px;font-weight:800;font-size:13px;cursor:pointer;font-family:inherit}
+.earth-places button:hover,.earth-places button.on{background:#0a7a44;color:#fff;box-shadow:0 0 14px rgba(57,255,136,.7)}
+.earth-beam-svg{position:absolute;inset:0;z-index:7;pointer-events:none}
+.earth-info .earth-real-btn{margin-top:8px;width:100%;background:linear-gradient(180deg,#0a7a44,#065c32);color:#fff;border:1px solid #39ff88;border-radius:10px;padding:8px;font-weight:900;cursor:pointer;font-family:inherit}
+@media (max-width:640px){.earth-places{bottom:118px}.earth-map-badge{top:88px;font-size:11.5px}}
+.win[data-app="earth"] .win-body{padding:0;overflow:hidden}
+@media (max-width:640px){
+  .win[data-app="earth"]{height:calc(100dvh - 56px)!important}
+  .earth-wrap{min-height:0}
+}
+@media (max-width:640px){
+  .earth-regions{bottom:126px}
+  .earth-places{bottom:170px}
+}
+/* DARK-SECTOR-V6-CSS:END */
 </style>
 </head>
 <body>
@@ -6630,6 +6713,754 @@ document.addEventListener('keydown',e=>{
 v5RecordAudit('v5-loaded',Object.keys(COMMANDS).length+' linux commands');
 })();
 /* DARK-SECTOR-V5-JS:END */
+/* DARK-SECTOR-V6-JS:START */
+/* ================= HACK THE EARTH (v6) — theatrical simulation ================= */
+(function(){
+'use strict';
+const earthReduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const EARTH_R=1.5;
+
+/* ---- simplified continent outlines [lng,lat] for procedural texture ---- */
+const LAND=[
+/* North America */[[-168,66],[-158,71],[-140,70],[-128,70],[-118,69],[-108,68],[-96,69],[-88,69],[-82,66],[-78,62],[-72,58],[-65,52],[-60,47],[-66,45],[-70,42],[-74,39],[-76,35],[-80,32],[-81,26],[-84,30],[-89,30],[-94,29],[-97,26],[-97,22],[-94,18],[-90,21],[-87,21],[-88,16],[-83,9],[-79,9],[-83,15],[-88,14],[-92,15],[-97,16],[-102,18],[-105,20],[-108,23],[-110,24],[-114,29],[-117,33],[-122,37],[-124,42],[-124,47],[-130,54],[-140,60],[-152,60],[-160,58],[-166,60]],
+/* Greenland */[[-46,60],[-40,63],[-32,68],[-22,70],[-20,76],[-28,82],[-45,83],[-58,80],[-56,74],[-54,68],[-52,62]],
+/* South America */[[-79,9],[-72,12],[-64,11],[-55,6],[-50,0],[-44,-3],[-35,-8],[-39,-14],[-40,-21],[-47,-25],[-52,-33],[-58,-39],[-63,-42],[-66,-48],[-69,-52],[-71,-55],[-74,-50],[-73,-42],[-72,-33],[-70,-24],[-70,-18],[-75,-15],[-79,-8],[-81,-4],[-80,2],[-77,5]],
+/* Africa */[[-6,35],[3,37],[10,37],[11,34],[20,32],[30,31],[33,28],[35,24],[38,21],[40,16],[43,12],[48,11],[51,12],[50,15],[44,11],[42,5],[40,-4],[39,-11],[37,-18],[35,-24],[32,-28],[27,-33],[20,-35],[17,-31],[15,-26],[13,-18],[12,-11],[13,-5],[9,0],[9,4],[4,6],[-3,5],[-8,5],[-13,8],[-16,13],[-17,16],[-16,21],[-15,26],[-10,31]],
+/* Madagascar */[[44,-13],[49,-14],[50,-18],[47,-23],[45,-25],[44,-21],[43,-17]],
+/* Europe */[[-9,37],[-9,43],[-2,44],[-1,46],[-5,48],[0,49],[3,51],[7,54],[8,56],[11,57],[18,56],[21,55],[24,58],[28,59],[30,60],[28,66],[32,70],[40,67],[45,68],[55,68],[66,69],[75,72],[85,73],[95,76],[105,77],[115,73],[128,72],[140,72],[152,70],[162,69],[172,66],[178,65],[170,61],[160,56],[156,51],[150,45],[142,42],[140,38],[136,35],[130,33],[126,35],[122,31],[120,26],[114,22],[109,19],[107,12],[104,8],[101,6],[99,9],[97,14],[94,17],[92,21],[89,22],[86,20],[80,15],[77,8],[74,13],[72,19],[68,23],[66,25],[61,25],[57,27],[52,26],[50,29],[48,30],[44,29],[43,12],[40,15],[38,21],[35,28],[34,31],[36,36],[30,36],[27,37],[23,36],[22,37],[19,40],[18,40],[16,38],[16,40],[13,44],[10,44],[7,44],[6,43],[3,43],[0,39],[-2,37]],
+/* SE Asia / Indonesia blobs */
+[[96,5],[103,1],[109,-1],[114,-2],[119,-2],[124,-3],[130,-3],[136,-4],[142,-5],[147,-7],[143,-8],[137,-7],[131,-7],[125,-8],[119,-8],[113,-7],[107,-7],[101,-4],[97,1]],
+[[100,8],[103,10],[106,9],[104,6],[101,6]],
+/* Australia */[[114,-22],[113,-26],[115,-33],[118,-35],[124,-33],[130,-32],[134,-33],[136,-35],[139,-37],[144,-38],[147,-38],[150,-37],[153,-31],[153,-26],[151,-22],[149,-19],[146,-15],[143,-11],[142,-14],[141,-18],[140,-21],[136,-15],[135,-12],[132,-11],[129,-14],[126,-14],[122,-17],[118,-20]],
+/* New Zealand */[[167,-45],[170,-43],[173,-41],[175,-38],[178,-37],[176,-40],[174,-42],[171,-44],[168,-46]],
+/* Japan */[[130,31],[133,34],[137,35],[140,37],[141,40],[142,43],[140,44],[139,39],[136,35],[132,33],[130,32]],
+/* UK */[[-5,50],[-2,51],[0,52],[1,53],[-1,55],[-3,57],[-5,58],[-7,57],[-6,54],[-4,52]],
+/* Iceland */[[-22,64],[-15,64],[-14,66],[-20,66],[-23,65]],
+/* Cuba/Caribbean */[[-85,23],[-79,22],[-74,20],[-77,21],[-83,22]],
+/* Antarctica */[[-180,-70],[180,-70],[180,-90],[-180,-90]],
+];
+function earthTexture(){
+  const W=1024,H=512,c=document.createElement('canvas');c.width=W;c.height=H;
+  const x=c.getContext('2d');
+  const ocean=x.createLinearGradient(0,0,0,H);
+  ocean.addColorStop(0,'#0a2e4a');ocean.addColorStop(.5,'#0b4a6e');ocean.addColorStop(1,'#0a2e4a');
+  x.fillStyle=ocean;x.fillRect(0,0,W,H);
+  const px=lng=>(lng+180)/360*W, py=lat=>(90-lat)/180*H;
+  LAND.forEach(poly=>{
+    x.beginPath();
+    poly.forEach(([lng,lat],i)=>i?x.lineTo(px(lng),py(lat)):x.moveTo(px(lng),py(lat)));
+    x.closePath();
+    x.fillStyle='#1d7a4a';x.fill();
+    x.strokeStyle='rgba(57,255,136,.85)';x.lineWidth=1.6;x.stroke();
+  });
+  /* ice caps */
+  x.fillStyle='rgba(230,245,255,.9)';x.fillRect(0,0,W,py(78));x.fillRect(0,py(-72),W,H-py(-72));
+  /* graticule */
+  x.strokeStyle='rgba(120,220,255,.13)';x.lineWidth=1;
+  for(let lng=-150;lng<180;lng+=30){x.beginPath();x.moveTo(px(lng),0);x.lineTo(px(lng),H);x.stroke();}
+  for(let lat=-60;lat<90;lat+=30){x.beginPath();x.moveTo(0,py(lat));x.lineTo(W,py(lat));x.stroke();}
+  const tex=new THREE.CanvasTexture(c);
+  return tex;
+}
+function latLngToVec(lat,lng,r){
+  const phi=(90-lat)*Math.PI/180, theta=(lng+180)*Math.PI/180;
+  return new THREE.Vector3(-r*Math.sin(phi)*Math.cos(theta),r*Math.cos(phi),r*Math.sin(phi)*Math.sin(theta));
+}
+function vecToLatLng(v){
+  const r=v.length();
+  const lat=90-Math.acos(Math.max(-1,Math.min(1,v.y/r)))*180/Math.PI;
+  let lng=Math.atan2(v.z,-v.x)*180/Math.PI-180;
+  if(lng<-180)lng+=360;
+  return{lat,lng};
+}
+
+const EARTH_NODES=[
+  {name:'🎙️ شفوي',lat:30.05,lng:31.25,near:'مصر والشرق الأوسط'},
+  {name:'🛡️ ضمير',lat:28.5,lng:33.5,near:'مصر والشرق الأوسط'},
+  {name:'💬 Chatly',lat:25.2,lng:55.3,near:'مصر والشرق الأوسط'},
+  {name:'🌿 روضة القرآن',lat:21.4,lng:39.8,near:'مصر والشرق الأوسط'},
+  {name:'🏝️ معركة الجزيرة',lat:35.7,lng:139.7,near:'آسيا'},
+  {name:'🗼 الشوكيس',lat:51.5,lng:-0.12,near:'أوروبا'},
+];
+const EARTH_REGIONS=[
+  {name:'🇪🇬 مصر والشرق الأوسط',lat:27,lng:32,dist:3.1,mapZoom:5,info:'قلب العمليات — 4 من عقدنا هنا (شفوي، ضمير، Chatly، روضة القرآن).'},
+  {name:'🌍 أفريقيا',lat:4,lng:20,dist:3.6,mapZoom:4,info:'قارة كاملة تحت المراقبة — أقرب عقدة: شفوي في مصر.'},
+  {name:'🏰 أوروبا',lat:50,lng:15,dist:3.3,mapZoom:5,info:'عقدة الشوكيس نشطة من لندن — بوابة العرض الرسمية.'},
+  {name:'🗽 أمريكا الشمالية',lat:40,lng:-100,dist:3.6,mapZoom:4,info:'لا عقد محلية — مراقبة بالأقمار الصناعية فقط.'},
+  {name:'🌴 أمريكا الجنوبية',lat:-15,lng:-60,dist:3.6,mapZoom:4,info:'منطقة هادئة — تغطية قمرية كاملة.'},
+  {name:'🐉 آسيا',lat:34,lng:104,dist:3.6,mapZoom:4,info:'عقدة معركة الجزيرة نشطة من طوكيو.'},
+  {name:'🦘 أوقيانوسيا',lat:-25,lng:135,dist:3.6,mapZoom:4,info:'أبعد قطاع عن القاعدة — الليزر يصله برضه.'},
+  {name:'🧊 القطب الشمالي',lat:78,lng:0,dist:3.4,mapZoom:3,info:'قمة الكوكب — لا شيء يختبئ تحت الجليد.'},
+];
+
+APPS.earth={icon:'🌍',name:'HACK THE EARTH',w:1100,h:740};
+let earthState=null;
+
+function buildEarth(body){
+  body.innerHTML=`
+  <div class="earth-wrap" id="earthWrap">
+    <div class="earth-canvas" id="earthCanvas"></div>
+    <div class="earth-map" id="earthMap"></div>
+    <div class="earth-map-badge" id="earthMapBadge">🛰️ صور أقمار صناعية حقيقية (خرائط عامة)</div>
+    <div id="earthLabels"></div>
+    <div class="earth-hud">
+      <div class="earth-top">
+        <span class="earth-title">🌍 HACK THE EARTH</span>
+        <span class="earth-sim">محاكاة</span>
+        <div class="earth-stats">
+          <span>🔴 ضربات الليزر <b id="earthStrikes">0</b></span>
+          <span>⚡ كومبو <b id="earthCombo">×0</b></span>
+        </div>
+      </div>
+      <div class="earth-threat">🚨 مستوى التهديد <span id="earthThreatLbl">منخفض</span>
+        <div class="bar"><div class="fill" id="earthThreatFill"></div></div>
+      </div>
+      <div class="earth-coords" id="earthCoords">LAT -- · LNG --</div>
+      <div class="earth-info" id="earthInfo"></div>
+      <div class="earth-places" id="earthPlaces"></div>
+      <div class="earth-regions" id="earthRegions"></div>
+      <div class="earth-bottom">
+        <button type="button" class="earth-fire" id="earthFire">🔴 أطلق الليزر</button>
+        <button type="button" class="earth-btn" id="earthZoomIn" title="تقريب">＋ زوم</button>
+        <button type="button" class="earth-btn" id="earthZoomOut" title="إبعاد">－</button>
+        <button type="button" class="earth-btn" id="earthMapToggle">🛰️ عرض حقيقي</button>
+        <button type="button" class="earth-btn" id="earthReset">🌍 رجوع للكوكب</button>
+        <div class="earth-log" id="earthLog">اسحب للتدوير · عجلة الماوس للزوم · اضغط على الكوكب لإطلاق الليزر</div>
+      </div>
+    </div>
+    <div class="earth-stamp" id="earthStamp"><span>ACCESS GRANTED</span></div>
+    <div class="earth-hackseq" id="earthHackSeq" role="button" aria-label="تخطي تسلسل الاختراق">
+      <div class="hs-title">☠ HACKING THE EARTH ☠</div>
+      <div class="hs-lines" id="earthHsLines"></div>
+      <div class="hs-bar"><div class="hs-fill" id="earthHsFill"></div></div>
+      <div class="hs-skip">اضغط في أي مكان للتخطي ⏩</div>
+    </div>
+  </div>`;
+  const wrap=body.querySelector('#earthWrap');
+  const st=earthState={
+    wrap,body,strikes:0,combo:0,lastStrike:0,raf:0,dead:false,
+    az:2.13,pol:1.1,dist:4.4,tAz:2.13,tPol:1.1,tDist:4.4,
+    autoRotate:!earthReduced,lastInteract:0,beams:[],rings:[],sats:[],
+    seqDone:false,seqTimers:[],labels:[],mode:'globe',map:null,mapMarker:null,mapSize:'',
+  };
+  runHackSequence(st);
+  initEarthScene(st);
+  /* region buttons */
+  const regBox=body.querySelector('#earthRegions');
+  EARTH_REGIONS.forEach(r=>{
+    const b=document.createElement('button');b.type='button';b.textContent=r.name;
+    b.addEventListener('click',()=>flyToRegion(st,r,b));
+    regBox.appendChild(b);
+  });
+  body.querySelector('#earthFire').addEventListener('click',()=>st.mode==='map'?fireLaserMap(st):fireLaser(st));
+  body.querySelector('#earthMapToggle').addEventListener('click',()=>toggleEarthMap(st));
+  buildEarthPlaces(st);
+  body.querySelector('#earthZoomIn').addEventListener('click',()=>{st.tDist=Math.max(2.05,st.tDist*.78);st.lastInteract=Date.now();});
+  body.querySelector('#earthZoomOut').addEventListener('click',()=>{st.tDist=Math.min(7,st.tDist*1.28);st.lastInteract=Date.now();});
+  body.querySelector('#earthReset').addEventListener('click',()=>resetEarthView(st));
+  return st;
+}
+
+function earthLog(st,msg){const el=st.body.querySelector('#earthLog');if(el)el.textContent=msg;}
+function updateEarthHud(st){
+  st.body.querySelector('#earthStrikes').textContent=st.strikes;
+  st.body.querySelector('#earthCombo').textContent='×'+st.combo;
+  const threat=Math.min(100,st.strikes*4+st.combo*3);
+  st.body.querySelector('#earthThreatFill').style.width=threat+'%';
+  st.body.querySelector('#earthThreatLbl').textContent=
+    threat>=80?'☠ أقصى تهديد':threat>=55?'🔴 عالي جداً':threat>=30?'🟠 عالي':threat>=12?'🟡 متوسط':'منخفض';
+}
+
+function runHackSequence(st){
+  const seq=st.body.querySelector('#earthHackSeq');
+  const linesEl=st.body.querySelector('#earthHsLines');
+  const fill=st.body.querySelector('#earthHsFill');
+  const lines=[
+    ['[*] جاري الاتصال بالأقمار الصناعية… 6 أقمار في المدار',0],
+    ['[*] اختراق شبكة الرصد العالمية…',0],
+    ['[!] تم رصد جدار ناري — جاري تجاوزه',1],
+    ['[*] فك تشفير إحداثيات الكوكب…',0],
+    ['[*] شحن مدافع الليزر المدارية 🔴',0],
+    ['[+] تمت السيطرة على أنظمة الرصد — الكوكب كله تحت عينك',0],
+  ];
+  let i=0,done=false;
+  const finish=()=>{
+    if(done)return;done=true;st.seqDone=true;
+    st.seqTimers.forEach(clearTimeout);
+    const stamp=st.body.querySelector('#earthStamp');
+    stamp.classList.add('show');
+    beep(660,.09,'square',.04);setTimeout(()=>beep(990,.12,'square',.04),110);
+    setTimeout(()=>{stamp.classList.remove('show');seq.style.display='none';
+      earthLog(st,'☠ تم الاختراق — الكوكب تحت سيطرتك يا مشغّل. اضغط عليه وأطلق الليزر!');},earthReduced?250:750);
+  };
+  seq.addEventListener('click',finish);
+  if(earthReduced){lines.forEach(([t,bad])=>{const d=document.createElement('div');if(bad)d.className='bad';d.textContent=t;linesEl.appendChild(d);});
+    fill.style.width='100%';st.seqTimers.push(setTimeout(finish,350));return;}
+  const step=()=>{
+    if(done||st.dead)return;
+    if(i<lines.length){
+      const [t,bad]=lines[i];const d=document.createElement('div');
+      if(bad)d.className='bad';d.textContent=t;linesEl.appendChild(d);
+      fill.style.width=Math.round((i+1)/lines.length*100)+'%';
+      beep(520+i*90,.05,'square',.025);
+      i++;st.seqTimers.push(setTimeout(step,420));
+    }else st.seqTimers.push(setTimeout(finish,350));
+  };
+  step();
+}
+
+function initEarthScene(st){
+  const box=st.body.querySelector('#earthCanvas');
+  if(typeof THREE==='undefined'){
+    box.innerHTML='<p style="padding:140px 20px;text-align:center;color:#ff9fb0;font-weight:800">تعذر تحميل محرك الرسوميات ثلاثية الأبعاد — اتأكد من النت وافتح القسم تاني.</p>';
+    st.noThree=true;return;
+  }
+  const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
+  renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));
+  box.appendChild(renderer.domElement);
+  const scene=new THREE.Scene();
+  const cam=new THREE.PerspectiveCamera(45,1,.1,100);
+  scene.add(new THREE.AmbientLight(0xffffff,.95));
+  const sun=new THREE.DirectionalLight(0xffffff,.7);sun.position.set(5,3,4);scene.add(sun);
+
+  /* stars */
+  const starPts=[];
+  for(let i=0;i<900;i++){
+    const v=new THREE.Vector3(Math.random()*2-1,Math.random()*2-1,Math.random()*2-1);
+    if(v.lengthSq()>1||v.lengthSq()<.05){i--;continue;}
+    v.normalize().multiplyScalar(16+Math.random()*10);
+    starPts.push(v.x,v.y,v.z);
+  }
+  const starGeo=new THREE.BufferGeometry();
+  starGeo.setAttribute('position',new THREE.Float32BufferAttribute(starPts,3));
+  scene.add(new THREE.Points(starGeo,new THREE.PointsMaterial({color:0xcfe8ff,size:.05,transparent:true,opacity:.85})));
+
+  const globe=new THREE.Group();scene.add(globe);
+  const earthMesh=new THREE.Mesh(new THREE.SphereGeometry(EARTH_R,64,48),
+    new THREE.MeshPhongMaterial({map:earthTexture(),shininess:18,specular:new THREE.Color(0x224455)}));
+  globe.add(earthMesh);
+  st.earthMesh=earthMesh;
+  /* atmosphere fresnel */
+  const atmo=new THREE.Mesh(new THREE.SphereGeometry(EARTH_R*1.14,48,48),new THREE.ShaderMaterial({
+    vertexShader:'varying vec3 vN;void main(){vN=normalize(normalMatrix*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}',
+    fragmentShader:'varying vec3 vN;void main(){float i=pow(0.72-dot(vN,vec3(0.0,0.0,1.0)),2.4);gl_FragColor=vec4(0.15,0.55,1.0,1.0)*i*1.15;}',
+    blending:THREE.AdditiveBlending,side:THREE.BackSide,transparent:true,depthWrite:false}));
+  scene.add(atmo);
+  /* red threat ring around equator */
+  const ring=new THREE.Mesh(new THREE.TorusGeometry(EARTH_R*1.28,.006,8,160),
+    new THREE.MeshBasicMaterial({color:0xff2e4d,transparent:true,opacity:.55}));
+  ring.rotation.x=Math.PI/2.25;scene.add(ring);st.threatRing=ring;
+
+  /* node markers + HTML labels */
+  const labelBox=st.body.querySelector('#earthLabels');
+  EARTH_NODES.forEach(n=>{
+    const pos=latLngToVec(n.lat,n.lng,EARTH_R*1.012);
+    const mk=new THREE.Mesh(new THREE.SphereGeometry(.032,14,14),
+      new THREE.MeshBasicMaterial({color:0xff2e4d}));
+    mk.position.copy(pos);globe.add(mk);
+    const halo=new THREE.Mesh(new THREE.RingGeometry(.045,.062,28),
+      new THREE.MeshBasicMaterial({color:0xff5470,transparent:true,opacity:.8,side:THREE.DoubleSide}));
+    halo.position.copy(pos.clone().multiplyScalar(1.004));
+    halo.lookAt(pos.clone().multiplyScalar(2));globe.add(halo);
+    const lab=document.createElement('div');lab.className='earth-marker-label';
+    lab.textContent=n.name;labelBox.appendChild(lab);
+    st.labels.push({el:lab,pos});
+  });
+
+  /* satellites with orbit trails */
+  const satCols=[0xffd166,0x9ff5e2,0xff8fa3];
+  for(let i=0;i<3;i++){
+    const orbit=new THREE.Group();
+    orbit.rotation.set(.5+i*.55,i*2.1,.3*i);
+    scene.add(orbit);
+    const trail=new THREE.Mesh(new THREE.TorusGeometry(2.15,.004,6,140),
+      new THREE.MeshBasicMaterial({color:satCols[i],transparent:true,opacity:.35}));
+    trail.rotation.x=Math.PI/2;orbit.add(trail);
+    const sat=new THREE.Group();
+    const bus=new THREE.Mesh(new THREE.BoxGeometry(.09,.09,.13),
+      new THREE.MeshBasicMaterial({color:0xdfe9f5}));
+    const panelGeo=new THREE.BoxGeometry(.3,.012,.1);
+    const panelMat=new THREE.MeshBasicMaterial({color:0x2456c8});
+    const p1=new THREE.Mesh(panelGeo,panelMat);p1.position.x=.2;
+    const p2=new THREE.Mesh(panelGeo,panelMat);p2.position.x=-.2;
+    const eye=new THREE.Mesh(new THREE.SphereGeometry(.028,10,10),
+      new THREE.MeshBasicMaterial({color:0xff2e4d}));
+    eye.position.y=-.07;
+    sat.add(bus,p1,p2,eye);orbit.add(sat);
+    st.sats.push({orbit,sat,angle:i*2.2,speed:.35+i*.13,radius:2.15});
+  }
+
+  Object.assign(st,{renderer,scene,cam,globe,box});
+  bindEarthPointer(st);
+  resizeEarth(st);
+  addEventListener('resize',st._onResize=()=>resizeEarth(st));
+  earthLoop(st);
+}
+function resizeEarth(st){
+  if(!st.renderer||st.dead)return;
+  const w=st.box.clientWidth||800,h=st.box.clientHeight||520;
+  st.renderer.setSize(w,h);st.cam.aspect=w/h;st.cam.updateProjectionMatrix();
+}
+function earthCamPos(st){
+  const sp=Math.sin(st.pol);
+  return new THREE.Vector3(st.dist*sp*Math.sin(st.az),st.dist*Math.cos(st.pol),st.dist*sp*Math.cos(st.az));
+}
+function earthLoop(st){
+  if(st.dead)return;
+  st.raf=requestAnimationFrame(()=>earthLoop(st));
+  const win=wins.get('earth');
+  if(!win||win.min||document.hidden)return; /* paused */
+  if(st.mode==='map'){
+    if(st.map){
+      const key=st.box.clientWidth+'x'+st.box.clientHeight;
+      if(key!==st.mapSize){st.mapSize=key;st.map.invalidateSize();}
+    }
+    return;
+  }
+  const now=performance.now()/1000;
+  const dt=Math.min(.1,now-(st._lastFrame||now));st._lastFrame=now;
+  if(st.autoRotate&&Date.now()-st.lastInteract>3500)st.tAz+=dt*.1;
+  const k=earthReduced?1:1-Math.exp(-dt*5.5);
+  st.az+=(st.tAz-st.az)*k;st.pol+=(st.tPol-st.pol)*k;st.dist+=(st.tDist-st.dist)*k;
+  st.cam.position.copy(earthCamPos(st));st.cam.lookAt(0,0,0);
+  st.sats.forEach(s=>{
+    s.angle+=s.speed*.016;
+    s.sat.position.set(Math.cos(s.angle)*s.radius,0,Math.sin(s.angle)*s.radius);
+    s.sat.lookAt(0,0,0);
+  });
+  if(st.threatRing)st.threatRing.rotation.z=now*.15;
+  /* beams + rings fade */
+  const tNow=Date.now();
+  st.beams=st.beams.filter(b=>{
+    const age=(tNow-b.born)/650;
+    if(age>=1){st.scene.remove(b.group);return false;}
+    const o=age<.18?age/.18:1-(age-.18)/.82;
+    b.mats.forEach(m=>m.opacity=o*(m.userData.base||1));
+    return true;
+  });
+  st.rings=st.rings.filter(r=>{
+    const age=(tNow-r.born)/900;
+    if(age>=1){st.scene.remove(r.mesh);return false;}
+    const s=1+age*3.2;r.mesh.scale.set(s,s,s);
+    r.mesh.material.opacity=.9*(1-age);
+    return true;
+  });
+  /* project labels */
+  const w=st.box.clientWidth,h=st.box.clientHeight;
+  const camDir=st.cam.position.clone().normalize();
+  st.labels.forEach(({el,pos})=>{
+    const facing=pos.clone().normalize().dot(camDir);
+    if(facing<.22){el.style.display='none';return;}
+    const v=pos.clone().project(st.cam);
+    el.style.display='block';
+    el.style.left=((v.x*.5+.5)*w)+'px';
+    el.style.top=((-v.y*.5+.5)*h)+'px';
+  });
+  st.renderer.render(st.scene,st.cam);
+}
+
+function flyToRegion(st,r,btn){
+  if(st.mode==='map'&&st.map){
+    st.map.flyTo([r.lat,r.lng],r.mapZoom||4,{duration:1.6});
+    st.body.querySelectorAll('#earthRegions button').forEach(b=>b.classList.toggle('on',b===btn));
+    showRegionInfo(st,r);
+    earthLog(st,'🛰️ الخريطة الحقيقية بتطير إلى '+r.name+'…');
+    return;
+  }
+  const v=latLngToVec(r.lat,r.lng,1);
+  st.tAz=Math.atan2(v.x,v.z);
+  st.tPol=Math.acos(Math.max(-1,Math.min(1,v.y)));
+  st.tPol=Math.max(.18,Math.min(Math.PI-.18,st.tPol));
+  st.tDist=r.dist;st.lastInteract=Date.now();
+  st.body.querySelectorAll('#earthRegions button').forEach(b=>b.classList.toggle('on',b===btn));
+  showRegionInfo(st,r);
+  earthLog(st,'🛰️ جاري الطيران إلى '+r.name+'…');
+  beep(740,.07,'sine',.03);
+}
+function resetEarthView(st){
+  if(st.mode==='map')toggleEarthMap(st,false);
+  st.tDist=4.4;st.tPol=1.15;st.lastInteract=Date.now();
+  st.body.querySelector('#earthInfo').classList.remove('show');
+  st.body.querySelectorAll('#earthRegions button').forEach(b=>b.classList.remove('on'));
+  earthLog(st,'🌍 رجعنا لعرض الكوكب الكامل.');
+}
+
+function fireLaser(st,targetVec){
+  if(st.noThree||!st.scene)return;
+  let target=targetVec;
+  if(!target){
+    const n=EARTH_NODES[Math.floor(Math.random()*EARTH_NODES.length)];
+    target=latLngToVec(n.lat+(Math.random()*8-4),n.lng+(Math.random()*8-4),EARTH_R*1.005);
+    earthLog(st,'🔴 ضربة ليزر مدارية قرب '+n.name+' — إصابة مؤكدة (محاكاة)');
+  }
+  /* nearest satellite as source */
+  let src=null,best=1e9;
+  st.sats.forEach(s=>{
+    const p=new THREE.Vector3();s.sat.getWorldPosition(p);
+    const d=p.distanceTo(target);if(d<best){best=d;src=p;}
+  });
+  if(!src)src=new THREE.Vector3(0,2.4,1.6);
+  const group=new THREE.Group();const mats=[];
+  const dir=target.clone().sub(src),len=dir.length();
+  const mkBeam=(radius,color,opacity)=>{
+    const mat=new THREE.MeshBasicMaterial({color,transparent:true,opacity,
+      blending:THREE.AdditiveBlending,depthWrite:false});
+    const mesh=new THREE.Mesh(new THREE.CylinderGeometry(radius,radius,len,10,1,true),mat);
+    mesh.position.copy(src.clone().add(target).multiplyScalar(.5));
+    mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),dir.clone().normalize());
+    group.add(mesh);mats.push(mat);return opacity;
+  };
+  const bases=[mkBeam(.035,0xff2e4d,.5),mkBeam(.014,0xff8fa3,.95),mkBeam(.006,0xffffff,1)];
+  mats.forEach((m,i)=>m.userData={});
+  st.scene.add(group);
+  mats.forEach((m,i)=>{m.userData.base=bases[i];m.opacity=bases[i];});
+  st.beams.push({group,mats,born:Date.now()});
+  /* impact glow + ripple ring */
+  const glow=new THREE.Mesh(new THREE.SphereGeometry(.07,16,16),
+    new THREE.MeshBasicMaterial({color:0xffd166,transparent:true,opacity:.95,
+      blending:THREE.AdditiveBlending,depthWrite:false}));
+  glow.position.copy(target);st.scene.add(glow);
+  st.rings.push({mesh:glow,born:Date.now()});
+  const ringMesh=new THREE.Mesh(new THREE.RingGeometry(.05,.085,36),
+    new THREE.MeshBasicMaterial({color:0xff2e4d,transparent:true,opacity:.9,
+      side:THREE.DoubleSide,blending:THREE.AdditiveBlending,depthWrite:false}));
+  ringMesh.position.copy(target.clone().multiplyScalar(1.006));
+  ringMesh.lookAt(target.clone().multiplyScalar(2));
+  st.scene.add(ringMesh);
+  st.rings.push({mesh:ringMesh,born:Date.now()});
+  /* scoring / combo / threat */
+  const now=Date.now();
+  st.combo=(now-st.lastStrike<4000)?st.combo+1:1;
+  st.lastStrike=now;st.strikes++;
+  updateEarthHud(st);
+  const ll=vecToLatLng(target);
+  st.body.querySelector('#earthCoords').textContent=
+    'LAT '+ll.lat.toFixed(2)+'° · LNG '+ll.lng.toFixed(2)+'° · HIT 🔴';
+  if(targetVec)earthLog(st,'🔴 إصابة مباشرة عند '+ll.lat.toFixed(1)+'°, '+ll.lng.toFixed(1)+'° — كومبو ×'+st.combo+' (محاكاة)');
+  if(!earthReduced){st.wrap.classList.remove('earth-shake');void st.wrap.offsetWidth;st.wrap.classList.add('earth-shake');}
+  beep(1500,.07,'sawtooth',.035);setTimeout(()=>beep(320,.12,'sawtooth',.03),60);
+  if(typeof v5RecordAudit==='function')v5RecordAudit('earth-laser','strike '+st.strikes+' combo '+st.combo);
+  return target;
+}
+
+function bindEarthPointer(st){
+  const el=st.renderer.domElement;
+  const ray=new THREE.Raycaster();
+  let dragging=false,moved=0,lastX=0,lastY=0,pinchDist=0;
+  const pointers=new Map();
+  const pick=e=>{
+    const r=el.getBoundingClientRect();
+    const mouse=new THREE.Vector2(((e.clientX-r.left)/r.width)*2-1,-((e.clientY-r.top)/r.height)*2+1);
+    ray.setFromCamera(mouse,st.cam);
+    const hit=ray.intersectObject(st.earthMesh);
+    return hit.length?hit[0].point:null;
+  };
+  el.addEventListener('pointerdown',e=>{
+    pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    dragging=true;moved=0;lastX=e.clientX;lastY=e.clientY;
+    el.setPointerCapture(e.pointerId);st.lastInteract=Date.now();
+  });
+  el.addEventListener('pointermove',e=>{
+    if(pointers.has(e.pointerId))pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(pointers.size===2){
+      const [a,b]=[...pointers.values()];
+      const d=Math.hypot(a.x-b.x,a.y-b.y);
+      if(pinchDist)st.tDist=Math.max(2.05,Math.min(7,st.tDist*pinchDist/d));
+      pinchDist=d;moved+=10;st.lastInteract=Date.now();return;
+    }
+    if(dragging){
+      const dx=e.clientX-lastX,dy=e.clientY-lastY;
+      moved+=Math.abs(dx)+Math.abs(dy);
+      st.tAz-=dx*.005;
+      st.tPol=Math.max(.15,Math.min(Math.PI-.15,st.tPol-dy*.005));
+      lastX=e.clientX;lastY=e.clientY;st.lastInteract=Date.now();
+    }else{
+      const p=pick(e);
+      if(p){const ll=vecToLatLng(p);
+        st.body.querySelector('#earthCoords').textContent='LAT '+ll.lat.toFixed(2)+'° · LNG '+ll.lng.toFixed(2)+'°';}
+    }
+  });
+  const up=e=>{
+    pointers.delete(e.pointerId);pinchDist=0;
+    if(dragging&&moved<6&&st.seqDone){
+      const p=pick(e);
+      if(p)fireLaser(st,p);
+    }
+    dragging=false;
+  };
+  el.addEventListener('pointerup',up);
+  el.addEventListener('pointercancel',up);
+  el.addEventListener('wheel',e=>{
+    e.preventDefault();
+    st.tDist=Math.max(2.05,Math.min(7,st.tDist*(e.deltaY>0?1.12:.89)));
+    st.lastInteract=Date.now();
+  },{passive:false});
+}
+
+function openEarth(){
+  closeMenus();
+  const existing=wins.get('earth');
+  if(existing){
+    if(existing.min){existing.min=false;existing.el.classList.remove('minimized');}
+    focusWin('earth');afterWinShown('earth');resizeEarth(earthState);return existing;
+  }
+  const w=createWin('earth',APPS.earth.name,APPS.earth.icon,{
+    w:APPS.earth.w,h:APPS.earth.h,
+    onClose:()=>{
+      if(earthState){
+        earthState.dead=true;cancelAnimationFrame(earthState.raf);
+        earthState.seqTimers.forEach(clearTimeout);
+        if(earthState._onResize)removeEventListener('resize',earthState._onResize);
+        if(earthState.renderer)earthState.renderer.dispose();
+        earthState=null;
+      }
+    }});
+  buildEarth(w.body);
+  afterWinShown('earth');
+  setTimeout(()=>earthState&&resizeEarth(earthState),60);
+  return w;
+}
+const v6OrigOpenApp=openApp;
+openApp=function(id){
+  if(id!=='earth')return v6OrigOpenApp(id);
+  return openEarth();
+};
+window.__osOpenApp=openApp;
+window.__earthFire=()=>earthState?fireLaser(earthState):null;
+window.__earthState=()=>earthState?{strikes:earthState.strikes,combo:earthState.combo,
+  dist:earthState.dist,tDist:earthState.tDist,seqDone:earthState.seqDone,noThree:!!earthState.noThree}:null;
+window.__earthFly=i=>{if(earthState&&EARTH_REGIONS[i])flyToRegion(earthState,EARTH_REGIONS[i],null);};
+window.__earthReset=()=>earthState&&resetEarthView(earthState);
+window.__earthToggleMap=()=>earthState?toggleEarthMap(earthState):null;
+window.__earthPlace=i=>{if(earthState&&EARTH_PLACES[i])flyToPlace(earthState,EARTH_PLACES[i],null);};
+window.__earthMapState=()=>earthState?{mode:earthState.mode,leaflet:typeof L!=='undefined',
+  center:earthState.map?earthState.map.getCenter():null,
+  zoom:earthState.map?earthState.map.getZoom():null,
+  tileUrl:earthState.tileLayer?earthState.tileLayer._url:null}:null;
+
+
+/* ---------- real satellite map (Leaflet + Esri World Imagery, public tiles) ---------- */
+const EARTH_PLACES=[
+  {name:'🏙️ القاهرة',lat:30.0444,lng:31.2357,zoom:12},
+  {name:'🔺 الأهرامات',lat:29.9792,lng:31.1342,zoom:15},
+  {name:'🌆 الرياض',lat:24.7136,lng:46.6753,zoom:12},
+  {name:'🕋 مكة المكرمة',lat:21.4225,lng:39.8262,zoom:15},
+  {name:'🏗️ دبي',lat:25.2048,lng:55.2708,zoom:12},
+  {name:'🗼 باريس — برج إيفل',lat:48.8584,lng:2.2945,zoom:16},
+  {name:'🗽 نيويورك',lat:40.7128,lng:-74.0060,zoom:12},
+  {name:'🎡 لندن',lat:51.5074,lng:-0.1278,zoom:12},
+  {name:'🌸 طوكيو',lat:35.6762,lng:139.6503,zoom:12},
+  {name:'🐉 سور الصين العظيم',lat:40.4319,lng:116.5704,zoom:14},
+];
+function showRegionInfo(st,r){
+  const info=st.body.querySelector('#earthInfo');
+  const nodesHere=EARTH_NODES.filter(n=>r.name.includes(n.near.split(' ')[0])||n.near===r.name.replace(/^\S+\s/,''));
+  info.innerHTML='<h4>'+r.name+'</h4><p>'+r.info+'</p>'
+    +'<p>📍 الإحداثيات: '+r.lat.toFixed(1)+'°, '+r.lng.toFixed(1)+'°</p>'
+    +'<p>🛰️ التغطية: أقمار المنطقة المظلمة — محاكاة</p>'
+    +(nodesHere.length?'<p>🔴 عقد نشطة هنا: '+nodesHere.map(n=>n.name).join(' · ')+'</p>':'')
+    +(st.mode==='globe'?'<button type="button" class="earth-real-btn" id="earthRealBtn">🛰️ شوفها حقيقي بصور الأقمار</button>':'');
+  info.classList.add('show');
+  const rb=info.querySelector('#earthRealBtn');
+  if(rb)rb.addEventListener('click',()=>toggleEarthMap(st,true,{lat:r.lat,lng:r.lng,zoom:r.mapZoom||4,name:r.name}));
+}
+function buildEarthPlaces(st){
+  const box=st.body.querySelector('#earthPlaces');
+  EARTH_PLACES.forEach(pl=>{
+    const b=document.createElement('button');b.type='button';b.textContent=pl.name;
+    b.addEventListener('click',()=>flyToPlace(st,pl,b));
+    box.appendChild(b);
+  });
+}
+let leafletPromise=null;
+function loadLeaflet(){
+  if(typeof L!=='undefined')return Promise.resolve(true);
+  if(leafletPromise)return leafletPromise;
+  leafletPromise=new Promise(resolve=>{
+    const css=document.createElement('link');css.rel='stylesheet';
+    css.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
+    document.head.appendChild(css);
+    const js=document.createElement('script');
+    js.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+    js.onload=()=>resolve(typeof L!=='undefined');
+    js.onerror=()=>{leafletPromise=null;resolve(false);};
+    document.head.appendChild(js);
+    setTimeout(()=>resolve(typeof L!=='undefined'),12000);
+  });
+  return leafletPromise;
+}
+async function toggleEarthMap(st,force,flyTarget){
+  const toMap=force!==undefined?force:st.mode!=='map';
+  const btn=st.body.querySelector('#earthMapToggle');
+  if(!toMap){
+    st.mode='globe';
+    st.body.querySelector('#earthMap').classList.remove('show');
+    st.body.querySelector('#earthMapBadge').classList.remove('show');
+    st.body.querySelector('#earthPlaces').classList.remove('show');
+    if(btn)btn.textContent='🛰️ عرض حقيقي';
+    earthLog(st,'🌍 رجعنا لكوكب المنطقة المظلمة ثلاثي الأبعاد.');
+    return true;
+  }
+  earthLog(st,'🛰️ جاري الاتصال بصور الأقمار الصناعية الحقيقية…');
+  const ok=await loadLeaflet();
+  if(st.dead)return false;
+  if(!ok){
+    earthLog(st,'⚠️ تعذر تحميل الخريطة الحقيقية (النت/CDN) — الكوكب ثلاثي الأبعاد شغال عادي.');
+    notify('🛰️ الخريطة الحقيقية','تعذر تحميل مكتبة الخرائط دلوقتي، جرّب تاني بعد شوية.');
+    return false;
+  }
+  st.mode='map';
+  const mapEl=st.body.querySelector('#earthMap');
+  mapEl.classList.add('show');
+  st.body.querySelector('#earthMapBadge').classList.add('show');
+  st.body.querySelector('#earthPlaces').classList.add('show');
+  st.body.querySelectorAll('#earthLabels .earth-marker-label').forEach(el=>el.style.display='none');
+  if(btn)btn.textContent='🌍 عرض الكوكب';
+  if(!st.map)initEarthMap(st);
+  st.mapSize='';
+  setTimeout(()=>{if(st.map)st.map.invalidateSize();},80);
+  if(flyTarget){
+    st.map.flyTo([flyTarget.lat,flyTarget.lng],flyTarget.zoom||12,{duration:1.8});
+    setMapMarker(st,flyTarget);
+    earthLog(st,'🛰️ صور حقيقية: '+flyTarget.name+' — قرّب أكتر وشوف الشوارع بنفسك.');
+  }else{
+    earthLog(st,'🛰️ دي صور أقمار صناعية حقيقية (خرائط عامة) — اسحب وقرّب لحد الشوارع، أو اختار مكان من فوق.');
+  }
+  beep(880,.08,'sine',.035);
+  return true;
+}
+function initEarthMap(st){
+  const map=L.map(st.body.querySelector('#earthMap'),{
+    worldCopyJump:true,zoomControl:true,attributionControl:true,
+  }).setView([27,32],4);
+  st.tileLayer=L.tileLayer(
+    'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+    {maxZoom:19,attribution:'صور الأقمار © Esri — Esri, Maxar, Earthstar Geographics'});
+  st.tileLayer.addTo(map);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}{r}.png',
+    {maxZoom:19,subdomains:'abcd',attribution:'© OpenStreetMap © CARTO'}).addTo(map);
+  st.map=map;
+  const coords=st.body.querySelector('#earthCoords');
+  const showCoords=(lat,lng)=>{
+    coords.textContent='LAT '+lat.toFixed(4)+'° · LNG '+lng.toFixed(4)+'° · ZOOM '+map.getZoom();
+  };
+  map.on('mousemove',e=>showCoords(e.latlng.lat,e.latlng.lng));
+  map.on('moveend zoomend',()=>{const c=map.getCenter();showCoords(c.lat,c.lng);});
+  map.on('click',e=>fireLaserMap(st,e.latlng));
+  showCoords(27,32);
+}
+function setMapMarker(st,place){
+  if(!st.map)return;
+  if(st.mapMarker)st.map.removeLayer(st.mapMarker);
+  st.mapMarker=L.circleMarker([place.lat,place.lng],{
+    radius:11,color:'#ff2e4d',weight:3,fillColor:'#ff5470',fillOpacity:.35,
+  }).addTo(st.map);
+  st.mapMarker.bindTooltip(place.name,{permanent:true,direction:'top',offset:[0,-12]}).openTooltip();
+}
+function flyToPlace(st,pl,btn){
+  const go=()=>{
+    if(!st.map)return;
+    st.map.flyTo([pl.lat,pl.lng],pl.zoom,{duration:2});
+    setMapMarker(st,pl);
+    st.body.querySelectorAll('#earthPlaces button').forEach(b=>b.classList.toggle('on',b===btn));
+    earthLog(st,'🛰️ '+pl.name+' — صورة قمر صناعي حقيقية. قرّب أكتر أو اضغط لإطلاق الليزر (محاكاة).');
+    beep(990,.07,'sine',.03);
+  };
+  if(st.mode!=='map')toggleEarthMap(st,true).then(ok=>{if(ok)setTimeout(go,150);});
+  else go();
+}
+function fireLaserMap(st,latlng){
+  if(!st.map)return;
+  const target=latlng||st.map.getCenter();
+  const pt=st.map.latLngToContainerPoint(target);
+  const w=st.wrap.clientWidth,h=st.wrap.clientHeight;
+  const sx=w*.82,sy=-30;
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('class','earth-beam-svg');
+  svg.setAttribute('viewBox','0 0 '+w+' '+h);
+  svg.innerHTML=
+    '<line x1="'+sx+'" y1="'+sy+'" x2="'+pt.x+'" y2="'+pt.y+'" stroke="#ff2e4d" stroke-width="9" opacity=".45" stroke-linecap="round"/>'
+    +'<line x1="'+sx+'" y1="'+sy+'" x2="'+pt.x+'" y2="'+pt.y+'" stroke="#ff8fa3" stroke-width="3.5" opacity=".95" stroke-linecap="round"/>'
+    +'<line x1="'+sx+'" y1="'+sy+'" x2="'+pt.x+'" y2="'+pt.y+'" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/>'
+    +'<circle cx="'+pt.x+'" cy="'+pt.y+'" r="16" fill="rgba(255,209,102,.85)"/>'
+    +'<circle cx="'+pt.x+'" cy="'+pt.y+'" r="30" fill="none" stroke="#ff2e4d" stroke-width="3" opacity=".9"/>';
+  st.wrap.appendChild(svg);
+  setTimeout(()=>svg.remove(),680);
+  const now=Date.now();
+  st.combo=(now-st.lastStrike<4000)?st.combo+1:1;
+  st.lastStrike=now;st.strikes++;
+  updateEarthHud(st);
+  st.body.querySelector('#earthCoords').textContent=
+    'LAT '+target.lat.toFixed(4)+'° · LNG '+target.lng.toFixed(4)+'° · HIT 🔴';
+  earthLog(st,'🔴 ضربة ليزر على الخريطة الحقيقية عند '+target.lat.toFixed(3)+'°, '+target.lng.toFixed(3)+'° — كومبو ×'+st.combo+' (محاكاة)');
+  if(!earthReduced){st.wrap.classList.remove('earth-shake');void st.wrap.offsetWidth;st.wrap.classList.add('earth-shake');}
+  beep(1500,.07,'sawtooth',.035);setTimeout(()=>beep(320,.12,'sawtooth',.03),60);
+  if(typeof v5RecordAudit==='function')v5RecordAudit('earth-laser-map','strike '+st.strikes);
+}
+
+/* desktop icon + start menu + taskbar pin */
+(function(){
+  const desk=document.getElementById('deskIcons'),sm=document.getElementById('smApps');
+  if(desk&&!desk.querySelector('[data-app="earth"]')){
+    const b=document.createElement('button');b.type='button';b.className='desk-icon';b.dataset.app='earth';
+    b.innerHTML='<span class="dic">🌍</span><span class="dlb">HACK THE EARTH</span>';
+    b.addEventListener('click',()=>openApp('earth'));
+    desk.insertBefore(b,desk.children[1]||null);
+  }
+  if(sm&&!sm.querySelector('[data-app="earth"]')){
+    const b=document.createElement('button');b.type='button';b.className='sm-app';b.dataset.app='earth';
+    b.innerHTML='<span class="sic">🌍</span>HACK THE EARTH';
+    b.addEventListener('click',()=>openApp('earth'));
+    sm.insertBefore(b,sm.children[1]||null);
+  }
+  const taskbar=document.getElementById('taskbar');
+  if(taskbar&&!document.getElementById('taskEarth')){
+    const b=document.createElement('button');b.type='button';b.className='task-ico';b.id='taskEarth';
+    b.title='HACK THE EARTH';b.textContent='🌍';
+    b.addEventListener('click',()=>openApp('earth'));
+    const clock=document.getElementById('taskClock');
+    taskbar.insertBefore(b,clock||null);
+  }
+})();
+
+/* Linux command + man + category */
+COMMANDS['hack-earth']=function(){
+  openApp('earth');
+  return '🌍 HACK THE EARTH اتفتح — اختراق الكوكب بدأ (محاكاة مرئية داخل المنطقة المظلمة).';
+};
+if(typeof MAN!=='undefined')MAN['hack-earth']=['hack-earth','يفتح قسم HACK THE EARTH: تسلسل اختراق مرعب، كوكب أرض ثلاثي الأبعاد، ليزر مداري، وزوم على مناطق العالم — محاكاة.'];
+if(typeof V4_CATEGORIES!=='undefined'){
+  const row=V4_CATEGORIES.find(([name])=>name==='💀 المنطقة المظلمة');
+  if(row&&!row[1].includes('hack-earth'))row[1].push('hack-earth');
+}
+window.__v5CommandCount=Object.keys(COMMANDS).length;
+
+/* company terminal command: earth */
+const v6OrigCompanyRun=runCompanyLine;
+runCompanyLine=async function(line){
+  const trimmed=String(line||'').trim();
+  const first=(trimmed.split(/\s+/)[0]||'').toLowerCase();
+  if(first==='earth'||first==='hack-earth'||trimmed.startsWith('الأرض')){
+    companyPrint('root@dark-sector:~# '+line,'t-cmd');
+    if(trimmed){companyShell.history.unshift(trimmed);companyShell.histIdx=-1;}
+    openApp('earth');
+    companyPrint('🌍 HACK THE EARTH — جاري اختراق الكوكب… (محاكاة)','t-warn');
+    return;
+  }
+  await v6OrigCompanyRun(line);
+  if(first==='help')companyPrint('  '+'earth'.padEnd(34,' ')+' 🌍 HACK THE EARTH — اختراق الكوكب والليزر المداري');
+};
+window.__osCompanyRun=runCompanyLine;
+document.addEventListener('keydown',e=>{
+  if(e.key!=='Tab'||!e.target||e.target.id!=='companyInput')return;
+  const v=e.target.value;
+  if(v&&'earth'.startsWith(v.toLowerCase())&&v.length<5){
+    e.preventDefault();e.stopPropagation();e.target.value='earth ';
+  }
+},true);
+if(typeof v5RecordAudit==='function')v5RecordAudit('v6-loaded','hack-the-earth ready');
+})();
+/* DARK-SECTOR-V6-JS:END */
 
 })();
 </script>
