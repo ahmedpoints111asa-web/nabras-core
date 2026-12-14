@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>نبراس كور — الجزء الخفي | NABRAS CORE</title>
-<meta name="description" content="نبراس كور: الجزء الخفي من نبراس تك — غرفة عمليات حية، مجرة المشاريع، ومنصة أدوات شاملة.">
+<title>المنطقة المظلمة — DARK SECTOR</title>
+<meta name="description" content="المنطقة المظلمة — DARK SECTOR: غرفة عمليات حية، مجرة القطاع المظلم، ومنصة أدوات شاملة.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -41,7 +41,7 @@ a{color:var(--teal)}
 .boot-ring{width:120px;height:120px;border-radius:50%;position:relative;
   border:2px solid rgba(20,224,200,.15);border-top-color:var(--teal);border-bottom-color:var(--gold);
   animation:spin 1.1s linear infinite}
-.boot-ring::after{content:"🗼";position:absolute;inset:0;display:grid;place-items:center;font-size:44px;animation:spinRev 1.1s linear infinite}
+.boot-ring::after{content:"💀";position:absolute;inset:0;display:grid;place-items:center;font-size:44px;animation:spinRev 1.1s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}@keyframes spinRev{to{transform:rotate(-360deg)}}
 #boot h1{font-size:clamp(26px,5vw,44px);font-weight:900}
 #boot h1 b{background:linear-gradient(90deg,var(--gold),var(--gold2),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -364,7 +364,7 @@ kbd{background:#0a2a1a;border:1px solid rgba(57,255,136,.5);border-bottom-width:
   #matrixRain{opacity:.1}
 }
 
-/* ================= NABRAS CORE OS v4 ================= */
+/* ================= DARK SECTOR OS v5 ================= */
 :root{--accent:#39ff88;--accent-dim:rgba(57,255,136,.35);--win-bg:rgba(3,17,13,.94)}
 body.os{overflow:hidden;height:100vh;height:100dvh}
 body.os header,body.os footer,body.os main,body.os #termLauncher,body.os #hackTerm{display:none!important}
@@ -612,7 +612,7 @@ body.wall-void #desktop::before{background:linear-gradient(180deg,rgba(0,0,0,.15
 .term-wrap.company-term .term-out>div{color:#ffe9b8}
 .term-wrap.company-term .term-tools{border-bottom-color:rgba(245,196,81,.35);background:rgba(245,196,81,.06)}
 
-/* ================= NABRAS CORE OS v4 ================= */
+/* ================= DARK SECTOR OS v5 ================= */
 /* --- password gate --- */
 .lock-hint{color:#ff8296}
 #lockMsg{min-height:22px;font-weight:900;font-size:14px;text-align:center;color:#ff8296;direction:rtl}
@@ -701,6 +701,95 @@ body.hack-storm #desktop{animation:glitchStorm .14s steps(2) infinite}
 @media(max-width:640px){#sysTray .tray-ico{padding:4px 4px;font-size:14px}.alt-card{width:104px}}
 @media(prefers-reduced-motion:reduce){.hack-title{animation:none}.lock-card.denied{animation:none}}
 
+/* DARK-SECTOR-V5-CSS:START */
+/* ================= DARK SECTOR v5: maximum horror layer ================= */
+:root{--blood:#ff1e3c;--blood-dim:rgba(255,30,60,.55);--void:#000;--bone:#f4fff8}
+body.os{background:#000}
+body.os::before{content:"";position:fixed;inset:0;z-index:3;pointer-events:none;
+  background:
+    radial-gradient(900px 520px at 50% -10%,rgba(255,30,60,.16),transparent 62%),
+    radial-gradient(760px 520px at 88% 108%,rgba(57,255,136,.10),transparent 60%),
+    radial-gradient(ellipse at center,transparent 42%,rgba(0,0,0,.88) 100%)}
+body.os #desktop{background:radial-gradient(1000px 620px at 50% 0%,rgba(255,30,60,.13),transparent 58%),linear-gradient(180deg,#010202,#000 72%)}
+body.os #desktop::before{background:
+  radial-gradient(920px 540px at 82% 4%,rgba(255,30,60,.20),transparent 60%),
+  radial-gradient(820px 560px at 8% 98%,rgba(57,255,136,.13),transparent 62%),
+  linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.72))!important}
+body.os #desktop::after{content:"💀  DARK SECTOR  💀";position:absolute;inset:auto 0 34px 0;z-index:0;
+  text-align:center;font-family:'Orbitron','Tajawal',sans-serif;font-size:clamp(34px,7vw,104px);
+  font-weight:900;letter-spacing:.16em;color:rgba(255,30,60,.075);pointer-events:none;
+  text-shadow:0 0 42px rgba(255,30,60,.16);transform:rotate(-2deg)}
+body.os #deskIcons,body.os #widgets{z-index:2}
+body.os #winLayer{position:relative;z-index:3}
+body.os .desk-icon{border-color:rgba(255,30,60,.10);text-shadow:0 2px 10px #000}
+body.os .desk-icon .dic{filter:drop-shadow(0 0 14px rgba(255,30,60,.55)) drop-shadow(0 4px 12px #000)}
+body.os .desk-icon:hover,body.os .desk-icon:focus-visible{background:rgba(255,30,60,.14);border-color:rgba(255,30,60,.65);box-shadow:0 0 24px rgba(255,30,60,.22)}
+body.os .widget,body.os .panel{background:rgba(0,3,2,.88);border-color:rgba(255,30,60,.28);box-shadow:0 18px 54px rgba(0,0,0,.82),inset 0 0 34px rgba(255,30,60,.045)}
+body.os .win{background:rgba(0,4,3,.965);border:1px solid rgba(57,255,136,.48);
+  box-shadow:0 24px 70px rgba(0,0,0,.9),0 0 0 1px rgba(255,30,60,.18),0 0 34px rgba(57,255,136,.16),inset 0 0 42px rgba(0,0,0,.72)}
+body.os .win.focused{border-color:rgba(255,30,60,.72);box-shadow:0 28px 80px rgba(0,0,0,.94),0 0 38px rgba(255,30,60,.28),0 0 22px rgba(57,255,136,.18)}
+body.os .win-head{background:repeating-linear-gradient(135deg,rgba(255,30,60,.16) 0 14px,rgba(0,0,0,.92) 14px 28px),linear-gradient(90deg,#160005,#00140b);border-bottom:1px solid rgba(255,30,60,.55)}
+body.os .win-title{text-shadow:0 0 12px rgba(255,30,60,.65)}
+body.os #taskbar{background:linear-gradient(180deg,rgba(24,0,6,.96),rgba(0,0,0,.98));border-top:1px solid rgba(255,30,60,.58);box-shadow:0 -12px 42px rgba(255,30,60,.16)}
+body.os #startBtn{background:linear-gradient(135deg,#3d000d,#001b0e);border-color:rgba(255,30,60,.72);box-shadow:0 0 24px rgba(255,30,60,.28)}
+body.os #startMenu,body.os #ctxMenu{background:rgba(0,2,2,.97);border-color:rgba(255,30,60,.48);box-shadow:0 26px 74px rgba(0,0,0,.92),0 0 34px rgba(255,30,60,.18)}
+body.os .notif{background:rgba(8,0,3,.97);border-color:var(--blood);border-inline-start-color:var(--blood);box-shadow:0 16px 44px rgba(0,0,0,.86),0 0 26px rgba(255,30,60,.24)}
+body.os .notif b{color:#ff8296}
+body.os #scanOverlay{display:block;opacity:.34;background:repeating-linear-gradient(180deg,rgba(255,255,255,.045) 0 1px,transparent 1px 4px),radial-gradient(ellipse at center,transparent 48%,rgba(0,0,0,.58) 100%)}
+body.os.crt-on #scanOverlay{opacity:.72}
+body.os{cursor:crosshair}
+body.os input,body.os textarea{cursor:text}
+body.os button,body.os a{cursor:pointer}
+
+/* boot + lock: ominous, readable */
+#boot{background:radial-gradient(900px 560px at 50% 12%,rgba(255,30,60,.24),transparent 62%),#000}
+#boot::before,#lockScreen::before{content:"⚠ RESTRICTED SECTOR ⚠  ·  UNAUTHORIZED ACCESS IS LOGGED  ·  💀";
+  position:absolute;top:0;left:0;right:0;padding:10px 14px;text-align:center;direction:ltr;
+  font-family:'Orbitron','Tajawal',sans-serif;font-size:12px;font-weight:900;letter-spacing:.18em;color:#ffd7dd;
+  background:repeating-linear-gradient(135deg,rgba(255,30,60,.34) 0 16px,rgba(0,0,0,.96) 16px 32px);
+  border-bottom:1px solid rgba(255,30,60,.75);text-shadow:0 2px 10px #000}
+#boot h1,.lock-card h2{text-shadow:0 0 18px rgba(255,30,60,.55),3px 0 rgba(57,255,136,.35),-3px 0 rgba(255,30,60,.45)}
+.boot-ring{border-top-color:var(--blood);border-bottom-color:#39ff88;box-shadow:0 0 42px rgba(255,30,60,.34)}
+.boot-warn{color:#ffb3c0;text-shadow:0 0 16px rgba(255,30,60,.55)}
+#lockScreen{background:radial-gradient(920px 580px at 50% 8%,rgba(255,30,60,.26),transparent 62%),radial-gradient(760px 520px at 50% 112%,rgba(57,255,136,.13),transparent 60%),rgba(0,0,0,.88)}
+.lock-card{background:rgba(0,0,0,.82);border:1px solid rgba(255,30,60,.62);box-shadow:0 30px 90px rgba(0,0,0,.94),0 0 48px rgba(255,30,60,.25),inset 0 0 42px rgba(255,30,60,.05)}
+.lock-ava{filter:drop-shadow(0 0 22px rgba(255,30,60,.72));animation:darkSkullPulse 2.4s ease-in-out infinite}
+@keyframes darkSkullPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+#lockPass{background:#000;border-color:rgba(255,30,60,.58);color:#fff}
+#lockPass:focus{outline:2px solid rgba(255,30,60,.72);box-shadow:0 0 24px rgba(255,30,60,.32)}
+#lockGo{background:linear-gradient(135deg,#ff1e3c,#7d0018);color:#fff;border-color:#ff8296}
+.hack-box{border-color:rgba(255,30,60,.72)!important;box-shadow:0 0 70px rgba(255,30,60,.38)!important}
+
+/* red alert: visual only */
+#redAlertOverlay{position:fixed;inset:0;z-index:185;pointer-events:none;display:none;
+  background:radial-gradient(ellipse at center,transparent 38%,rgba(255,0,38,.34) 100%);
+  box-shadow:inset 0 0 120px rgba(255,0,38,.72)}
+#redAlertBanner{position:fixed;top:0;left:0;right:0;z-index:186;display:none;padding:11px 16px;text-align:center;
+  direction:ltr;font-family:'Orbitron','Tajawal',sans-serif;font-weight:900;letter-spacing:.22em;color:#fff;
+  background:repeating-linear-gradient(135deg,rgba(255,30,60,.92) 0 18px,rgba(20,0,4,.96) 18px 36px);
+  border-bottom:2px solid #ff8296;text-shadow:0 2px 12px #000}
+body.red-alert #redAlertOverlay,body.red-alert #redAlertBanner{display:block}
+body.red-alert #redAlertOverlay{animation:redAlertPulse 1.05s ease-in-out infinite}
+body.red-alert #desktop{animation:redAlertShake .28s steps(2) infinite}
+body.red-alert .win.focused{border-color:#ff1e3c;box-shadow:0 0 54px rgba(255,30,60,.52)}
+@keyframes redAlertPulse{0%,100%{opacity:.42}50%{opacity:1}}
+@keyframes redAlertShake{0%{transform:translate(0,0)}25%{transform:translate(1px,-1px)}50%{transform:translate(-1px,1px)}75%{transform:translate(1px,1px)}100%{transform:translate(0,0)}}
+
+/* report app */
+.report-wrap{color:#eafff2;line-height:1.85}
+.report-wrap h3{font-size:25px;color:#fff;text-shadow:0 0 16px rgba(255,30,60,.5)}
+.report-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:16px 0}
+.report-card{background:rgba(255,30,60,.06);border:1px solid rgba(255,30,60,.28);border-radius:14px;padding:14px}
+.report-card b{display:block;font-size:24px;color:#ff8296}
+.report-table{width:100%;border-collapse:collapse;margin-top:12px}
+.report-table th,.report-table td{border-bottom:1px solid rgba(255,255,255,.12);padding:9px;text-align:start}
+@media print{body>*{display:none!important}.win[data-app="report"]{display:flex!important;position:static!important;width:auto!important;height:auto!important;box-shadow:none!important}.win[data-app="report"] .win-head{display:none!important}}
+
+@media(prefers-reduced-motion:reduce){
+  .lock-ava,body.red-alert #redAlertOverlay,body.red-alert #desktop,body.flicker #desktop,body.glitch-storm #desktop,body.hack-storm #desktop{animation:none!important}
+  body.os #scanOverlay{opacity:.16}
+}
+/* DARK-SECTOR-V5-CSS:END */
 </style>
 </head>
 <body>
@@ -711,20 +800,20 @@ body.hack-storm #desktop{animation:glitchStorm .14s steps(2) infinite}
 
 <div id="boot" role="status" aria-label="جاري التحميل">
   <div class="boot-ring"></div>
-  <h1>نبراس <b>كور</b></h1>
-  <div class="boot-warn">⚠️ منطقة مقيدة — الجزء الخفي من نبراس تك ⚠️<br><span class="en">RESTRICTED SECTOR · AUTHORIZED ACCESS ONLY</span></div>
-  <div id="bootMsg">جاري الدخول إلى الجزء الخفي…</div>
+  <h1>المنطقة <b>المظلمة</b></h1>
+  <div class="boot-warn">⚠️ منطقة مقيدة — المنطقة المظلمة ⚠️<br><span class="en">RESTRICTED SECTOR · AUTHORIZED ACCESS ONLY</span></div>
+  <div id="bootMsg">جاري الدخول إلى المنطقة المظلمة…</div>
   <div class="boot-bar"><i id="bootFill"></i></div>
-  <div id="bootLog" class="mono">NABRAS CORE v2.0</div>
+  <div id="bootLog" class="mono">DARK SECTOR v5.0</div>
   <div id="bootStamp">تم منح الوصول<br><span class="en">ACCESS GRANTED</span></div>
   <div class="boot-skip">اضغط في أي مكان أو أي زرار للتخطي ⏭️</div>
 </div>
 
 <header>
   <div class="hwrap">
-    <a class="logo" href="#" onclick="return false" aria-label="نبراس كور">
-      <span class="logo-badge">🗼</span>
-      <span><h1>نبراس <b>كور</b></h1><small>الجزء الخفي من نبراس تك · <span class="en">NABRAS CORE</span></small></span>
+    <a class="logo" href="#" onclick="return false" aria-label="المنطقة المظلمة">
+      <span class="logo-badge">💀</span>
+      <span><h1>المنطقة <b>المظلمة</b></h1><small><span class="en">DARK SECTOR</span> · قطاع مقيد</small></span>
     </a>
     <span class="live-dot"><i></i> النظام حي</span>
     <div class="hack-controls" aria-label="أدوات التحكم في الثيم">
@@ -735,9 +824,9 @@ body.hack-storm #desktop{animation:glitchStorm .14s steps(2) infinite}
       <button class="hack-btn" id="termBtn" type="button" title="التيرمينال التفاعلي (T)">💻 تيرمينال</button>
       <button class="hack-btn" id="keysBtn" type="button" title="اختصارات الكيبورد (?)">⌨️ ؟</button>
     </div>
-    <nav class="modes" aria-label="أقسام نبراس كور">
+    <nav class="modes" aria-label="أقسام المنطقة المظلمة">
       <button class="mode-btn active" data-mode="mission">🛰️ غرفة العمليات</button>
-      <button class="mode-btn" data-mode="galaxy">🌌 مجرة نبراس</button>
+      <button class="mode-btn" data-mode="galaxy">🌌 مجرة القطاع المظلم</button>
       <button class="mode-btn" data-mode="tools">🧰 منصة الأدوات</button>
     </nav>
   </div>
@@ -748,13 +837,13 @@ body.hack-storm #desktop{animation:glitchStorm .14s steps(2) infinite}
 <section class="mode on" id="mode-mission">
   <div class="sec-head">
     <div><h2 class="glitch" data-text="غرفة العمليات الحية">غرفة <b>العمليات الحية</b></h2>
-    <p>مركز قيادة نبراس تك: حالة كل المواقع لحظياً، كرة أرضية حية، وقياسات نظام بتتحدث كل ثانية.</p></div>
+    <p>مركز قيادة المنطقة المظلمة: حالة كل المواقع لحظياً، كرة أرضية حية، وقياسات نظام بتتحدث كل ثانية.</p></div>
     <span class="sec-tag en">MISSION CONTROL</span>
   </div>
 
   <div class="mission-grid">
     <div class="panel globe-wrap">
-      <div class="globe-title"><h3>🌍 شبكة نبراس العالمية</h3><div class="sub">اسحب للتدوير · أقواس الاتصال بين عقد الشبكة</div></div>
+      <div class="globe-title"><h3>🌍 شبكة القطاع المظلم العالمية</h3><div class="sub">اسحب للتدوير · أقواس الاتصال بين عقد الشبكة</div></div>
       <div id="globe" aria-label="كرة أرضية ثلاثية الأبعاد"></div>
       <div class="globe-hud">
         <span class="hud-chip">العقد النشطة <b id="hudNodes">—</b></span>
@@ -764,7 +853,7 @@ body.hack-storm #desktop{animation:glitchStorm .14s steps(2) infinite}
     </div>
 
     <div class="panel pad">
-      <h3>📡 حالة مواقع نبراس</h3>
+      <h3>📡 حالة المواقع المراقبة</h3>
       <div class="sub">فحص حقيقي من متصفحك كل ٣٠ ثانية — اضغط أي موقع لفتحه</div>
       <div class="status-list" id="statusList"></div>
     </div>
@@ -801,7 +890,7 @@ body.hack-storm #desktop{animation:glitchStorm .14s steps(2) infinite}
     </div>
 
     <div class="panel pad">
-      <h3>📡 رادار الشبكة</h3><div class="sub">مسح مستمر لعقد نبراس</div>
+      <h3>📡 رادار الشبكة</h3><div class="sub">مسح مستمر للعقد المراقبة</div>
       <div class="radar-box">
         <canvas id="radar" width="300" height="300"></canvas>
         <div class="blips" id="blips"></div>
@@ -813,12 +902,12 @@ body.hack-storm #desktop{animation:glitchStorm .14s steps(2) infinite}
 <!-- ============ GALAXY ============ -->
 <section class="mode" id="mode-galaxy">
   <div class="sec-head">
-    <div><h2 class="glitch" data-text="مجرة نبراس">مجرة <b>نبراس</b></h2>
+    <div><h2 class="glitch" data-text="مجرة القطاع المظلم">مجرة <b>القطاع المظلم</b></h2>
     <p>كل مشروع كوكب في مجرتنا. طير بين الكواكب واضغط أي كوكب عشان تعرف قصته وتدخله.</p></div>
-    <span class="sec-tag en">NABRAS GALAXY</span>
+    <span class="sec-tag en">DARK SECTOR GALAXY</span>
   </div>
   <div class="galaxy-wrap" id="galaxyWrap">
-    <div id="galaxy" aria-label="مجرة ثلاثية الأبعاد لمشاريع نبراس"></div>
+    <div id="galaxy" aria-label="مجرة ثلاثية الأبعاد للمشاريع المراقبة"></div>
     <div class="galaxy-hint">🖱️ <b>اسحب</b> للنظر حولك · <b>اضغط كوكب</b> لفتح ملفه</div>
     <div id="planetPanel" role="dialog" aria-label="ملف المشروع">
       <div class="pic" id="ppIcon">🪐</div>
@@ -847,21 +936,21 @@ body.hack-storm #desktop{animation:glitchStorm .14s steps(2) infinite}
 </main>
 
 <footer>
-  <b>نبراس كور — الجزء الخفي</b> من نبراس تك 🗼<br>
+  <b>المنطقة المظلمة — DARK SECTOR</b> 💀<br>
   غرفة عمليات · مجرة مشاريع · منصة أدوات — كل ده في صفحة واحدة.<br>
-  <span class="en">NABRAS CORE © 2026</span>
+  <span class="en">DARK SECTOR © 2026</span>
 </footer>
 
-<div id="hackTerm" role="dialog" aria-label="تيرمينال نبراس كور التفاعلي">
+<div id="hackTerm" role="dialog" aria-label="تيرمينال المنطقة المظلمة التفاعلي">
   <div class="term-head" id="termHead">
     <span class="term-dots" aria-hidden="true"><i style="background:#ff2e4d"></i><i style="background:#f5c451"></i><i style="background:#39ff88"></i></span>
-    <span class="term-title">💀 root@nabras-core — الجزء الخفي</span>
+    <span class="term-title">💀 root@dark-sector — DARK SECTOR</span>
     <button id="termMin" type="button" aria-label="تصغير التيرمينال">—</button>
     <button id="termClose" type="button" aria-label="إغلاق التيرمينال">✕</button>
   </div>
   <div id="termBody" aria-live="polite"></div>
   <form id="termForm" autocomplete="off">
-    <label for="termInput">root@nabras:~#</label>
+    <label for="termInput">root@dark-sector:~#</label>
     <input id="termInput" type="text" placeholder="اكتب help واضغط Enter…" aria-label="أمر التيرمينال" spellcheck="false">
   </form>
 </div>
@@ -879,7 +968,7 @@ body.hack-storm #desktop{animation:glitchStorm .14s steps(2) infinite}
       <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>سجل أوامر التيرمينال</td></tr>
       <tr><td><kbd>Tab</kbd></td><td>إكمال أمر التيرمينال تلقائياً</td></tr>
     </table>
-    <p style="color:var(--muted);margin-top:12px">في سر مخفي… جرّب تكتب اسم الشركة على الكيبورد 😉</p>
+    <p style="color:var(--muted);margin-top:12px">في سر مخفي… جرّب تكتب «مظلمة» أو dark على الكيبورد 😉</p>
     <div class="row" style="margin-top:16px"><button class="btn" id="shortcutsClose" type="button">تمام، فهمت</button></div>
   </div>
 </div>
@@ -897,21 +986,21 @@ body.hack-storm #desktop{animation:glitchStorm .14s steps(2) infinite}
 <div class="toast" id="toast">تم النسخ ✅</div>
 
 
-<!-- ================= NABRAS CORE OS v4 ================= -->
+<!-- ================= DARK SECTOR OS v5 ================= -->
 <div id="osStorage" aria-hidden="true"></div>
 
-<div id="lockScreen" role="dialog" aria-label="شاشة قفل نبراس كور">
+<div id="lockScreen" role="dialog" aria-label="شاشة قفل المنطقة المظلمة">
   <div id="lockClock">00:00</div>
   <div id="lockDate">—</div>
   <div class="lock-card">
-    <div class="lock-ava">🗼</div>
-    <h2>أحمد — مشغّل نبراس كور</h2>
-    <div class="lock-sub">الجزء الخفي من نبراس تك · <span class="en">NABRAS CORE OS</span></div>
+    <div class="lock-ava">💀</div>
+    <h2>أحمد — مشغّل المنطقة المظلمة</h2>
+    <div class="lock-sub"><span class="en">DARK SECTOR OS</span> · قطاع مقيد</div>
     <form id="lockForm" autocomplete="off">
       <input id="lockPass" type="password" placeholder="كلمة السر…" aria-label="كلمة السر">
       <button id="lockGo" type="submit">دخول ⏎</button>
     </form>
-    <div class="lock-hint">🔐 الجزء الخفي مقفول — كلمة السر بس اللي تفتحه</div>
+    <div class="lock-hint">🔐 المنطقة المظلمة مقفولة — كلمة السر بس اللي تفتحها</div>
     <div id="lockAttempts" aria-hidden="true"></div>
     <div id="lockMsg" role="alert"></div>
     <div id="lockoutBar"><i></i></div>
@@ -920,7 +1009,7 @@ body.hack-storm #desktop{animation:glitchStorm .14s steps(2) infinite}
   </div>
 </div>
 
-<div id="desktop" aria-label="سطح مكتب نبراس كور">
+<div id="desktop" aria-label="سطح مكتب المنطقة المظلمة">
   <div id="deskIcons"></div>
   <div id="widgets">
     <div class="widget">
@@ -928,7 +1017,7 @@ body.hack-storm #desktop{animation:glitchStorm .14s steps(2) infinite}
       <div id="wClockDate">—</div>
     </div>
     <div class="widget">
-      <h4>📡 حالة عقد نبراس — فحص حقيقي</h4>
+      <h4>📡 حالة العقد المراقبة — فحص حقيقي</h4>
       <div id="wSites"></div>
     </div>
     <div class="widget">
@@ -942,8 +1031,8 @@ body.hack-storm #desktop{animation:glitchStorm .14s steps(2) infinite}
 
 <div id="startMenu" role="menu" aria-label="قائمة ابدأ">
   <div class="sm-head">
-    <div class="sm-ava">🗼</div>
-    <div><b>أحمد</b><small>root@nabras-core — الجزء الخفي</small></div>
+    <div class="sm-ava">💀</div>
+    <div><b>أحمد</b><small>root@dark-sector — DARK SECTOR</small></div>
   </div>
   <input id="smSearch" type="text" placeholder="🔍 ابحث في التطبيقات والأوامر والملفات والأدوات…" aria-label="بحث شامل">
   <div id="smResults"></div>
@@ -958,10 +1047,10 @@ body.hack-storm #desktop{animation:glitchStorm .14s steps(2) infinite}
 <div id="ctxMenu" role="menu" aria-label="قائمة سطح المكتب"></div>
 <div id="notifs" aria-live="polite"></div>
 
-<nav id="taskbar" aria-label="شريط مهام نبراس كور">
-  <button id="startBtn" type="button">🗼 ابدأ</button>
+<nav id="taskbar" aria-label="شريط مهام المنطقة المظلمة">
+  <button id="startBtn" type="button">💀 ابدأ</button>
   <div id="taskApps"></div>
-  <button class="task-ico" id="taskCompany" type="button" title="تيرمينال الشركة (Alt+C)">💀</button>
+  <button class="task-ico" id="taskCompany" type="button" title="تيرمينال التحكم (Alt+C)">💀</button>
   <button class="task-ico" id="taskTerm" type="button" title="تيرمينال لينكس (Alt+T)">🐧</button>
   <button class="task-ico" id="taskKeys" type="button" title="اختصارات الكيبورد">⌨️</button>
   <div id="sysTray">
@@ -992,7 +1081,7 @@ body.hack-storm #desktop{animation:glitchStorm .14s steps(2) infinite}
 </div>
 <div id="altTab" aria-hidden="true"><div class="alt-row"></div></div>
 <div id="snapPrev" aria-hidden="true"></div>
-<div id="screensaver" aria-hidden="true"><div class="ss-txt">🗼 نبراس كور — اضغط أو حرّك الماوس للرجوع</div></div>
+<div id="screensaver" aria-hidden="true"><div class="ss-txt">💀 المنطقة المظلمة — اضغط أو حرّك الماوس للرجوع</div></div>
 <div id="powerScreen" role="dialog" aria-label="شاشة الطاقة">
   <div id="powerLog"></div>
   <button id="powerBtn" type="button" aria-label="تشغيل" style="display:none">⏻</button>
@@ -1010,7 +1099,7 @@ const copyText=async(t)=>{try{await navigator.clipboard.writeText(t);toast('تم
 
 /* ---------- Boot ---------- */
 (function(){
-  const msgs=['⚠️ جاري فحص الهوية…','تجاوز جدار الحماية الأول…','فك تشفير قناة الاتصال…','الاتصال بغرفة العمليات…','رسم مجرة نبراس…','تجهيز ترسانة الأدوات…','النظام جاهز 🗼'];
+  const msgs=['⚠️ جاري فحص الهوية…','تجاوز جدار الحماية الأول…','فك تشفير قناة الاتصال…','الاتصال بغرفة العمليات…','رسم مجرة القطاع المظلم…','تجهيز ترسانة الأدوات…','النظام جاهز 💀'];
   const logs=['> identity.scan() ...','> firewall.layer1 BYPASSED','> channel.decrypt() OK','> uplink: 6 nodes','> galaxy.render() OK','> tools.arsenal loaded','> access granted'];
   let i=0,done=false;const fill=$('#bootFill'),msg=$('#bootMsg'),log=$('#bootLog');
   const finish=()=>{if(done)return;done=true;$('#boot').classList.add('done');};
@@ -1195,7 +1284,7 @@ initGlobe();
     draw();},900);
   const lines=['core heartbeat OK','telemetry stream synced','galaxy index refreshed','tools arsenal: 24 units ready',
     'uplink stable · latency nominal','cache warmed','security sweep: clean','orbit sync complete'];
-  let li=0;logTerm('NABRAS CORE online — الجزء الخفي مفتوح');
+  let li=0;logTerm('DARK SECTOR online — المنطقة المظلمة مفتوحة');
   setInterval(()=>{logTerm(lines[li++%lines.length],'dim')},4200);
 })();
 
@@ -1463,7 +1552,7 @@ const TOOLS=[
  }},
 {id:'json',icon:'🧩',name:'منسّق JSON',cat:'مطورين',desc:'تنسيق وفحص JSON مع رسالة خطأ واضحة لو فيه مشكلة.',
  build(el){
-  el.innerHTML=fld('الصق JSON هنا','<textarea id="in" dir="ltr" style="text-align:left" placeholder=\'{"name":"Nabras","apps":6}\'></textarea>')
+  el.innerHTML=fld('الصق JSON هنا','<textarea id="in" dir="ltr" style="text-align:left" placeholder=\'{"name":"Dark Sector","apps":6}\'></textarea>')
    +'<div class="row"><button class="btn" id="fmt">🧩 نسّق وافحص</button><button class="btn ghost" id="min">ضغط في سطر</button></div>'+outBox();
   const run=min=>{const out=el.querySelector('#out');
     try{const obj=JSON.parse(el.querySelector('#in').value);
@@ -1487,7 +1576,7 @@ const TOOLS=[
  }},
 {id:'urlenc',icon:'🔗',name:'ترميز الروابط',cat:'مطورين',desc:'URL Encode وDecode للنصوص والروابط العربية.',
  build(el){
-  el.innerHTML=fld('النص أو الرابط','<textarea id="in" placeholder="https://مثال.com/بحث?q=نبراس"></textarea>')
+  el.innerHTML=fld('النص أو الرابط','<textarea id="in" placeholder="https://مثال.com/بحث?q=المنطقة-المظلمة"></textarea>')
    +'<div class="row"><button class="btn" id="enc">🔗 رمّز</button><button class="btn ghost" id="dec">فك الترميز</button></div>'+outBox();
   const out=el.querySelector('#out'),inp=el.querySelector('#in');
   el.querySelector('#enc').addEventListener('click',()=>out.textContent=encodeURIComponent(inp.value));
@@ -1541,7 +1630,7 @@ const TOOLS=[
   el.querySelector('#in').addEventListener('input',make);
   el.querySelector('#dl').addEventListener('click',()=>{
     const img=el.querySelector('#qrBox img'),cv=el.querySelector('#qrBox canvas');
-    const a=document.createElement('a');a.download='nabras-qr.png';
+    const a=document.createElement('a');a.download='dark-sector-qr.png';
     a.href=img?img.src:cv.toDataURL('image/png');a.click();toast('اتحمّل الكود ⬇️');});
   make();
  }},
@@ -1668,7 +1757,7 @@ const TOOLS=[
    +fld('أقصى عرض (بكسل)','<input type="range" id="w" min="320" max="1920" step="80" value="1024">')
    +fld('الجودة','<input type="range" id="q" min="30" max="95" value="78">')
    +'<div class="row"><button class="btn" id="go">🖼️ اضغط الصورة</button>'
-   +'<a class="btn ghost" id="dl" style="display:none" download="nabras-image.jpg">⬇️ تحميل المضغوطة</a></div>'
+   +'<a class="btn ghost" id="dl" style="display:none" download="dark-sector-image.jpg">⬇️ تحميل المضغوطة</a></div>'
    +'<div class="stat-grid" id="res"></div>'
    +'<div class="fld"><label>معاينة</label><div class="out" id="prev" style="text-align:center"></div></div>';
   let img=null,fileSize=0;
@@ -1698,7 +1787,7 @@ const TOOLS=[
  }},
 {id:'hash',icon:'🧬',name:'مولّد الهاش SHA',cat:'أمن',desc:'بصمة رقمية لأي نص بخوارزميات SHA-256 وSHA-512 وSHA-1.',
  build(el){
-  el.innerHTML=fld('النص','<textarea id="in" placeholder="اكتب أي نص…">نبراس تك</textarea>')
+  el.innerHTML=fld('النص','<textarea id="in" placeholder="اكتب أي نص…">المنطقة المظلمة</textarea>')
    +fld('الخوارزمية','<select id="algo"><option>SHA-256</option><option>SHA-512</option><option>SHA-1</option></select>')
    +'<div class="row"><button class="btn" id="go">🧬 احسب الهاش</button><button class="btn ghost" id="cp">📋 نسخ</button></div>'+outBox();
   const run=async()=>{const data=new TextEncoder().encode(el.querySelector('#in').value);
@@ -1737,7 +1826,7 @@ const TOOLS=[
  }},
 {id:'morse',icon:'📻',name:'محول مورس',cat:'أمن',desc:'حوّل النص لشفرة مورس والعكس، واسمعها صفارات حقيقية.',
  build(el){
-  el.innerHTML=fld('النص الإنجليزي أو شفرة مورس','<textarea id="in" dir="ltr" style="text-align:left" placeholder="SOS NABRAS">SOS</textarea>')
+  el.innerHTML=fld('النص الإنجليزي أو شفرة مورس','<textarea id="in" dir="ltr" style="text-align:left" placeholder="SOS DARK SECTOR">SOS</textarea>')
    +'<div class="row"><button class="btn" id="enc">📻 لنص لمورس</button><button class="btn ghost" id="dec">مورس لنص</button><button class="btn ghost" id="play">▶️ اسمعها</button></div>'+outBox();
   const MAP={A:'.-',B:'-...',C:'-.-.',D:'-..',E:'.',F:'..-.',G:'--.',H:'....',I:'..',J:'.---',K:'-.-',L:'.-..',M:'--',N:'-.',O:'---',P:'.--.',Q:'--.-',R:'.-.',S:'...',T:'-',U:'..-',V:'...-',W:'.--',X:'-..-',Y:'-.--',Z:'--..',0:'-----',1:'.----',2:'..---',3:'...--',4:'....-',5:'.....',6:'-....',7:'--...',8:'---..',9:'----.'};
   const REV=Object.fromEntries(Object.entries(MAP).map(([k,v])=>[v,k]));
@@ -1762,7 +1851,7 @@ const TOOLS=[
 {id:'binhex',icon:'💾',name:'نص ↔ ثنائي / هيكس',cat:'مطورين',desc:'حوّل بين النص العادي والثنائي Binary والست عشري Hex فورياً.',
  build(el){
   el.innerHTML=fld('الاتجاه','<select id="mode"><option value="tb">نص ← ثنائي</option><option value="th">نص ← هيكس</option><option value="bt">ثنائي ← نص</option><option value="ht">هيكس ← نص</option></select>')
-   +fld('الإدخال','<textarea id="in" placeholder="اكتب هنا…">Nabras</textarea>')+outBox();
+   +fld('الإدخال','<textarea id="in" placeholder="اكتب هنا…">Dark Sector</textarea>')+outBox();
   const run=()=>{const v=el.querySelector('#in').value,m=el.querySelector('#mode').value,out=el.querySelector('#out');
     try{
       if(m==='tb')out.textContent=[...new TextEncoder().encode(v)].map(b=>b.toString(2).padStart(8,'0')).join(' ');
@@ -1877,7 +1966,7 @@ document.addEventListener('click',e=>{
 let matrixOn=!reduced;
 (function(){
   const cv=$('#matrixRain'),ctx=cv.getContext('2d');
-  const chars='نبراسكورخفيماتريكس01アイウエオカキクケコサシスセソ<>/\\|#$%&@*+=ﾊﾐﾋｰｳｼﾅﾓﾆｻﾜﾂｵﾘ';
+  const chars='المنطقةالمظلمةماتريكس01アイウエオカキクケコサシスセソ<>/\\|#$%&@*+=ﾊﾐﾋｰｳｼﾅﾓﾆｻﾜﾂｵﾘ';
   let density=1,rainColor='#39ff88',cols=[],speedMul=1,rainMode='repel';
   const mouse={x:-9999,y:-9999,active:false};const particles=[],ripples=[];
   const FONT=21;
@@ -2052,7 +2141,7 @@ addEventListener('pointerdown',e=>{
     if(p>=1){verified=true;btn.classList.add('verified');
       btn.querySelector('span').textContent='✅';
       btn.title='تم التحقق من الهوية';
-      toast('تم التحقق من الهوية ✅ أهلاً بيك في الجزء الخفي');
+      toast('تم التحقق من الهوية ✅ أهلاً بيك في المنطقة المظلمة');
       logTerm('biometric scan: identity VERIFIED');
       showAccessStamp();beep(880,.12,'sine',.06);
       setTimeout(()=>beep(1320,.16,'sine',.06),130);return;}
@@ -2066,9 +2155,9 @@ addEventListener('pointerdown',e=>{
 /* ---------- Shortcuts + easter egg ---------- */
 function triggerEasterEgg(){
   document.body.classList.add('glitch-storm');showAccessStamp();
-  toast('💀 اكتشفت السر! نبراس كور يرحب بيك يا هاكر');
+  toast('💀 اكتشفت السر! المنطقة المظلمة بترحب بيك يا هاكر');
   logTerm('EASTER EGG unlocked — welcome, operator');
-  if(window.__termPrint)window.__termPrint('💀 SECRET UNLOCKED — أهلاً بيك يا هاكر نبراس','big');
+  if(window.__termPrint)window.__termPrint('💀 SECRET UNLOCKED — أهلاً بيك يا هاكر المنطقة المظلمة','big');
   beep(440,.1);setTimeout(()=>beep(660,.1),110);setTimeout(()=>beep(990,.18),220);
   setTimeout(()=>document.body.classList.remove('glitch-storm'),2400);
 }
@@ -2088,7 +2177,7 @@ function triggerEasterEgg(){
     konami.push(e.key);konami=konami.slice(-KONAMI.length);
     if(konami.join()===KONAMI.join()){triggerEasterEgg();konami=[];return;}
     if(e.key.length===1){typed=(typed+e.key).slice(-12);
-      if(typed.endsWith('نبراس')){triggerEasterEgg();typed='';return;}}
+      if((typed.endsWith('مظلمة')||typed.endsWith('dark'))){triggerEasterEgg();typed='';return;}}
     if(e.key==='1')switchMode('mission');
     else if(e.key==='2')switchMode('galaxy');
     else if(e.key==='3')switchMode('tools');
@@ -2165,7 +2254,7 @@ window.__openTerm=()=>{if(window.__osOpenApp)window.__osOpenApp('terminal');};
 </script>
 <script>
 (function(){
-/* ================= NABRAS CORE OS v4 ================= */
+/* ================= DARK SECTOR OS v5 ================= */
 document.body.classList.add('os');
 window.__opsVisible=false;window.__galaxyVisible=false;
 const desktop=$('#desktop'),winLayer=$('#winLayer'),taskApps=$('#taskApps');
@@ -2204,14 +2293,14 @@ function notify(title,msg,ms=4600){
 let zTop=20;const wins=new Map();let winSeq=0;
 const APPS={
   ops:{icon:'🛰️',name:'غرفة العمليات',w:1060,h:700},
-  galaxy:{icon:'🌌',name:'مجرة نبراس',w:1060,h:720},
+  galaxy:{icon:'🌌',name:'مجرة القطاع المظلم',w:1060,h:720},
   tools:{icon:'🧰',name:'منصة الأدوات',w:1080,h:720},
-  company:{icon:'💀',name:'تيرمينال الشركة',w:720,h:520},
+  company:{icon:'💀',name:'تيرمينال التحكم',w:720,h:520},
   terminal:{icon:'🐧',name:'تيرمينال لينكس',w:880,h:580},
   files:{icon:'🗂️',name:'مدير الملفات',w:880,h:600},
   sysmon:{icon:'📊',name:'مراقب النظام',w:920,h:620},
   settings:{icon:'⚙️',name:'الإعدادات',w:720,h:640},
-  about:{icon:'🗼',name:'عن النظام',w:760,h:560},
+  about:{icon:'💀',name:'عن النظام',w:760,h:560},
   cmdref:{icon:'📚',name:'مرجع أوامر لينكس',w:980,h:700},
 };
 function focusWin(id){
@@ -2383,7 +2472,7 @@ desktop.addEventListener('contextmenu',e=>{
   e.preventDefault();
   const m=$('#ctxMenu');
   m.innerHTML=`
-    <button type="button" data-act="company">💀 تيرمينال الشركة</button>
+    <button type="button" data-act="company">💀 تيرمينال التحكم</button>
     <button type="button" data-act="terminal">🐧 تيرمينال لينكس</button>
     <button type="button" data-act="ops">🛰️ غرفة العمليات</button>
     <button type="button" data-act="refresh">📡 تحديث حالة المواقع</button>
@@ -2395,7 +2484,7 @@ desktop.addEventListener('contextmenu',e=>{
     <button type="button" data-act="wall-void">⬛ خلفية سوداء</button>
     <div class="ctx-sep"></div>
     <button type="button" data-act="settings">⚙️ الإعدادات</button>
-    <button type="button" data-act="about">🗼 عن نبراس كور</button>`;
+    <button type="button" data-act="about">💀 عن المنطقة المظلمة</button>`;
   m.classList.add('open');
   m.style.left=Math.min(e.clientX,innerWidth-250)+'px';
   m.style.top=Math.min(e.clientY,innerHeight-430)+'px';
@@ -2442,11 +2531,20 @@ renderWidgetSites();setInterval(renderWidgetSites,4000);
 })();
 
 /* ---------- lock / power ---------- */
-/* ---------- lock / power (v4: real password gate) ---------- */
+/* ---------- lock / power (v5: real password gate) ---------- */
 let unlocked=false;
 const GATE_HASH='1627817ce45c8da78e03791b89f26c3335f2143b51a168ed54ac25dc3b5932a4';
 const GATE_KEY='nabrascore.unlocked.v4';
 let gateFails=0,gateLockoutUntil=0,gateBusy=false;
+const GATE_AUDIT_KEY='darksector.audit.v1';
+function gateAuditRecord(type,detail){
+  try{
+    const events=JSON.parse(sessionStorage.getItem(GATE_AUDIT_KEY)||'[]');
+    events.push({time:new Date().toISOString(),type,detail:String(detail||'')});
+    sessionStorage.setItem(GATE_AUDIT_KEY,JSON.stringify(events.slice(-160)));
+  }catch(e){}
+}
+
 async function sha256Hex(text){
   const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text));
   return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');
@@ -2470,15 +2568,17 @@ function showLock(force){
 }
 function unlock(how){
   $('#lockScreen').classList.remove('show');unlocked=true;
+  gateAuditRecord('gate-unlocked',how);
   sessionStorage.setItem(GATE_KEY,'1');
   showAccessStamp();beep(880,.12,'sine',.06);
   setTimeout(()=>beep(1320,.16,'sine',.06),130);
-  notify('🗼 أهلاً بيك في نبراس كور','تم منح كل الأذونات يا مشغّل 💀 عندك تيرمينالين: الشركة 💀 ولينكس 🐧 — اكتب help في أي واحد.');
+  notify('💀 أهلاً بيك في المنطقة المظلمة','تم منح كل الأذونات يا مشغّل 💀 عندك تيرمينالين: التحكم 💀 ولينكس 🐧 — اكتب help في أي واحد.');
   logTerm('operator unlocked desktop via '+how);
   if(!wins.size){openApp('ops');setTimeout(()=>openApp('company'),350);setTimeout(()=>openApp('terminal'),700);}
 }
 function gateDenied(){
   gateFails++;gateAttempts();
+  gateAuditRecord('gate-failed','محاولة كلمة سر فاشلة رقم '+gateFails);
   const card=document.querySelector('.lock-card'),scr=$('#lockScreen');
   card.classList.remove('denied');void card.offsetWidth;card.classList.add('denied');
   scr.classList.add('denied-flash');
@@ -2496,6 +2596,7 @@ function gateDenied(){
   ];
   if(gateFails>=5){
     gateLockoutUntil=Date.now()+30000;
+    gateAuditRecord('gate-lockout','قفل أمني مؤقت 30 ثانية بعد 5 محاولات');
     const pass=$('#lockPass'),go=$('#lockGo'),bar=$('#lockoutBar');
     pass.disabled=true;go.disabled=true;bar.style.display='block';
     gateMsg('🔒 قفل أمني مؤقت — استنى العدّاد يخلص وحاول تاني.');
@@ -2555,7 +2656,7 @@ $('#lockForm').addEventListener('submit',async e=>{
     unlock('password');
   }else gateDenied();
 });
-(function(){ /* fingerprint is decorative in v4 — password only */
+(function(){ /* fingerprint is decorative in v5 — password only */
   const btn=$('#lockFinger');if(!btn)return;
   btn.addEventListener('pointerdown',e=>{
     e.preventDefault();
@@ -2574,21 +2675,21 @@ async function powerSequence(kind){
   const scr=$('#powerScreen'),log=$('#powerLog'),btn=$('#powerBtn'),msg=$('#powerMsg');
   scr.classList.add('show');btn.style.display='none';msg.textContent='';log.textContent='';
   const lines=kind==='shutdown'
-    ?['[ OK ] Stopping NABRAS CORE services…','[ OK ] Closing galaxy uplink…',
-      '[ OK ] Saving virtual filesystem…','[ OK ] Unmounting /dev/nabras…',
-      'System halted. الجزء الخفي نام 😴']
-    :['NABRAS CORE BIOS v4.0 — memory test OK','Loading kernel nabras-6.6.6-core…',
-      '[ OK ] Mounted /dev/nabras','[ OK ] Matrix rain service started',
+    ?['[ OK ] Stopping DARK SECTOR services…','[ OK ] Closing galaxy uplink…',
+      '[ OK ] Saving virtual filesystem…','[ OK ] Unmounting /dev/darksector…',
+      'System halted. المنطقة المظلمة نام 😴']
+    :['DARK SECTOR BIOS v5.0 — memory test OK','Loading kernel dark-6.6.6-sector…',
+      '[ OK ] Mounted /dev/darksector','[ OK ] Matrix rain service started',
       '[ OK ] Galaxy uplink established (6 planets)','[ OK ] Tools arsenal: 24 units ready',
-      '[ OK ] Terminal shell ready','Starting NABRAS CORE OS…'];
+      '[ OK ] Terminal shell ready','Starting DARK SECTOR OS…'];
   for(const l of lines){log.textContent+=l+'\n';beep(520,.05,'square',.02);await sleepOS(340);}
   if(kind==='shutdown'){
     msg.textContent='اضغط زرار الباور للتشغيل ⏻';btn.style.display='block';
     btn.onclick=async()=>{btn.style.display='none';msg.textContent='';
       log.textContent='';
-      for(const l of ['Power on…','NABRAS CORE BIOS v4.0 — memory test OK',
+      for(const l of ['Power on…','DARK SECTOR BIOS v5.0 — memory test OK',
         '[ OK ] Matrix rain service started','[ OK ] Galaxy uplink established',
-        'Starting NABRAS CORE OS…']){log.textContent+=l+'\n';await sleepOS(340);}
+        'Starting DARK SECTOR OS…']){log.textContent+=l+'\n';await sleepOS(340);}
       scr.classList.remove('show');showLock(true);};
   }else{await sleepOS(300);scr.classList.remove('show');showLock(true);}
 }
@@ -2609,7 +2710,7 @@ $('#smShutdown').addEventListener('click',()=>powerSequence('shutdown'));
 /* ---------- settings app ---------- */
 function buildSettings(body){
   body.innerHTML=`
-   <h3 style="font-size:22px;color:#eafff2">⚙️ إعدادات نبراس كور</h3>
+   <h3 style="font-size:22px;color:#eafff2">⚙️ إعدادات المنطقة المظلمة</h3>
    <p style="color:var(--muted);font-weight:700;margin:6px 0 8px">كل الإعدادات بتتحفظ على جهازك تلقائياً.</p>
    <div class="set-row"><div class="set-lb"><b>🎨 لون الثيم</b><small>لون التوهج والمطر والواجهة</small></div>
      <div class="sw-row" id="themeSw">
@@ -2651,7 +2752,7 @@ function buildSettings(body){
   body.querySelectorAll('.theme-sw').forEach(b=>b.addEventListener('click',()=>{
     applyTheme(b.dataset.theme,true);
     body.querySelectorAll('.theme-sw').forEach(x=>x.classList.toggle('on',x===b));
-    notify('🎨 الثيم اتغير','لون نبراس كور الجديد اشتغل في كل حتة.');
+    notify('🎨 الثيم اتغير','لون المنطقة المظلمة الجديد اشتغل في كل حتة.');
   }));
   const range=body.querySelector('#rainRange'),val=body.querySelector('#rainVal');
   range.addEventListener('input',()=>{const v=range.value/100;
@@ -2750,7 +2851,7 @@ function buildDefaultFS(){
   SITES.forEach((s,i)=>{
     projects[folderNames[i]]=dirNode({
       'README.md':fileNode(
-`# ${s.icon} ${s.name}\n\n${s.desc}\n\nالرابط: ${s.url}\nالوسوم: ${s.tags.join(' · ')}\n\nمن مشاريع نبراس تك — الجزء الخفي بيحييك 🗼\n`),
+`# ${s.icon} ${s.name}\n\n${s.desc}\n\nالرابط: ${s.url}\nالوسوم: ${s.tags.join(' · ')}\n\nمن المشاريع المراقبة — المنطقة المظلمة بتحييك 💀\n`),
       'link.url':fileNode(s.url+'\n'),
     });
   });
@@ -2759,7 +2860,7 @@ function buildDefaultFS(){
       projects:dirNode(projects),
       documents:dirNode({
         'welcome.txt':fileNode(
-`أهلاً بيك في نبراس كور — الجزء الخفي 🗼
+`أهلاً بيك في المنطقة المظلمة — DARK SECTOR 💀
 
 ده نظام ملفات افتراضي حقيقي جوه متصفحك:
 - اعمل ملفات بـ echo "نص" > file.txt
@@ -2769,23 +2870,23 @@ function buildDefaultFS(){
 
 اكتب help في التيرمينال عشان تشوف كل الأوامر.
 `),
-        'secrets.txt':fileNode('السر الحقيقي؟ نبراس تك بتكبر كل يوم 🚀\nجرّب أمر secret في التيرمينال…\n'),
-        'todo.md':fileNode('# مهام المشغّل\n\n- [x] بناء نبراس كور\n- [x] ترقية التيرمينال للينكس كامل\n- [ ] تقديم شفوي للمس والمديرة\n- [ ] غزو العالم (بهدوء) 🌍\n'),
+        'secrets.txt':fileNode('السر الحقيقي؟ المنطقة المظلمة بتكبر كل يوم 🚀\nجرّب أمر secret في التيرمينال…\n'),
+        'todo.md':fileNode('# مهام المشغّل\n\n- [x] بناء المنطقة المظلمة\n- [x] ترقية التيرمينال للينكس كامل\n- [ ] تقديم شفوي للمس والمديرة\n- [ ] غزو العالم (بهدوء) 🌍\n'),
       }),
       downloads:dirNode({}),
-      '.bashrc':fileNode('# NABRAS CORE shell config\nexport PS1="root@nabras-core"\nalias ll="ls -la"\nalias cls="clear"\n'),
+      '.bashrc':fileNode('# DARK SECTOR shell config\nexport PS1="root@dark-sector"\nalias ll="ls -la"\nalias cls="clear"\n'),
     })}),
     etc:dirNode({
-      hostname:fileNode('nabras-core\n'),
-      'os-release':fileNode('NAME="NABRAS CORE OS"\nVERSION="4.0 (Hidden Sector)"\nID=nabras\nPRETTY_NAME="NABRAS CORE OS 4.0 — الجزء الخفي"\n'),
-      motd:fileNode('🗼 NABRAS CORE — الجزء الخفي من نبراس تك\nاكتب help لعرض الأوامر، و neofetch لعرض مواصفات النظام.\n'),
+      hostname:fileNode('dark-sector\n'),
+      'os-release':fileNode('NAME="DARK SECTOR OS"\nVERSION="5.0 (Dark Sector)"\nID=darksector\nPRETTY_NAME="DARK SECTOR OS 5.0 — المنطقة المظلمة"\n'),
+      motd:fileNode('💀 DARK SECTOR — المنطقة المظلمة\nاكتب help لعرض الأوامر، و neofetch لعرض مواصفات النظام.\n'),
     }),
     var:dirNode({log:dirNode({
-      'core.log':fileNode('[boot] NABRAS CORE OS 3.0 started\n[ok] matrix rain service\n[ok] galaxy uplink: 6 planets\n[ok] tools arsenal: 24 units\n[ok] terminal shell ready\n'),
-      'access.log':fileNode('operator login: ahmed (root)\naccess granted to hidden sector\n'),
+      'core.log':fileNode('[boot] DARK SECTOR OS 3.0 started\n[ok] matrix rain service\n[ok] galaxy uplink: 6 planets\n[ok] tools arsenal: 24 units\n[ok] terminal shell ready\n'),
+      'access.log':fileNode('operator login: ahmed (root)\naccess granted to dark sector\n'),
     })}),
     usr:dirNode({bin:dirNode({
-      nabras:fileNode('#!/bin/nabras\necho "نبراس تك — تطبيقات بسيطة بتحل مشاكل حقيقية"\n'),
+      darksector:fileNode('#!/bin/darksector\necho "المنطقة المظلمة — DARK SECTOR: كل الأذونات ممنوحة"\n'),
     })}),
     tmp:dirNode({}),
   });
@@ -2971,23 +3072,23 @@ function neofetchText(){
 '    / / /\\ \\ \\    ',
 '   / / /  \\ \\ \\   ',
 '  /_/_/____\\_\\_\\  ',
-'   |  NABRAS  |   ',
-'   |   CORE   |   ',
+'   |   DARK   |   ',
+'   |  SECTOR  |   ',
 '   |__________|   ',
 '  ~~~~~~~~~~~~~~  ',
   ].join('\n')+'\n\n'+
-`ahmed@nabras-core
+`ahmed@dark-sector
 -----------------
-OS: NABRAS CORE OS 4.0 — الجزء الخفي
-Host: nabras-tech (hidden sector)
-Kernel: nabras-6.6.6-core
+OS: DARK SECTOR OS 5.0 — المنطقة المظلمة
+Host: dark-sector (restricted)
+Kernel: dark-6.6.6-sector
 Uptime: ${mm}:${ss}
-Shell: nabras-sh 4.0
-DE: Nabras Desktop (matrix rain)
-WM: nabras-wm (draggable windows)
-Terminal: nabras-term — Linux كامل
+Shell: dark-sh 5.0
+DE: Dark Sector Desktop (matrix rain)
+WM: dark-wm (draggable windows)
+Terminal: dark-term — Linux كامل
 CPU: مخيلة أحمد (∞ cores)
-Memory: ذكريات نبراس تك
+Memory: ذاكرة القطاع المظلم
 Projects: 6 منشورة ولايف
 Tools: ${TOOLS.length} أداة شغالة
 Theme: ${settings.theme} / rain ${settings.rain.toFixed(2)}x`;
@@ -2997,7 +3098,7 @@ function buildAbout(body){
     <div class="row" style="margin-top:18px">
       <button type="button" class="btn" id="aboutTerm">💻 افتح التيرمينال</button>
       <a class="btn ghost" target="_blank" rel="noopener"
-        href="https://ahmedpoints111asa-web.github.io/nabras-tech-showcase/">🗼 موقع نبراس الرسمي</a>
+        href="https://ahmedpoints111asa-web.github.io/nabras-tech-showcase/">🌐 موقع المشاريع الرسمي</a>
     </div>`;
   body.querySelector('#aboutTxt').textContent=neofetchText();
   body.querySelector('#aboutTerm').addEventListener('click',()=>openApp('terminal'));
@@ -3007,8 +3108,8 @@ function buildAbout(body){
 /* ---------- Linux terminal: shell core ---------- */
 const shell={
   cwd:'/home/ahmed',
-  env:{USER:'ahmed',HOME:'/home/ahmed',HOSTNAME:'nabras-core',SHELL:'/bin/nabras-sh',
-    TERM:'nabras-term',LANG:'ar_EG.UTF-8',PATH:'/usr/bin:/bin:/home/ahmed/projects'},
+  env:{USER:'ahmed',HOME:'/home/ahmed',HOSTNAME:'dark-sector',SHELL:'/bin/dark-sh',
+    TERM:'dark-term',LANG:'ar_EG.UTF-8',PATH:'/usr/bin:/bin:/home/ahmed/projects'},
   aliases:{ll:'ls -la',cls:'clear',la:'ls -a'},
   history:[],histIdx:-1,cancelled:false,topTimer:null,busy:false,
 };
@@ -3021,7 +3122,7 @@ function termPrint(text,cls){
   termOutEl.scrollTop=termOutEl.scrollHeight;
 }
 window.__termPrint=termPrint;
-function promptText(){return 'root@nabras-core:'+shortPath(shell.cwd)+'# ';}
+function promptText(){return 'root@dark-sector:'+shortPath(shell.cwd)+'# ';}
 function syncPrompt(){if(termPromptEl)termPromptEl.textContent=promptText();}
 
 function splitTop(line,sep){
@@ -3038,7 +3139,7 @@ function splitTop(line,sep){
   out.push(cur);return out.map(s=>s.trim()).filter(Boolean);
 }
 function tokenize(s){
-  const toks=[];let cur='',q=null,has=false,quoted=false;
+  const toks=[];let cur='',q=null,has=false,quoted=false,singleQuoted=false;
   for(let i=0;i<s.length;i++){
     const c=s[i];
     if(q==="'"){if(c==="'")q=null;else cur+=c;continue;}
@@ -3047,15 +3148,16 @@ function tokenize(s){
       else if(c==='\\'&&i+1<s.length&&(s[i+1]==='"'||s[i+1]==='\\'))cur+=s[++i];
       else cur+=c;
       continue;}
-    if(c==='"'||c==="'"){q=c;has=true;quoted=true;continue;}
-    if(/\s/.test(c)){if(has||cur){toks.push((quoted?'\u0001':'')+cur);cur='';has=false;quoted=false;}continue;}
+    if(c==='"'||c==="'"){q=c;has=true;quoted=true;if(c==="'")singleQuoted=true;continue;}
+    if(/\s/.test(c)){if(has||cur){toks.push((singleQuoted?'\u0003':quoted?'\u0001':'')+cur);cur='';has=false;quoted=false;singleQuoted=false;}continue;}
     if(c==='\\'&&i+1<s.length){cur+=s[++i];has=true;continue;}
     cur+=c;has=true;
   }
-  if(has||cur)toks.push((quoted?'\u0001':'')+cur);
+  if(has||cur)toks.push((singleQuoted?'\u0003':quoted?'\u0001':'')+cur);
   return toks;
 }
 function expandToken(tok){
+  if(tok.startsWith('\u0003'))return tok;
   let t=tok.replace(/\$\{(\w+|\?)\}|\$(\w+|\?)/g,(m,a,b)=>{
     const k=a||b;
     if(k==='PWD')return shell.cwd;
@@ -3069,8 +3171,8 @@ function expandToken(tok){
 function expandGlob(toks){
   const out=[];
   for(const raw of toks){
-    const t=raw.startsWith('\u0001')?raw.slice(1):raw;
-    if(!raw.startsWith('\u0001')&&t.includes('*')&&!t.includes('/')){
+    const t=(raw.startsWith('\u0001')||raw.startsWith('\u0003'))?raw.slice(1):raw;
+    if(!raw.startsWith('\u0001')&&!raw.startsWith('\u0003')&&t.includes('*')&&!t.includes('/')){
       const node=getNode(shell.cwd);
       const rx=new RegExp('^'+t.replace(/[.+^${}()|[\]\\]/g,'\\$&').replace(/\*/g,'.*')+'$');
       const hits=node&&node.type==='dir'
@@ -3113,7 +3215,7 @@ const MAN={
  uptime:['uptime','مدة تشغيل الجلسة.'],
  ps:['ps','العمليات الشغالة (محاكاة).'],
  top:['top','مراقب عمليات حي — اضغط q للخروج (محاكاة).'],
- neofetch:['neofetch','عرض مواصفات النظام بشعار نبراس.'],
+ neofetch:['neofetch','عرض مواصفات النظام بشعار المنطقة المظلمة.'],
  env:['env','عرض متغيرات البيئة.'],
  export:['export NAME=value','تعيين متغير بيئة.'],
  alias:['alias [name=command]','عرض أو تعريف اختصارات أوامر.'],
@@ -3123,8 +3225,8 @@ const MAN={
  apt:['apt update|install <pkg>','مدير حزم مرح — تثبيت وهمي للمتعة.'],
  ping:['ping <host|project>','فحص حقيقي لزمن الاستجابة (4 حزم).'],
  curl:['curl <url>','جلب محتوى رابط (لو الموقع يسمح CORS).'],
- open:['open <project>','فتح مشروع نبراس في تاب جديد.'],
- status:['status','فحص حقيقي لمواقع نبراس الستة.'],
+ open:['open <project>','فتح مشروع مراقب في تاب جديد.'],
+ status:['status','فحص حقيقي للمواقع الستة المراقبة.'],
  scan:['scan','مسح درامي ثم فحص حقيقي.'],
  matrix:['matrix on|off','تشغيل/إيقاف مطر الماتريكس.'],
  theme:['theme green|cyan|gold|red','تغيير لون ثيم النظام.'],
@@ -3132,8 +3234,8 @@ const MAN={
  sound:['sound','تبديل أصوات النقر.'],
  secret:['secret','…'],
  exit:['exit','إغلاق نافذة التيرمينال.'],
- reboot:['reboot','إعادة تشغيل نبراس كور.'],
- shutdown:['shutdown','إيقاف تشغيل نبراس كور.'],
+ reboot:['reboot','إعادة تشغيل المنطقة المظلمة.'],
+ shutdown:['shutdown','إيقاف تشغيل المنطقة المظلمة.'],
 };
 const AR_ALIASES={'مساعدة':'help','حالة':'status','فحص':'scan','افتح':'open','مجرة':'galaxy',
   'عمليات':'ops','أدوات':'tools','امسح':'clear','تاريخ':'date','سر':'secret','خروج':'exit',
@@ -3147,7 +3249,7 @@ function lsLong(name,node){
   const mon=d.toLocaleString('en-US',{month:'short'});
   const day=String(d.getDate()).padStart(2,' ');
   const time=d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
-  return `${perm} 1 ahmed nabras ${size} ${mon} ${day} ${time} ${name}${isDir?'/':''}`;
+  return `${perm} 1 ahmed darksector ${size} ${mon} ${day} ${time} ${name}${isDir?'/':''}`;
 }
 function treeLines(path,prefix,depth){
   const node=getNode(path);if(!node||node.type!=='dir'||depth>6)return [];
@@ -3166,7 +3268,7 @@ function cloneNode(node){return JSON.parse(JSON.stringify(node));}
 const COMMANDS={
   help(args,stdin,ctx){
     const rows=Object.keys(MAN).sort();
-    const lines=['💀 NABRAS CORE SHELL — الأوامر المتاحة / COMMANDS',''];
+    const lines=['💀 DARK SECTOR SHELL — الأوامر المتاحة / COMMANDS',''];
     for(let i=0;i<rows.length;i+=4)
       lines.push('  '+rows.slice(i,i+4).map(c=>c.padEnd(11,' ')).join(''));
     lines.push('','أوامر عربية: مساعدة · حالة · فحص · افتح · مجرة · عمليات · أدوات · ملفات · سر');
@@ -3179,14 +3281,14 @@ const COMMANDS={
     const c=(args[0]||'').toLowerCase();
     if(!c)return 'استخدام: man <command> — مثال: man ls';
     if(!MAN[c]){ctx.err('مفيش صفحة دليل لـ '+c);return '';}
-    return c.toUpperCase()+'(1) — NABRAS CORE MANUAL\n\nالاستخدام:\n  '+MAN[c][0]+'\n\nالوصف:\n  '+MAN[c][1];
+    return c.toUpperCase()+'(1) — DARK SECTOR MANUAL\n\nالاستخدام:\n  '+MAN[c][0]+'\n\nالوصف:\n  '+MAN[c][1];
   },
   pwd(){return shell.cwd;},
-  whoami(){return 'ahmed (root) — مشغّل نبراس كور، الجزء الخفي 💀';},
-  hostname(){return 'nabras-core';},
+  whoami(){return 'ahmed (root) — مشغّل المنطقة المظلمة 💀';},
+  hostname(){return 'dark-sector';},
   uname(args){return args.includes('-a')
-    ?'NABRAS-CORE nabras-core 6.6.6-hidden #1 SMP PREEMPT nabras/x86_64 GNU/Linux'
-    :'NABRAS-CORE';},
+    ?'DARK-SECTOR dark-sector 6.6.6-dark #1 SMP PREEMPT darksector/x86_64 GNU/Linux'
+    :'DARK-SECTOR';},
   date(){return new Date().toLocaleString('ar-EG',{dateStyle:'full',timeStyle:'medium'})
     +'\n'+new Date().toString();},
   cal(){
@@ -3239,7 +3341,7 @@ const COMMANDS={
     if(!flags.includes('a'))names=names.filter(n=>!n.startsWith('.'));
     if(flags.includes('l')){
       const lines=['total '+names.length];
-      if(flags.includes('a'))lines.push('drwxr-xr-x 1 ahmed nabras       0 .','drwxr-xr-x 1 ahmed nabras       0 ..');
+      if(flags.includes('a'))lines.push('drwxr-xr-x 1 ahmed darksector       0 .','drwxr-xr-x 1 ahmed darksector       0 ..');
       names.forEach(n=>lines.push(lsLong(n,node.children[n])));
       return lines.join('\n');
     }
@@ -3420,9 +3522,9 @@ function headTail(args,stdin,ctx,isHead){
 
 
 Object.assign(MAN,{
-  galaxy:['galaxy','فتح نافذة مجرة نبراس.'],ops:['ops','فتح غرفة العمليات.'],
+  galaxy:['galaxy','فتح نافذة مجرة القطاع المظلم.'],ops:['ops','فتح غرفة العمليات.'],
   tools:['tools','فتح منصة الأدوات.'],files:['files','فتح مدير الملفات.'],
-  settings:['settings','فتح الإعدادات.'],about:['about','عن نبراس كور.'],company:['company','فتح تيرمينال الشركة.'],
+  settings:['settings','فتح الإعدادات.'],about:['about','عن المنطقة المظلمة.'],company:['company','فتح تيرمينال التحكم.'],
   df:['df','مساحة القرص (افتراضية).'],du:['du [path]','حجم فولدر من نظام الملفات الافتراضي.'],
   free:['free','الذاكرة (محاكاة).'],id:['id','هوية المستخدم والمجموعات.'],
   vim:['vim <file>','محرر… بس عندنا مدير ملفات ألطف 😄'],
@@ -3433,7 +3535,7 @@ async function statusLines(ctx,staged){
       '[*] فتح قنوات مشفرة مع 6 عقد…','[*] بدء الفحص الحقيقي الآن:']){
       if(shell.cancelled)return;
       ctx.print(l,'t-warn');beep(520,.07);await sleepSh(420);}
-  }else ctx.print('[*] فحص مواقع نبراس الحقيقي…','t-warn');
+  }else ctx.print('[*] فحص المواقع المراقبة الحقيقي…','t-warn');
   await pingAll();
   SITES.forEach(s=>ctx.print(
     `  ${s.state==='off'?'[✗]':'[✓]'} ${s.name} — `+
@@ -3447,7 +3549,7 @@ async function statusLines(ctx,staged){
 Object.assign(COMMANDS,{
   ps(){
     const rows=[['matrix-rain','running'],['galaxy-engine','running'],['globe-renderer','running'],
-      ['tools-arsenal','sleeping'],['nabras-sh','running'],['status-pinger','running'],
+      ['tools-arsenal','sleeping'],['dark-sh','running'],['status-pinger','running'],
       ['threat-map-sim','running'],['window-manager','running']];
     return '  PID TTY          TIME CMD\n'+rows.map(([n,st],i)=>
       String(1000+i*137).padStart(5)+' pts/0    00:0'+i+':1'+i+' '+n+' ('+st+')').join('\n')
@@ -3457,8 +3559,8 @@ Object.assign(COMMANDS,{
     if(shell.topTimer)return 'top شغال أصلاً — اضغط q للخروج';
     const render=()=>{
       const rows=[['matrix-rain'],['galaxy-engine'],['globe-renderer'],['tools-arsenal'],
-        ['nabras-sh'],['status-pinger'],['window-manager']];
-      return 'top — NABRAS CORE (محاكاة) — اضغط q أو Ctrl+C للخروج\n'
+        ['dark-sh'],['status-pinger'],['window-manager']];
+      return 'top — DARK SECTOR (محاكاة) — اضغط q أو Ctrl+C للخروج\n'
         +'  PID USER      %CPU  %MEM     TIME+ COMMAND\n'
         +rows.map(([n],i)=>String(1000+i*137).padStart(5)+' ahmed     '
           +(Math.random()*22).toFixed(1).padStart(5)+'  '+(Math.random()*9).toFixed(1).padStart(4)
@@ -3472,11 +3574,11 @@ Object.assign(COMMANDS,{
     return null;
   },
   neofetch(){return neofetchText();},
-  id(){return 'uid=0(ahmed) gid=0(nabras) groups=0(nabras),27(sudo),1000(operators)';},
+  id(){return 'uid=0(ahmed) gid=0(darksector) groups=0(darksector),27(sudo),1000(operators)';},
   df(){
     const used=nodeSize(VFS);
     return 'Filesystem      Size  Used Avail Use% Mounted on\n'
-      +'/dev/nabras     ∞     '+fmtSize(used).padEnd(6)+'∞      1% /\n'
+      +'/dev/darksector     ∞     '+fmtSize(used).padEnd(6)+'∞      1% /\n'
       +'tmpfs           512M  0     512M   0% /tmp\n(نظام ملفات افتراضي في متصفحك)';
   },
   du(args,stdin,ctx){
@@ -3511,26 +3613,26 @@ Object.assign(COMMANDS,{
   async apt(args,stdin,ctx){
     const sub=args[0];
     if(sub==='update'){
-      for(const l of ['Hit:1 https://repo.nabras.tech core InRelease',
-        'Get:2 https://repo.nabras.tech galaxy Packages [42 kB]',
-        'Get:3 https://repo.nabras.tech tools Packages [24 kB]',
+      for(const l of ['Hit:1 https://repo.dark-sector.local core InRelease',
+        'Get:2 https://repo.dark-sector.local galaxy Packages [42 kB]',
+        'Get:3 https://repo.dark-sector.local tools Packages [24 kB]',
         'Reading package lists… Done','كل الحزم محدثة ✅ (محاكاة مرح)']){
         if(shell.cancelled)return null;
         ctx.print(l,'t-dim');await sleepSh(380);}
       return null;
     }
     if(sub==='install'){
-      const pkg=args[1]||'nabras-power';
+      const pkg=args[1]||'dark-power';
       for(const l of ['Reading package lists… Done','Building dependency tree… Done',
         'The following NEW packages will be installed:','  '+pkg,
-        'Get:1 https://repo.nabras.tech '+pkg+' [1,337 kB]',
+        'Get:1 https://repo.dark-sector.local '+pkg+' [1,337 kB]',
         'Unpacking '+pkg+'…','Setting up '+pkg+'…',
         '✅ تم تثبيت '+pkg+' بنجاح (محاكاة — مفيش حاجة اتثبتت فعلياً)']){
         if(shell.cancelled)return null;
         ctx.print(l,'t-dim');await sleepSh(360);}
       beep(990,.12);return null;
     }
-    return 'apt — مدير حزم نبراس المرح\nاستخدام: apt update | apt install <package>';
+    return 'apt — مدير حزم المنطقة المظلمة المرح\nاستخدام: apt update | apt install <package>';
   },
   async ping(args,stdin,ctx){
     const target=(args.find(a=>!a.startsWith('-'))||'').toLowerCase();
@@ -3589,13 +3691,13 @@ Object.assign(COMMANDS,{
   },
   async status(args,stdin,ctx){await statusLines(ctx,false);return null;},
   async scan(args,stdin,ctx){await statusLines(ctx,true);return null;},
-  galaxy(){openApp('galaxy');return 'الدخول إلى مجرة نبراس 🌌';},
+  galaxy(){openApp('galaxy');return 'الدخول إلى مجرة القطاع المظلم 🌌';},
   ops(){openApp('ops');return 'غرفة العمليات 🛰️';},
   tools(){openApp('tools');return 'منصة الأدوات: '+TOOLS.length+' أداة جاهزة 🧰\n'+TOOLS.map(t=>t.name).join(' · ');},
   files(){openApp('files');return 'مدير الملفات 🗂️ — نفس ملفات التيرمينال';},
   settings(){openApp('settings');return 'الإعدادات ⚙️';},
   about(){openApp('about');return neofetchText();},
-  company(){openApp('company');return 'فتح تيرمينال الشركة 💀';},
+  company(){openApp('company');return 'فتح تيرمينال التحكم 💀';},
   linux(){return 'انت أصلاً في تيرمينال لينكس 🐧';},
   matrix(args){
     const a=(args[0]||'').toLowerCase();
@@ -3613,16 +3715,16 @@ Object.assign(COMMANDS,{
   sound(){$('#soundBtn').click();return 'sound toggled 🔊';},
   secret(){termPrint('السر اتفتح…','t-warn');triggerEasterEgg();return null;},
   exit(){closeWin('terminal');return null;},
-  reboot(){termPrint('إعادة تشغيل نبراس كور…','t-warn');
+  reboot(){termPrint('إعادة تشغيل المنطقة المظلمة…','t-warn');
     setTimeout(()=>powerSequence('reboot'),500);return null;},
-  shutdown(){termPrint('إيقاف تشغيل نبراس كور…','t-warn');
+  shutdown(){termPrint('إيقاف تشغيل المنطقة المظلمة…','t-warn');
     setTimeout(()=>powerSequence('shutdown'),500);return null;},
   vim(args){return 'vim؟ احنا في 2026 يا بطل 😄 افتح الملف من مدير الملفات (أمر files) وعدّله براحتك.';},
   nano(args){return COMMANDS.vim(args);},
   emacs(){return 'emacs نظام تشغيل كامل ناقصه محرر 😄 جرّب files.';},
-  ssh(){return 'ssh: الاتصال الوحيد المسموح هنا هو بنبراس كور نفسه — وانت جواه أصلاً 💀';},
+  ssh(){return 'ssh: الاتصال الوحيد المسموح هنا هو بالمنطقة المظلمة نفسه — وانت جواه أصلاً 💀';},
   hack(){return 'ده ثيم بس يا بطل 😄 جرّب scan عشان تفحص مواقعنا احنا، أو ادخل معمل التدريب القانوني.';},
-  python3(){return 'Python 3.12 (محاكاة) — التيرمينال ده شل نبراس، مش مفسر بايثون. جرّب help.';},
+  python3(){return 'Python 3.12 (محاكاة) — التيرمينال ده شل المنطقة المظلمة، مش مفسر بايثون. جرّب help.';},
   node(){return 'Node.js (محاكاة) — جرّب أوامر الشل: help';},
 });
 
@@ -3630,7 +3732,7 @@ Object.assign(COMMANDS,{
 shell.lastExit=0;shell.jobs=[];shell.jobSeq=0;shell.readResolve=null;shell.tailTimer=null;
 shell.services={'matrix-rain':true,'galaxy-engine':true,'globe-renderer':true,
   'tools-arsenal':true,'status-pinger':true,'threat-map-sim':true,'window-manager':true,
-  'nabras-sh':true,'ssh':true,'cron':true};
+  'dark-sh':true,'ssh':true,'cron':true};
 shell.users=['ahmed','root','operator','guest'];
 shell.killed=new Set();
 function v4Text(args,stdin,ctx,cmd){
@@ -3674,7 +3776,7 @@ function v4Math(expr){
 }
 const V4_FORTUNES=[
   'الكود اللي بيشتغل من أول مرة… غالباً محدش جرّبه كفاية 😄',
-  'نبراس تك: تطبيقات بسيطة بتحل مشاكل حقيقية 🗼',
+  'المنطقة المظلمة: كل الأذونات ممنوحة 💀',
   'أحسن وقت تزرع شجرة كان من 20 سنة، وأحسن وقت تكتب كود هو دلوقتي.',
   'الخطأ مش عدوّك، الخطأ رسالة. اقرأها كويس.',
   'شفوي + ضمير = تقييم كامل للطالب 🎙️',
@@ -3684,18 +3786,18 @@ const V4_FORTUNES=[
 ];
 Object.assign(COMMANDS,{
   /* ---- users / identity ---- */
-  groups(){return 'ahmed nabras sudo operators';},
+  groups(){return 'ahmed darksector sudo operators';},
   users(){return shell.users.join(' ');},
-  who(){return 'ahmed    pts/0        '+new Date().toLocaleString('en-GB')+' (hidden-sector)';},
+  who(){return 'ahmed    pts/0        '+new Date().toLocaleString('en-GB')+' (dark-sector)';},
   w(){return ' '+new Date().toLocaleTimeString('en-GB')+' up '+COMMANDS.uptime().split('—')[0].trim()
-    +'\nUSER     TTY      FROM             LOGIN@   IDLE   WHAT\nahmed    pts/0    hidden-sector    now      0.00s  nabras-sh';},
-  last(){return 'ahmed    pts/0    hidden-sector    '+new Date().toDateString()+'   still logged in\n'
-    +'reboot   system boot  nabras-6.6.6     '+new Date().toDateString()+'\nwtmp begins at NABRAS CORE install';},
+    +'\nUSER     TTY      FROM             LOGIN@   IDLE   WHAT\nahmed    pts/0    dark-sector    now      0.00s  dark-sh';},
+  last(){return 'ahmed    pts/0    dark-sector    '+new Date().toDateString()+'   still logged in\n'
+    +'reboot   system boot  dark-6.6.6     '+new Date().toDateString()+'\nwtmp begins at DARK SECTOR install';},
   lastlog(){return 'Username         Port     From             Latest\n'
-    +shell.users.map(u=>u.padEnd(17)+'pts/0    hidden-sector    '+new Date().toDateString()).join('\n');},
-  faillog(){return 'Login failures since last success: (محاولات كلمة سر الجزء الخفي بتتسجل عند البوابة 🔐)';},
+    +shell.users.map(u=>u.padEnd(17)+'pts/0    dark-sector    '+new Date().toDateString()).join('\n');},
+  faillog(){return 'Login failures since last success: (محاولات كلمة سر المنطقة المظلمة بتتسجل عند البوابة 🔐)';},
   su(args){return 'انت أصلاً root يا مشغّل 😎 مفيش أعلى من كده هنا.';},
-  passwd(){return 'passwd: تغيير كلمة سر الشل (محاكاة) — ملحوظة: ده مش بيغيّر كلمة سر بوابة نبراس كور 🔐';},
+  passwd(){return 'passwd: تغيير كلمة سر الشل (محاكاة) — ملحوظة: ده مش بيغيّر كلمة سر بوابة المنطقة المظلمة 🔐';},
   useradd(args,stdin,ctx){const u=args.find(a=>!a.startsWith('-'));
     if(!u){ctx.err('useradd: missing username');return '';}
     if(shell.users.includes(u)){ctx.err('useradd: user '+u+' already exists');return '';}
@@ -3711,43 +3813,43 @@ Object.assign(COMMANDS,{
     +' r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st\n'
     +' 2  0      0 4194304 262144 4194304    0    0    12    34  420  900 24  8 66  2  0\n(محاكاة بصرية)';},
   iostat(){return 'avg-cpu:  %user   %nice %system %iowait  %idle\n           24.10    0.00    8.30    2.10   65.50\n\n'
-    +'Device             tps    kB_read/s    kB_wrtn/s\n/dev/nabras       42.00       512.00       256.00\n(محاكاة بصرية)';},
+    +'Device             tps    kB_read/s    kB_wrtn/s\n/dev/darksector       42.00       512.00       256.00\n(محاكاة بصرية)';},
   lsblk(){return 'NAME        MAJ:MIN RM  SIZE RO TYPE MOUNTPOINTS\n'
-    +'nabras0     254:0    0    ∞  0 disk /\n├─nabras0p1 254:1    0    ∞  0 part /home/ahmed\n'
-    +'└─nabras0p2 254:2    0  512M  0 part /tmp';},
-  mount(){return '/dev/nabras on / type nabrasfs (rw,hidden-sector)\n'
+    +'dark0     254:0    0    ∞  0 disk /\n├─dark0p1 254:1    0    ∞  0 part /home/ahmed\n'
+    +'└─dark0p2 254:2    0  512M  0 part /tmp';},
+  mount(){return '/dev/darksector on / type darkfs (rw,dark-sector)\n'
     +'tmpfs on /tmp type tmpfs (rw,nosuid,nodev)\nproc on /proc type proc (rw)\n'
     +'galaxy on /home/ahmed/projects type uplink (ro,6-planets)';},
   lscpu(){return 'Architecture:            x86_64\nModel name:              مخيلة أحمد ∞-Core\n'
     +'CPU(s):                  ∞\nThread(s) per core:      ∞\nCPU max MHz:             13337.0000\n'
-    +'Virtualization:          NABRAS CORE OS (browser)';},
-  lsusb(){return 'Bus 001 Device 001: ID 1337:0001 NABRAS Foundation Hidden Sector Hub\n'
+    +'Virtualization:          DARK SECTOR OS (browser)';},
+  lsusb(){return 'Bus 001 Device 001: ID 1337:0001 DARK SECTOR Foundation Dark Sector Hub\n'
     +'Bus 001 Device 002: ID 1337:0002 Matrix Rain Controller';},
-  lspci(){return '00:00.0 Host bridge: NABRAS CORE Hidden Sector\n'
+  lspci(){return '00:00.0 Host bridge: DARK SECTOR Dark Sector\n'
     +'00:01.0 VGA compatible controller: Galaxy Engine 3D\n'
     +'00:02.0 Network controller: Uplink 6-Nodes Wireless';},
-  dmidecode(){return 'System Information\n\tManufacturer: Nabras Tech\n\tProduct Name: NABRAS CORE — الجزء الخفي\n'
+  dmidecode(){return 'System Information\n\tManufacturer: Dark Sector Systems\n\tProduct Name: DARK SECTOR — المنطقة المظلمة\n'
     +'\tVersion: 4.0\n\tSerial Number: HIDDEN-SECTOR-001';},
-  sensors(){return 'nabras-thermal-virtual\nAdapter: Virtual device\n'
+  sensors(){return 'dark-thermal-virtual\nAdapter: Virtual device\n'
     +'Core 0:        +42.0°C  (high = +80.0°C)\nMatrix Rain:   +36.5°C\nGalaxy GPU:    +55.0°C\n(محاكاة بصرية)';},
-  acpi(){return 'Battery 0: Charging, 100%, infinite remaining (طاقة نبراس ⚡)';},
+  acpi(){return 'Battery 0: Charging, 100%, infinite remaining (طاقة القطاع المظلم ⚡)';},
   lsmod(){return 'Module                  Size  Used by\nmatrix_rain            65536  1\n'
-    +'galaxy_engine         131072  1\nglobe_renderer         98304  1\ntools_arsenal          49152  1\nnabras_sh              32768  2';},
-  modprobe(args){return 'modprobe: module '+(args[0]||'nabras')+' loaded (محاكاة) ✅';},
-  hostnamectl(){return ' Static hostname: nabras-core\n       Icon name: computer-lighthouse\n'
-    +'         Chassis: hidden-sector\n      Machine ID: nabrascore00000000000000000001\n'
-    +'Operating System: NABRAS CORE OS 4.0\n          Kernel: nabras-6.6.6-core\n    Architecture: x86-64';},
+    +'galaxy_engine         131072  1\nglobe_renderer         98304  1\ntools_arsenal          49152  1\ndark_sh              32768  2';},
+  modprobe(args){return 'modprobe: module '+(args[0]||'darksector')+' loaded (محاكاة) ✅';},
+  hostnamectl(){return ' Static hostname: dark-sector\n       Icon name: computer-dark-sector\n'
+    +'         Chassis: dark-sector\n      Machine ID: darksector00000000000000000001\n'
+    +'Operating System: DARK SECTOR OS 5.0\n          Kernel: dark-6.6.6-sector\n    Architecture: x86-64';},
   timedatectl(){const n=new Date();
     return '               Local time: '+n.toString()+'\n           Universal time: '+n.toUTCString()
       +'\n                 RTC time: '+n.toISOString()+'\n                Time zone: '+
       Intl.DateTimeFormat().resolvedOptions().timeZone+'\nSystem clock synchronized: yes\n              NTP service: active';},
   dmesg(){const n=getNode('/var/log/core.log');
-    return '[    0.000000] NABRAS CORE kernel 6.6.6-hidden booting…\n'
+    return '[    0.000000] DARK SECTOR kernel 6.6.6-dark booting…\n'
       +'[    0.133700] matrix rain driver loaded\n[    0.420000] galaxy uplink: 6 planets detected\n'
-      +'[    0.666000] password gate armed 🔐\n[    1.000000] nabras-sh ready\n'
+      +'[    0.666000] password gate armed 🔐\n[    1.000000] dark-sh ready\n'
       +(n?n.content.split('\n').map((l,i)=>'[    1.'+(100+i)+'] '+l).join('\n'):'');},
   journalctl(args){const n=getNode('/var/log/core.log');
-    return '-- Journal begins at NABRAS CORE boot --\n'+(n?n.content:'(فاضي)');},
+    return '-- Journal begins at DARK SECTOR boot --\n'+(n?n.content:'(فاضي)');},
   /* ---- network ---- */
   ifconfig(){return 'eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500\n'
     +'        inet 10.13.37.1  netmask 255.255.255.0  broadcast 10.13.37.255\n'
@@ -3760,14 +3862,14 @@ Object.assign(COMMANDS,{
       +'2: eth0: <BROADCAST,MULTICAST,UP> mtu 1500 state UP';
     return COMMANDS.ifconfig();},
   netstat(){return 'Active Internet connections (محاكاة)\nProto Recv-Q Send-Q Local Address    Foreign Address  State\n'
-    +'tcp        0      0 nabras-core:ssh  operator:1337    ESTABLISHED\n'
-    +'tcp        0      0 nabras-core:443  galaxy-uplink    ESTABLISHED\n'
-    +'udp        0      0 nabras-core:53   dns              ';},
+    +'tcp        0      0 dark-sector:ssh  operator:1337    ESTABLISHED\n'
+    +'tcp        0      0 dark-sector:443  galaxy-uplink    ESTABLISHED\n'
+    +'udp        0      0 dark-sector:53   dns              ';},
   ss(){return COMMANDS.netstat();},
   async traceroute(args,stdin,ctx){
-    const host=args.find(a=>!a.startsWith('-'))||'nabras-core';
+    const host=args.find(a=>!a.startsWith('-'))||'dark-sector';
     ctx.print('traceroute to '+host+' (محاكاة مسار — المتصفح مش بيكشف المسار الحقيقي)','t-warn');
-    const hops=['10.13.37.254','hidden-sector-gw','nabras-edge-1','galaxy-uplink','core-router','destination'];
+    const hops=['10.13.37.254','dark-sector-gw','dark-edge-1','galaxy-uplink','core-router','destination'];
     for(let i=0;i<hops.length;i++){
       if(shell.cancelled)return null;
       await sleepSh(320);
@@ -3824,10 +3926,10 @@ Object.assign(COMMANDS,{
   async ssh(args,stdin,ctx){
     const target=(args.find(a=>!a.startsWith('-'))||'').toLowerCase().replace(/^.*@/,'');
     const idx=PROJECT_ALIASES[target];
-    const label=idx!==undefined?SITES[idx].name:(target||'nabras-core');
+    const label=idx!==undefined?SITES[idx].name:(target||'dark-sector');
     for(const l of ['Connecting to '+label+' …','Authenticating with operator key… ✅',
-      'Welcome to '+label+' — عقدة من عقد نبراس 🗼',
-      'دي جلسة SSH تمثيلية جوه الجزء الخفي، مش اتصال بسيرفر غريب.',
+      'Welcome to '+label+' — عقدة مراقبة من المنطقة المظلمة 💀',
+      'دي جلسة SSH تمثيلية جوه المنطقة المظلمة، مش اتصال بسيرفر غريب.',
       'اكتب status لفحص العقد، أو open '+(idx!==undefined?target:'شفوي')+' لفتح المشروع.']){
       if(shell.cancelled)return null;
       ctx.print(l,'t-dim');await sleepSh(330);
@@ -3840,7 +3942,7 @@ Object.assign(COMMANDS,{
     +'3    DROP       all  متسللين              anywhere\n(قواعد تمثيلية للواجهة)';},
   ufw(){return 'Status: active\nTo                         Action      From\n--                         ------      ----\n'
     +'22/tcp                     ALLOW       operator\n443/tcp                    ALLOW       Anywhere\n(محاكاة)';},
-  'fail2ban-client'(){return 'Status\n|- Number of jail: 1\n`- Jail list: nabras-gate 🔐 (بوابة كلمة السر)';},
+  'fail2ban-client'(){return 'Status\n|- Number of jail: 1\n`- Jail list: dark-gate 🔐 (بوابة كلمة السر)';},
   /* ---- services / processes ---- */
   systemctl(args,stdin,ctx){
     const sub=(args[0]||'list').toLowerCase(),name=args[1];
@@ -3848,11 +3950,11 @@ Object.assign(COMMANDS,{
       return '  UNIT                  LOAD   ACTIVE SUB     DESCRIPTION\n'
         +Object.entries(shell.services).map(([n,on])=>
           '  '+(n+'.service').padEnd(22)+'loaded '+(on?'active ':'inactive').padEnd(7)
-          +(on?'running':'dead   ')+' خدمة نبراس كور').join('\n');
+          +(on?'running':'dead   ')+' خدمة المنطقة المظلمة').join('\n');
     }
     const svc=name.replace(/\.service$/,'');
     if(!(svc in shell.services)){ctx.err('systemctl: Unit '+name+' not found');return '';}
-    if(sub==='status')return '● '+svc+'.service — خدمة نبراس كور\n   Active: '
+    if(sub==='status')return '● '+svc+'.service — خدمة المنطقة المظلمة\n   Active: '
       +(shell.services[svc]?'active (running) ✅':'inactive (dead) ⬛');
     if(sub==='stop'||sub==='start'||sub==='restart'){
       const on=sub!=='stop';
@@ -3944,7 +4046,7 @@ Object.assign(COMMANDS,{
     if(node.type==='dir')return f+': directory';
     const kind=f.endsWith('.md')?'Markdown text, UTF-8'
       :f.endsWith('.url')?'URL shortcut, ASCII text'
-      :f.endsWith('.tar')||f.endsWith('.zip')?'NABRAS archive data'
+      :f.endsWith('.tar')||f.endsWith('.zip')?'DARK SECTOR archive data'
       :node.content.startsWith('#!')?'script, UTF-8 text executable'
       :'UTF-8 text';
     return f+': '+kind;
@@ -3962,7 +4064,7 @@ Object.assign(COMMANDS,{
   type(args,stdin,ctx){
     const c=(args[0]||'').toLowerCase();
     if(shell.aliases[c])return c+" is aliased to '"+shell.aliases[c]+"'";
-    if(COMMANDS[c])return c+' is /usr/bin/'+c+' (أمر نبراس كور)';
+    if(COMMANDS[c])return c+' is /usr/bin/'+c+' (أمر المنطقة المظلمة)';
     ctx.err('type: '+c+': not found');return '';
   },
   basename(args){const p=(args[0]||'').replace(/\/+$/,'');
@@ -4200,13 +4302,13 @@ Object.assign(COMMANDS,{
         entries[f]=node.content;
       }
       if(!Object.keys(entries).length)return '';
-      v4WriteFile(archive,'NABRAS-TAR-v1\n'+JSON.stringify(entries));
+      v4WriteFile(archive,'DARKSECTOR-TAR-v1\n'+JSON.stringify(entries));
       return 'اتعمل أرشيف '+archive+' فيه '+Object.keys(entries).length+' ملف 📦';
     }
     const archive=rest[0];
     const node=archive&&getNode(normPath(shell.cwd,archive));
-    if(!node||node.type!=='file'||!node.content.startsWith('NABRAS-TAR-v1')){
-      ctx.err('tar: '+(archive||'')+' مش أرشيف نبراس صالح');return '';}
+    if(!node||node.type!=='file'||!/^(DARKSECTOR|NABRAS)-TAR-v1/.test(node.content)){
+      ctx.err('tar: '+(archive||'')+' مش أرشيف المنطقة المظلمة صالح');return '';}
     let entries;try{entries=JSON.parse(node.content.split('\n').slice(1).join('\n'));}
     catch(e){ctx.err('tar: أرشيف تالف');return '';}
     if(flags.includes('t'))return Object.keys(entries).join('\n');
@@ -4234,14 +4336,14 @@ Object.assign(COMMANDS,{
     const buf=new Uint8Array(await new Response(stream).arrayBuffer());
     let bin='';buf.forEach(b=>bin+=String.fromCharCode(b));
     const name=(f||'stdin')+'.gz';
-    v4WriteFile(name,'NABRAS-GZIP-v1\n'+btoa(bin));
+    v4WriteFile(name,'DARKSECTOR-GZIP-v1\n'+btoa(bin));
     return 'اتضغط في '+name+' ('+fmtSize(buf.length)+' من '+fmtSize(text.length)+') 🗜️';
   },
   async gunzip(args,stdin,ctx){
     const f=args.find(a=>!a.startsWith('-'));
     const node=f&&getNode(normPath(shell.cwd,f));
-    if(!node||node.type!=='file'||!node.content.startsWith('NABRAS-GZIP-v1')){
-      ctx.err('gunzip: '+(f||'')+' مش ملف gzip نبراس');return '';}
+    if(!node||node.type!=='file'||!/^(DARKSECTOR|NABRAS)-GZIP-v1/.test(node.content)){
+      ctx.err('gunzip: '+(f||'')+' مش ملف gzip للمنطقة المظلمة');return '';}
     const bin=atob(node.content.split('\n')[1]||'');
     const buf=Uint8Array.from(bin,c=>c.charCodeAt(0));
     const stream=new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'));
@@ -4316,13 +4418,13 @@ Object.assign(COMMANDS,{
   },
   fortune(){return '🔮 '+V4_FORTUNES[Math.floor(Math.random()*V4_FORTUNES.length)];},
   cowsay(args,stdin,ctx){
-    const text=(stdin!==null&&stdin!==undefined?stdin:args.join(' '))||'مووو… نبراس تك 🗼';
+    const text=(stdin!==null&&stdin!==undefined?stdin:args.join(' '))||'مووو… المنطقة المظلمة 💀';
     const line='-'.repeat(Math.min(44,text.length+2));
     return ' '+line+'\n< '+text+' >\n '+line
       +'\n        \\   ^__^\n         \\  (oo)\\_______\n            (__)\\       )\\/\\\n                ||----w |\n                ||     ||';
   },
-  banner(args){return v4Figlet(args.join(' ')||'NABRAS');},
-  figlet(args){return v4Figlet(args.join(' ')||'NABRAS');},
+  banner(args){return v4Figlet(args.join(' ')||'DARK');},
+  figlet(args){return v4Figlet(args.join(' ')||'DARK');},
   async sl(args,stdin,ctx){
     const train=[
       '      ====        ________                ___________',
@@ -4334,7 +4436,7 @@ Object.assign(COMMANDS,{
       '  |/ |   |-----------I_____I [][] []  D   |=======|__',
       '__/ =| o |=-~~\\  /~~\\  /~~\\  /~~\\ ____Y___________|__',
       ' |/-=|___|=    ||    ||    ||    |_____/~\\___/',
-      '  \\_/      \\O=====O=====O=====O_/      \\_/   🚂 نبراس إكسبريس',
+      '  \\_/      \\O=====O=====O=====O_/      \\_/   🚂 قطار القطاع المظلم',
     ];
     for(const l of train){if(shell.cancelled)return null;
       ctx.print(l,'t-dim');await sleepSh(160);}
@@ -4387,10 +4489,10 @@ Object.assign(COMMANDS,{
     });
     return 'اتطبق '+applied+' إعداد من '+f+' ✅';
   },
-  crontab(){return '# مهام نبراس المجدولة (محاكاة)\n'
-    +'0 6 * * *  فحص مواقع نبراس الستة 📡\n'
+  crontab(){return '# مهام المنطقة المظلمة المجدولة (محاكاة)\n'
+    +'0 6 * * *  فحص المواقع الستة المراقبة 📡\n'
     +'*/30 * * * *  تحديث مجرة المشاريع 🌌\n'
-    +'0 0 * * 0  نسخة احتياطية للجزء الخفي 🗼';},
+    +'0 0 * * 0  نسخة احتياطية للمنطقة المظلمة 💀';},
   at(){return 'at: الجدولة هنا تمثيلية — شوف crontab -l';},
   wall(args){const msg=args.join(' ')||'رسالة من المشغّل';
     notify('📢 رسالة نظام',msg);return 'اتبعتت الرسالة لكل الجلسات 📢';},
@@ -4462,10 +4564,10 @@ const V4_CATEGORIES=[
   ['🌐 شبكة',['ping','curl','wget','nslookup','dig','traceroute','ifconfig','ip','netstat','ss','ssh','iptables','ufw','fail2ban-client']],
   ['⚙️ خدمات وعمليات',['systemctl','service','kill','killall','jobs','bg','fg','sleep','watch','yes','crontab','at','sudo','apt','passwd','useradd','userdel','groupadd','su']],
   ['🧮 حساب ومتعة',['bc','expr','seq','factor','primes','printf','test','true','false','read','fortune','cowsay','banner','figlet','sl','wall','write','mesg']],
-  ['🗼 نبراس كور',['open','status','scan','ops','galaxy','tools','files','settings','about','company','linux','matrix','theme','crt','sound','secret','exit','reboot','shutdown']],
+  ['💀 المنطقة المظلمة',['open','status','scan','ops','galaxy','tools','files','settings','about','company','linux','matrix','theme','crt','sound','secret','exit','reboot','shutdown']],
 ];
 COMMANDS.help=function(){
-  const lines=['🐧 NABRAS CORE LINUX — كل الأدوات ('+Object.keys(COMMANDS).length+' أمر)',''];
+  const lines=['🐧 DARK SECTOR LINUX — كل الأدوات ('+Object.keys(COMMANDS).length+' أمر)',''];
   for(const [cat,cmds] of V4_CATEGORIES){
     const avail=cmds.filter(c=>COMMANDS[c]);
     lines.push(cat+' ('+avail.length+')');
@@ -4501,7 +4603,7 @@ Object.assign(MAN,{
  traceroute:['traceroute <host>','تتبع مسار (محاكاة معلّمة).'],
  nslookup:['nslookup <host>','استعلام DNS حقيقي عبر Cloudflare DoH.'],
  dig:['dig <host>','استعلام DNS حقيقي.'],wget:['wget [-O file] <url>','تحميل ملف من رابط وحفظه.'],
- ssh:['ssh <project>','جلسة تمثيلية لعقدة نبراس.'],iptables:['iptables -L','قواعد الجدار الناري (تمثيلية).'],
+ ssh:['ssh <project>','جلسة تمثيلية لعقدة مراقبة.'],iptables:['iptables -L','قواعد الجدار الناري (تمثيلية).'],
  ufw:['ufw status','حالة الجدار الناري (محاكاة).'],'fail2ban-client':['fail2ban-client status','حماية بوابة كلمة السر.'],
  systemctl:['systemctl list|status|start|stop|restart <service>','إدارة خدمات النظام — stop matrix-rain بيوقف المطر فعلاً.'],
  service:['service <name> start|stop|status','إدارة خدمة.'],
@@ -4542,7 +4644,7 @@ Object.assign(MAN,{
  uuidgen:['uuidgen','توليد UUID.'],rot13:['rot13 [text]','تشفير ROT13.'],
  fortune:['fortune','حكمة عشوائية.'],cowsay:['cowsay <text>','بقرة بتتكلم.'],
  banner:['banner <text>','نص ضخم.'],figlet:['figlet <text>','نص ضخم ASCII.'],
- sl:['sl','قطار نبراس إكسبريس 🚂'],printf:['printf <fmt> [args]','طباعة منسقة.'],
+ sl:['sl','قطار القطاع المظلم 🚂'],printf:['printf <fmt> [args]','طباعة منسقة.'],
  test:['test -f|-d|-e <path> | test a = b','اختبار شرط — النتيجة في $?'],
  true:['true','نجاح دائماً (exit 0).'],false:['false','فشل دائماً (exit 1).'],
  read:['read <VAR>','قراءة إدخال من المستخدم في متغير.'],
@@ -4635,7 +4737,7 @@ async function runSegment(segment,stdin,ctx){
   let out=null;
   shell.lastExit=0;
   if(!fn){
-    subCtx.err(`nabras-sh: command not found: ${toks[0]} — اكتب help`);
+    subCtx.err(`dark-sh: command not found: ${toks[0]} — اكتب help`);
     shell.lastExit=127;
     out='';
   }else{
@@ -4658,7 +4760,7 @@ async function runSegment(segment,stdin,ctx){
     const path=normPath(shell.cwd,expandToken(redirect.replace(/^["']|["']$/g,'')));
     const {parent,name}=parentOf(path);
     if(!parent||parent.type!=='dir'){
-      ctx.err(`nabras-sh: ${redirect}: No such directory`);return null;}
+      ctx.err(`dark-sh: ${redirect}: No such directory`);return null;}
     const rawOut=stdout===null?'':stdout;
     const content=rawOut.endsWith('\u0002')?rawOut.slice(0,-1):rawOut+'\n';
     if(append&&parent.children[name]&&parent.children[name].type==='file')
@@ -4728,7 +4830,7 @@ function buildTerminal(body){
        <button type="button" id="termClearBtn">🧹 Clear</button>
        <button type="button" id="termHelpBtn">❓ Help</button>
        <span style="margin-inline-start:auto;color:#6d9c88;font-size:12px;font-weight:800">
-         nabras-sh 4.0 · Linux كامل · اكتب help</span>
+         dark-sh 5.0 · Linux كامل · اكتب help</span>
      </div>
      <div class="term-out" id="termOutOS" aria-live="polite"></div>
      <form class="term-line" id="termFormOS" autocomplete="off">
@@ -4744,8 +4846,8 @@ function buildTerminal(body){
   syncPrompt();
   if(!termBuilt){
     termBuilt=true;
-    termPrint('🐧 تيرمينال لينكس — nabras-sh 4.0 (Linux كامل)','t-big');
-    termPrint('اتصال آمن بالجزء الخفي… تم. نظام ملفات حقيقي بيتحفظ على جهازك.','t-dim');
+    termPrint('🐧 تيرمينال لينكس — dark-sh 5.0 (Linux كامل)','t-big');
+    termPrint('اتصال آمن بالمنطقة المظلمة… تم. نظام ملفات حقيقي بيتحفظ على جهازك.','t-dim');
     termPrint('جرّب: help · ls -la · cd projects · cat shafawy/README.md · neofetch','t-dim');
     termPrint('     echo "أهلاً" > note.txt · ls | grep txt · ping شفوي · man ls','t-dim');
   }
@@ -4836,7 +4938,7 @@ function buildTerminal(body){
 }
 
 
-/* ---------- Company terminal (تيرمينال الشركة) — separate app ---------- */
+/* ---------- Company terminal (تيرمينال التحكم) — separate app ---------- */
 const companyShell={history:[],histIdx:-1,built:false};
 let companyOutEl=null,companyInputEl=null;
 function companyPrint(text,cls){
@@ -4848,7 +4950,7 @@ function companyPrint(text,cls){
 }
 async function runCompanyLine(line){
   const trimmed=line.trim();
-  companyPrint('root@nabras-core:~# '+line,'t-cmd');
+  companyPrint('root@dark-sector:~# '+line,'t-cmd');
   if(!trimmed)return;
   companyShell.history.unshift(trimmed);companyShell.histIdx=-1;
   const parts=trimmed.split(/\s+/);
@@ -4858,9 +4960,9 @@ async function runCompanyLine(line){
   const ctx={print:(t,cls)=>companyPrint(t,cls),err:t=>companyPrint(t,'t-err')};
   try{
     if(cmd==='help'){
-      companyPrint('💀 تيرمينال الشركة — أوامر التحكم في الجزء الخفي','t-big');
+      companyPrint('💀 تيرمينال التحكم — أوامر التحكم في المنطقة المظلمة','t-big');
       [['help / مساعدة','عرض المساعدة'],
-       ['status / حالة','فحص حقيقي لمواقع نبراس الستة'],
+       ['status / حالة','فحص حقيقي للمواقع الستة المراقبة'],
        ['scan / فحص','مسح درامي ثم فحص حقيقي'],
        ['open <مشروع> / افتح <مشروع>','فتح مشروع (مثال: open شفوي)'],
        ['ops / galaxy / tools','فتح غرفة العمليات / المجرة / الأدوات'],
@@ -4870,7 +4972,7 @@ async function runCompanyLine(line){
        ['sound','الصوت'],['theme green|cyan|gold|red','لون الثيم'],
        ['whoami','مين انت؟'],['date / تاريخ','التاريخ والوقت'],
        ['echo <نص>','تكرار النص'],['clear / امسح','مسح التيرمينال'],
-       ['secret / سر','…'],['exit / خروج','إغلاق تيرمينال الشركة']]
+       ['secret / سر','…'],['exit / خروج','إغلاق تيرمينال التحكم']]
        .forEach(([c,d])=>companyPrint('  '+c.padEnd(30,' ')+' '+d));
       companyPrint('↑↓ للسجل · Tab للإكمال التلقائي','t-dim');
     }
@@ -4884,15 +4986,15 @@ async function runCompanyLine(line){
         window.open(SITES[idx].url,'_blank','noopener');}
     }
     else if(cmd==='ops'){openApp('ops');companyPrint('غرفة العمليات 🛰️');}
-    else if(cmd==='galaxy'){openApp('galaxy');companyPrint('الدخول إلى مجرة نبراس 🌌');}
+    else if(cmd==='galaxy'){openApp('galaxy');companyPrint('الدخول إلى مجرة القطاع المظلم 🌌');}
     else if(cmd==='tools'){openApp('tools');
       companyPrint('منصة الأدوات: '+TOOLS.length+' أداة جاهزة 🧰');
       companyPrint(TOOLS.map(t=>t.name).join(' · '),'t-dim');}
     else if(cmd==='files'){openApp('files');companyPrint('مدير الملفات 🗂️');}
     else if(cmd==='settings'){openApp('settings');companyPrint('الإعدادات ⚙️');}
-    else if(cmd==='about'){openApp('about');companyPrint('عن نبراس كور 🗼');}
+    else if(cmd==='about'){openApp('about');companyPrint('عن المنطقة المظلمة 💀');}
     else if(cmd==='linux'){openApp('terminal');companyPrint('فتح تيرمينال لينكس الكامل 🐧');}
-    else if(cmd==='whoami')companyPrint('انت مشغّل نبراس كور — الجزء الخفي 💀 أهلاً بيك يا بطل.');
+    else if(cmd==='whoami')companyPrint('انت مشغّل المنطقة المظلمة — DARK SECTOR 💀 أهلاً بيك يا بطل.');
     else if(cmd==='clear'){if(companyOutEl)companyOutEl.innerHTML='';}
     else if(cmd==='date')companyPrint(new Date().toLocaleString('ar-EG',
       {dateStyle:'full',timeStyle:'medium'}));
@@ -4925,22 +5027,22 @@ function buildCompanyTerminal(body){
        <button type="button" id="coClear">🧹 Clear</button>
        <button type="button" id="coHelp">❓ Help</button>
        <span style="margin-inline-start:auto;color:#c9a44a;font-size:12px;font-weight:800">
-         💀 تحكم الجزء الخفي · اكتب help</span>
+         💀 تحكم المنطقة المظلمة · اكتب help</span>
      </div>
      <div class="term-out" id="companyOut" aria-live="polite"></div>
      <form class="term-line" id="companyForm" autocomplete="off">
-       <span class="tp">root@nabras-core:~#</span>
+       <span class="tp">root@dark-sector:~#</span>
        <input id="companyInput" type="text" spellcheck="false" autocomplete="off"
          placeholder="help · status · scan · open شفوي · secret"
-         aria-label="أمر تيرمينال الشركة">
+         aria-label="أمر تيرمينال التحكم">
      </form>
    </div>`;
   companyOutEl=body.querySelector('#companyOut');
   companyInputEl=body.querySelector('#companyInput');
   if(!companyShell.built){
     companyShell.built=true;
-    companyPrint('💀 تيرمينال الشركة — NABRAS CORE CONTROL','t-big');
-    companyPrint('اتصال آمن بالجزء الخفي… تم. ده تيرمينال التحكم في نبراس.','t-dim');
+    companyPrint('💀 تيرمينال التحكم — DARK SECTOR CONTROL','t-big');
+    companyPrint('اتصال آمن بالمنطقة المظلمة… تم. ده تيرمينال التحكم في المنطقة المظلمة.','t-dim');
     companyPrint('جرّب: help · status · scan · open شفوي · secret','t-dim');
     companyPrint('تيرمينال لينكس الكامل في نافذة لوحده 🐧 (أمر linux)','t-dim');
   }
@@ -5045,7 +5147,7 @@ function buildCmdRef(body){
       if(!node||node.type!=='file'){ctx.err('tail: '+file+': No such file');return '';}
       ctx.print('==> '+file+' <== (متابعة حية — q أو Ctrl+C للإيقاف)','t-warn');
       ctx.print(v4Lines(node.content).slice(-5).join('\n'));
-      const events=['[ok] heartbeat: hidden sector alive','[info] matrix rain nominal',
+      const events=['[ok] heartbeat: dark sector alive','[info] matrix rain nominal',
         '[ok] galaxy uplink ping 42ms','[info] operator session active',
         '[ok] tools arsenal ready','[info] password gate armed 🔐'];
       let i=0;
@@ -5076,7 +5178,7 @@ function buildCmdRef(body){
           bat.title='البطارية: '+Math.round(bt.level*100)+'%'+(bt.charging?' (بتشحن)':'')+' — حقيقي من الجهاز';};
         upd();bt.addEventListener('levelchange',upd);bt.addEventListener('chargingchange',upd);
       }).catch(()=>{bat.title='البطارية: غير متاحة في المتصفح ده';});
-    }else bat.title='البطارية: ∞ طاقة نبراس ⚡ (المتصفح مش بيشاركها)';
+    }else bat.title='البطارية: ∞ طاقة القطاع المظلم ⚡ (المتصفح مش بيشاركها)';
   }
   const vol=$('#trayVol');
   if(vol)vol.addEventListener('click',()=>{$('#soundBtn').click();
@@ -5186,6 +5288,1348 @@ document.addEventListener('keyup',e=>{if(e.key==='Alt')altTabCommit();});
   window.__resetIdle=wake;
   wake();
 })();
+/* DARK-SECTOR-V5-JS:START */
+/* ================= DARK SECTOR v5: Linux arsenal + control terminal + red alert ================= */
+(function(){
+'use strict';
+const V5_AUDIT_KEY='darksector.audit.v1';
+const v5Now=()=>new Date().toISOString();
+function v5AuditEvents(){
+  try{const a=JSON.parse(sessionStorage.getItem(V5_AUDIT_KEY)||'[]');return Array.isArray(a)?a:[];}
+  catch(e){return [];}
+}
+function v5RecordAudit(type,detail){
+  const events=v5AuditEvents();
+  events.push({time:v5Now(),type,detail:String(detail||'')});
+  try{sessionStorage.setItem(V5_AUDIT_KEY,JSON.stringify(events.slice(-160)));}catch(e){}
+  return events;
+}
+window.__darkAudit=v5AuditEvents;
+window.__darkAuditRecord=v5RecordAudit;
+document.addEventListener('visibilitychange',()=>{
+  v5RecordAudit(document.hidden?'tab-hidden':'tab-visible',document.hidden?'التبويب اتخفى':'التبويب رجع ظاهر');
+});
+window.addEventListener('blur',()=>v5RecordAudit('window-blur','النافذة فقدت التركيز'));
+window.addEventListener('focus',()=>v5RecordAudit('window-focus','النافذة رجع لها التركيز'));
+
+/* red-alert overlay + ominous copy */
+if(!document.getElementById('redAlertOverlay')){
+  const ov=document.createElement('div');ov.id='redAlertOverlay';ov.setAttribute('aria-hidden','true');
+  const bn=document.createElement('div');bn.id='redAlertBanner';bn.setAttribute('aria-hidden','true');
+  bn.textContent='🚨 RED ALERT · DARK SECTOR · ALL OPERATORS TO STATIONS 🚨';
+  document.body.append(ov,bn);
+}
+const lockHint=document.querySelector('.lock-hint');
+if(lockHint)lockHint.textContent='☠️ قطاع مقيد — كل محاولة دخول بتتسجل. كلمة السر بس اللي تفتح المنطقة المظلمة.';
+const bootMsg=document.getElementById('bootMsg');
+if(bootMsg&&/جاري الدخول/.test(bootMsg.textContent))bootMsg.textContent='جاري فتح بوابة المنطقة المظلمة… متتحركش ☠️';
+function v5SetAlert(on,source){
+  const next=on===undefined?!document.body.classList.contains('red-alert'):!!on;
+  document.body.classList.toggle('red-alert',next);
+  v5RecordAudit(next?'red-alert-on':'red-alert-off','source='+(source||'command'));
+  notify(next?'🚨 RED ALERT':'✅ انتهى الإنذار',next?'المنطقة المظلمة في حالة إنذار أحمر بصري. اكتب alert off للإيقاف.':'رجعنا للوضع الطبيعي المرعب.');
+  if(next)beep(180,.28,'sawtooth',.045);
+  return next;
+}
+window.__darkAlert=v5SetAlert;
+if(!reduced){
+  const flicker=()=>{
+    if(unlocked&&!document.hidden&&!document.body.classList.contains('red-alert')){
+      document.body.classList.add('flicker');
+      setTimeout(()=>document.body.classList.remove('flicker'),420);
+    }
+    setTimeout(flicker,7000+Math.random()*9000);
+  };
+  setTimeout(flicker,6000);
+}
+
+/* ---------- shared helpers ---------- */
+const v5Lines=t=>String(t??'').replace(/\n$/,'').split('\n');
+const v5IsFlag=a=>typeof a==='string'&&a.startsWith('-')&&a!=='-';
+function v5FileText(file,stdin,ctx,cmd){
+  if(file){
+    const node=getNode(normPath(shell.cwd,file));
+    if(!node||node.type!=='file'){ctx.err(cmd+': '+file+': No such file');return null;}
+    return node.content;
+  }
+  if(stdin===null||stdin===undefined){ctx.err(cmd+': مفيش إدخال — اديله ملف أو pipe');return null;}
+  return stdin;
+}
+function v5Write(path,content){
+  const p=normPath(shell.cwd,path),{parent,name}=parentOf(p);
+  if(!parent||parent.type!=='dir'||!name)return false;
+  parent.children[name]=fileNode(content);saveFS();return true;
+}
+function v5EnsureDir(path){
+  const p=normPath(shell.cwd,path),parts=p.split('/').filter(Boolean);
+  let node=VFS;
+  for(const part of parts){
+    if(!node.children[part])node.children[part]=dirNode({});
+    node=node.children[part];
+    if(node.type!=='dir')return null;
+  }
+  saveFS();return node;
+}
+function v5Clone(node){return JSON.parse(JSON.stringify(node));}
+function v5SizeValue(v){
+  const m=String(v||'0').match(/^(\d+(?:\.\d+)?)([KMG])?$/i);
+  if(!m)return 0;
+  const mult={K:1024,M:1048576,G:1073741824}[(m[2]||'').toUpperCase()]||1;
+  return Math.floor(parseFloat(m[1])*mult);
+}
+function v5RandomHex(bytes){
+  const a=new Uint8Array(bytes);crypto.getRandomValues(a);
+  return [...a].map(b=>b.toString(16).padStart(2,'0')).join('');
+}
+function v5RandomBase64(bytes){
+  const a=new Uint8Array(bytes);crypto.getRandomValues(a);
+  let s='';a.forEach(b=>s+=String.fromCharCode(b));return btoa(s);
+}
+async function v5DigestHex(algo,text){
+  const buf=await crypto.subtle.digest(algo,new TextEncoder().encode(text));
+  return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');
+}
+const V5_PROCESSES=[
+  [1000,'matrix-rain'],[1137,'galaxy-engine'],[1274,'globe-renderer'],[1411,'tools-arsenal'],
+  [1548,'dark-sh'],[1685,'status-pinger'],[1822,'threat-map-sim'],[1959,'window-manager'],
+  [2096,'gate-guard'],[2233,'red-alert-watch'],[2370,'audit-logger']
+];
+shell.umask=shell.umask||'0022';
+shell.modules=shell.modules||['dark_sector','matrix_rain','galaxy_uplink','gate_guard','audit_logger'];
+shell.sysctl=shell.sysctl||{'kernel.hostname':'dark-sector','net.ipv4.ip_forward':'0','vm.swappiness':'10','darksector.red_alert':'0','darksector.gate_guard':'1'};
+
+/* own-node resolution: the ONLY network targets nmap/nc/mtr/whois may touch */
+function v5OwnSiteIndex(target){
+  if(!target)return undefined;
+  const raw=String(target).trim();
+  const lower=raw.toLowerCase();
+  if(PROJECT_ALIASES[raw]!==undefined)return PROJECT_ALIASES[raw];
+  if(PROJECT_ALIASES[lower]!==undefined)return PROJECT_ALIASES[lower];
+  const nameHit=SITES.findIndex(s=>s.name===raw||s.name.toLowerCase()===lower);
+  if(nameHit>=0)return nameHit;
+  const host=lower.replace(/^https?:\/\//,'').replace(/^www\./,'').split(/[/?#]/)[0].replace(/:\d+$/,'');
+  const hostHit=SITES.findIndex(s=>{
+    try{return new URL(s.url).hostname.replace(/^www\./,'')===host;}catch(e){return false;}
+  });
+  return hostHit>=0?hostHit:undefined;
+}
+async function v5PingSite(site){
+  const t0=performance.now();
+  try{
+    const ctrl=new AbortController();const to=setTimeout(()=>ctrl.abort(),8000);
+    await fetch(site.url,{mode:'no-cors',cache:'no-store',signal:ctrl.signal});clearTimeout(to);
+    return {ok:true,ms:Math.max(1,Math.round(performance.now()-t0))};
+  }catch(e){return {ok:false,ms:null};}
+}
+function v5RefuseExternal(ctx,cmd,target){
+  ctx.err(cmd+': الهدف «'+target+'» خارج نطاق القطاع المظلم — المسح مسموح لعقدنا بس ☠️');
+  ctx.print('العقد المسموحة: شفوي · ضمير · chatly · روضة · لعبة · الشوكيس','t-dim');
+  v5RecordAudit('external-target-refused',cmd+' -> '+target);
+  return '';
+}
+async function v5Nmap(args,stdin,ctx){
+  const target=args.find(a=>!v5IsFlag(a));
+  const targets=[];
+  if(!target)targets.push(...SITES.map((s,i)=>i));
+  else{
+    const idx=v5OwnSiteIndex(target);
+    if(idx===undefined)return v5RefuseExternal(ctx,'nmap',target);
+    targets.push(idx);
+  }
+  ctx.print('Starting Nmap 7.95 (محاكاة آمنة — DARK SECTOR) — مسح عقدنا فقط','t-warn');
+  ctx.print('ملحوظة: المتصفح مش بيعمل port scan حقيقي؛ دي محاكاة معلّمة + زمن استجابة حقيقي من ping.','t-dim');
+  for(const idx of targets){
+    if(shell.cancelled)return null;
+    const site=SITES[idx],host=new URL(site.url).hostname;
+    ctx.print('[*] فحص العقدة '+site.name+' ('+host+') …','t-dim');
+    await sleepSh(260);
+    const ping=await v5PingSite(site);
+    site.ms=ping.ms;site.state=ping.ok?(ping.ms>3500?'slow':'on'):'off';
+    ctx.print('Nmap scan report for '+site.name+' ('+host+')');
+    ctx.print('Host is '+(ping.ok?'up':'down / لا يرد')+(ping.ms?' ('+ping.ms+'ms latency — قياس حقيقي)':''));
+    ctx.print('PORT     STATE     SERVICE   (محاكاة)');
+    ctx.print('443/tcp  '+(ping.ok?'open     ':'filtered ')+' https');
+    ctx.print('80/tcp   filtered  http');
+    ctx.print('22/tcp   filtered  ssh');
+    ctx.print('MAC Address: DE:AD:SE:CT:OR:'+String(idx+1).padStart(2,'0')+' (Dark Sector — محاكاة)','t-dim');
+  }
+  ctx.print('Nmap done: '+targets.length+' عقدة من عقدنا اتفحصت — محاكاة آمنة ☠️','t-big');
+  v5RecordAudit('nmap-own-nodes',targets.map(i=>SITES[i].name).join(','));
+  renderWidgetSites();
+  return null;
+}
+function v5Passcheck(password,ctx){
+  const pw=String(password||'');
+  if(!pw){ctx.err('passcheck: اكتب كلمة سر للفحص المحلي — مثال: passcheck MyPass123!');return '';}
+  let pool=0;const classes=[];
+  if(/[a-z]/.test(pw)){pool+=26;classes.push('حروف صغيرة');}
+  if(/[A-Z]/.test(pw)){pool+=26;classes.push('حروف كبيرة');}
+  if(/\d/.test(pw)){pool+=10;classes.push('أرقام');}
+  if(/[^A-Za-z0-9]/.test(pw)){pool+=33;classes.push('رموز');}
+  if(/[^\x00-\x7F]/.test(pw)){pool+=40;classes.push('حروف عربية/دولية');}
+  let entropy=pool?pw.length*Math.log2(pool):0;
+  const penalties=[];
+  if(/(.)\1{2,}/.test(pw)){entropy-=12;penalties.push('تكرار نفس الحرف');}
+  if(/(0123|1234|2345|3456|4567|5678|6789|abcd|qwer|asdf|zxcv)/i.test(pw)){entropy-=16;penalties.push('تسلسل متوقع');}
+  if(/(password|admin|letmein|qwerty|darksector|nabras|ahmed|123456)/i.test(pw)){entropy-=24;penalties.push('كلمة/نمط مشهور');}
+  if(/^(19|20)\d\d$/.test(pw)||/\d{4}$/.test(pw)){entropy-=6;penalties.push('سنة/أرقام في الآخر');}
+  entropy=Math.max(0,Math.round(entropy));
+  const score=entropy>=90?5:entropy>=70?4:entropy>=50?3:entropy>=35?2:entropy>=20?1:0;
+  const labels=['ضعيفة جداً ☠️','ضعيفة ⚠️','متوسطة','قوية ✅','قوية جداً 🔐','ممتازة 💀'];
+  const bars='█'.repeat(score)+'░'.repeat(5-score);
+  const tips=[];
+  if(pw.length<12)tips.push('طوّلها لـ 12 حرف على الأقل، والأحسن عبارة سرية من 4 كلمات.');
+  if(classes.length<3)tips.push('نوّع بين حروف كبيرة وصغيرة وأرقام ورموز.');
+  if(penalties.length)tips.push('شيل الأنماط المتوقعة: '+penalties.join('، ')+'.');
+  if(!tips.length)tips.push('كويسة — فعّل التحقق بخطوتين ومتعيدش استخدامها في حساب تاني.');
+  return [
+    '🔐 passcheck — فحص محلي فقط، كلمة السر ما اتبعتتش ولا اتسجلت.',
+    'القوة: '+labels[score]+'  ['+bars+'] '+score+'/5',
+    'الطول: '+pw.length+' · الأنواع: '+(classes.join(' + ')||'لا شيء')+' · إنتروبيا تقديرية: '+entropy+' bits',
+    ...tips.map(t=>'• '+t)
+  ].join('\n');
+}
+function v5AuditText(onlyFailed){
+  const events=v5AuditEvents().filter(e=>!onlyFailed||/failed|denied|lockout|refused/.test(e.type));
+  if(!events.length)return onlyFailed?'lastb: مفيش محاولات فاشلة متسجلة في الجلسة دي ✅':'audit: مفيش أحداث متسجلة لسه في الجلسة دي.';
+  return events.map(e=>'['+new Date(e.time).toLocaleString('en-GB')+'] '+e.type+(e.detail?' — '+e.detail:'')).join('\n');
+}
+
+/* ---------- sed / awk / jq / text & file tools (genuine) ---------- */
+function v5Sed(args,stdin,ctx){
+  let inPlace=false,noPrint=false,expr=null;const files=[];
+  for(let i=0;i<args.length;i++){
+    const a=args[i];
+    if(a==='-i')inPlace=true;
+    else if(a==='-n')noPrint=true;
+    else if(a==='-e')expr=args[++i];
+    else if(expr===null)expr=a;
+    else files.push(a);
+  }
+  if(!expr){ctx.err("sed: missing expression — مثال: sed 's/قديم/جديد/g' file.txt");return '';}
+  const apply=text=>{
+    let lines=v5Lines(text),out=[];
+    const sub=expr.match(/^s(.)([\s\S]*?)\1([\s\S]*?)\1([gip]*)$/);
+    const del=expr.match(/^(?:\/([\s\S]*)\/|(\d+|\$)(?:,(\d+|\$))?)d$/);
+    const prn=expr.match(/^(?:\/([\s\S]*)\/|(\d+|\$)(?:,(\d+|\$))?)p$/);
+    const trans=expr.match(/^y(.)([\s\S]*?)\1([\s\S]*?)\1$/);
+    if(sub){
+      const flags=sub[4].includes('i')?'gi':'g';
+      const rx=new RegExp(sub[2],flags);
+      const repl=sub[3].replace(/\\([1-9])/g,'$$$1').replace(/&/g,'$&');
+      lines.forEach(line=>{
+        const next=sub[4].includes('g')?line.replace(rx,repl):line.replace(new RegExp(sub[2],sub[4].includes('i')?'i':''),
+          (...m)=>repl.replace(/\$&/g,m[0]).replace(/\$([1-9])/g,(x,n)=>m[Number(n)]||''));
+        if(!noPrint||sub[4].includes('p'))out.push(next);
+      });
+    }else if(del||prn){
+      const m=del||prn,isDelete=!!del;
+      lines.forEach((line,i)=>{
+        let hit=false;
+        if(m[1]!==undefined)hit=new RegExp(m[1]).test(line);
+        else{
+          const start=m[2]==='$'?lines.length:Number(m[2]);
+          const end=m[3]?(m[3]==='$'?lines.length:Number(m[3])):start;
+          hit=i+1>=start&&i+1<=end;
+        }
+        if(isDelete?!hit:hit)out.push(line);
+      });
+    }else if(trans){
+      const from=[...trans[2]],to=[...trans[3]];
+      out=lines.map(line=>[...line].map(ch=>{const i=from.indexOf(ch);return i>=0?(to[i]||''):ch;}).join(''));
+    }else throw new Error('sed: تعبير غير مدعوم هنا: '+expr+' (مدعوم s/// و /pat/d و /pat/p و y///)');
+    return out.join('\n');
+  };
+  try{
+    if(files.length){
+      const results=[];
+      for(const file of files){
+        const node=getNode(normPath(shell.cwd,file));
+        if(!node||node.type!=='file'){ctx.err('sed: '+file+': No such file');return '';}
+        const next=apply(node.content);
+        if(inPlace){node.content=next+'\n';node.mtime=Date.now();saveFS();}
+        else results.push(next);
+      }
+      return inPlace?'':results.join('\n');
+    }
+    const text=v5FileText(null,stdin,ctx,'sed');if(text===null)return '';
+    return apply(text);
+  }catch(e){ctx.err(e.message);return '';}
+}
+function v5Awk(args,stdin,ctx){
+  let fs=' ',program=null;const files=[];
+  for(let i=0;i<args.length;i++){
+    const a=args[i];
+    if(a==='-F')fs=args[++i]||' ';
+    else if(a.startsWith('-F'))fs=a.slice(2);
+    else if(program===null)program=a;
+    else files.push(a);
+  }
+  if(!program){ctx.err("awk: missing program — مثال: awk '{print $1}' file.txt");return '';}
+  const text=v5FileText(files[0],stdin,ctx,'awk');if(text===null)return '';
+  const rules=[];
+  const ruleRx=/(BEGIN|END|\/[^/]*\/|NR\s*(?:==|!=|>=|<=|>|<)\s*\d+)?\s*\{([^{}]*)\}/g;
+  let m;while((m=ruleRx.exec(program)))rules.push({cond:m[1]||'',body:m[2].trim()});
+  if(!rules.length){ctx.err("awk: برنامج غير مدعوم — جرّب awk '{print $1, $NF}'");return '';}
+  const evalPrint=(expr,fields,line,nr)=>{
+    if(!expr.startsWith('print'))return null;
+    const rest=expr.slice(5).trim();
+    if(!rest)return line;
+    return rest.split(',').map(part=>{
+      part=part.trim();
+      if(part==='$0')return line;
+      if(part==='$NF')return fields[fields.length-1]||'';
+      if(/^\$\d+$/.test(part))return fields[Number(part.slice(1))-1]||'';
+      if(part==='NR')return String(nr);
+      if(part==='NF')return String(fields.length);
+      if(/^".*"$/.test(part)||/^'.*'$/.test(part))return part.slice(1,-1);
+      if(/^\d+(\.\d+)?$/.test(part))return part;
+      return '';
+    }).join(' ');
+  };
+  const out=[],lines=text?v5Lines(text):[];
+  const runRule=(rule,line,nr)=>{
+    const fields=fs===' '?line.trim().split(/\s+/).filter(Boolean):line.split(fs);
+    let hit=true;
+    if(rule.cond.startsWith('/'))hit=new RegExp(rule.cond.slice(1,-1)).test(line);
+    else if(rule.cond.startsWith('NR')){
+      const mm=rule.cond.match(/NR\s*(==|!=|>=|<=|>|<)\s*(\d+)/),n=Number(mm[2]);
+      hit={'==':nr===n,'!=':nr!==n,'>=':nr>=n,'<=':nr<=n,'>':nr>n,'<':nr<n}[mm[1]];
+    }
+    if(!hit)return;
+    rule.body.split(';').map(s=>s.trim()).filter(Boolean).forEach(stmt=>{
+      const printed=evalPrint(stmt,fields,line,nr);
+      if(printed!==null)out.push(printed);
+    });
+  };
+  rules.filter(r=>r.cond==='BEGIN').forEach(r=>runRule(r,'',0));
+  lines.forEach((line,i)=>rules.filter(r=>r.cond!=='BEGIN'&&r.cond!=='END').forEach(r=>runRule(r,line,i+1)));
+  rules.filter(r=>r.cond==='END').forEach(r=>runRule(r,'',lines.length));
+  return out.join('\n');
+}
+function v5Jq(args,stdin,ctx){
+  const raw=args.includes('-r')||args.includes('--raw-output');
+  const rest=args.filter(a=>a!=='-r'&&a!=='--raw-output');
+  const filter=rest[0]||'.',file=rest[1];
+  const text=v5FileText(file,stdin,ctx,'jq');if(text===null)return '';
+  let data;try{data=JSON.parse(text);}catch(e){ctx.err('jq: parse error: JSON غير صالح');return '';}
+  try{
+    let result;
+    if(filter==='.')result=data;
+    else if(filter==='keys')result=Array.isArray(data)?data.map((_,i)=>i):Object.keys(data);
+    else if(filter==='length')result=Array.isArray(data)||typeof data==='string'?data.length:Object.keys(data).length;
+    else if(filter==='.[]')result=Array.isArray(data)?data:Object.values(data);
+    else{
+      const parts=filter.replace(/^\./,'').match(/[^.[\]]+|\[\d+\]|\[\]/g)||[];
+      let cur=[data];
+      for(const part of parts){
+        const next=[];
+        for(const item of cur){
+          if(part==='[]'){if(Array.isArray(item))next.push(...item);else if(item&&typeof item==='object')next.push(...Object.values(item));}
+          else if(/^\[\d+\]$/.test(part))next.push(item?.[Number(part.slice(1,-1))]);
+          else next.push(item?.[part]);
+        }
+        cur=next;
+      }
+      result=cur.length===1?cur[0]:cur;
+    }
+    if(raw&&typeof result==='string')return result;
+    if(raw&&Array.isArray(result)&&result.every(x=>typeof x==='string'))return result.join('\n');
+    return JSON.stringify(result,null,2);
+  }catch(e){ctx.err('jq: '+e.message);return '';}
+}
+Object.assign(COMMANDS,{
+  sed:v5Sed,awk:v5Awk,jq:v5Jq,
+  yq(args,stdin,ctx){
+    const filter=args.find(a=>!v5IsFlag(a))||'.';
+    const file=args.filter(a=>!v5IsFlag(a))[1];
+    const text=v5FileText(file,stdin,ctx,'yq');if(text===null)return '';
+    try{return COMMANDS.jq([filter],text,ctx);}catch(e){}
+    if(filter==='.')return text;
+    const key=filter.replace(/^\./,'').split('.')[0];
+    const line=v5Lines(text).find(l=>l.trim().startsWith(key+':'));
+    if(!line){ctx.err('yq: المفتاح مش موجود: '+key);return '';}
+    return line.slice(line.indexOf(':')+1).trim().replace(/^["']|["']$/g,'');
+  },
+  unexpand(args,stdin,ctx){
+    const file=args.find(a=>!v5IsFlag(a));
+    const text=v5FileText(file,stdin,ctx,'unexpand');if(text===null)return '';
+    return v5Lines(text).map(line=>{
+      const m=line.match(/^ +/);if(!m)return line;
+      return '\t'.repeat(Math.floor(m[0].length/8))+' '.repeat(m[0].length%8)+line.slice(m[0].length);
+    }).join('\n');
+  },
+  column(args,stdin,ctx){
+    const file=args.find(a=>!v5IsFlag(a));
+    const text=v5FileText(file,stdin,ctx,'column');if(text===null)return '';
+    const rows=v5Lines(text).map(l=>l.trim().split(/\s+/));
+    const widths=[];rows.forEach(r=>r.forEach((c,i)=>widths[i]=Math.max(widths[i]||0,c.length)));
+    return rows.map(r=>r.map((c,i)=>c.padEnd(widths[i]+2)).join('').trimEnd()).join('\n');
+  },
+  split(args,stdin,ctx){
+    let linesPer=1000,prefix='x';const rest=[];
+    for(let i=0;i<args.length;i++){
+      if(args[i]==='-l')linesPer=Math.max(1,Number(args[++i])||1000);
+      else if(args[i].startsWith('-l'))linesPer=Math.max(1,Number(args[i].slice(2))||1000);
+      else rest.push(args[i]);
+    }
+    const file=rest[0];if(rest[1])prefix=rest[1];
+    const text=v5FileText(file,stdin,ctx,'split');if(text===null)return '';
+    const lines=v5Lines(text),names=[];
+    for(let i=0;i<lines.length;i+=linesPer){
+      const suffix=String.fromCharCode(97+Math.floor(i/linesPer)%26)+String.fromCharCode(97+Math.floor(i/linesPer/26)%26);
+      const name=prefix+suffix;v5Write(name,lines.slice(i,i+linesPer).join('\n')+'\n');names.push(name);
+    }
+    return 'split: اتعمل '+names.length+' ملف: '+names.join(' ');
+  },
+  csplit(args,stdin,ctx){
+    const rest=args.filter(a=>!v5IsFlag(a));
+    const file=rest[0],pattern=rest[1]||'/^$/';
+    const text=v5FileText(file,stdin,ctx,'csplit');if(text===null)return '';
+    const rx=new RegExp(pattern.replace(/^\//,'').replace(/\/$/,''));
+    const chunks=[[]];v5Lines(text).forEach(line=>{if(rx.test(line)&&chunks[chunks.length-1].length)chunks.push([]);chunks[chunks.length-1].push(line);});
+    const names=chunks.map((chunk,i)=>{const n='xx'+String(i).padStart(2,'0');v5Write(n,chunk.join('\n')+'\n');return n+' ('+chunk.length+' سطر)';});
+    return names.join('\n');
+  },
+  shred(args,stdin,ctx){
+    const remove=args.includes('-u')||args.includes('--remove');
+    const file=args.find(a=>!v5IsFlag(a));
+    if(!file){ctx.err('shred: missing file');return '';}
+    const node=getNode(normPath(shell.cwd,file));
+    if(!node||node.type!=='file'){ctx.err('shred: '+file+': No such file');return '';}
+    const len=Math.max(64,node.content.length);
+    node.content=v5RandomBase64(len).slice(0,len);node.mtime=Date.now();saveFS();
+    if(remove){const {parent,name}=parentOf(normPath(shell.cwd,file));delete parent.children[name];saveFS();}
+    return 'shred: '+file+' اتكتب فوقه ببيانات عشوائية'+(remove?' واتمسح':'')+' (نظام ملفات افتراضي) ☠️';
+  },
+  mktemp(args,stdin,ctx){
+    const dir=args.includes('-d');
+    const name='tmp.'+v5RandomHex(4);
+    const path='/tmp/'+name;
+    if(dir)v5EnsureDir(path);else v5Write(path,'');
+    return path;
+  },
+  truncate(args,stdin,ctx){
+    let size=null;const files=[];
+    for(let i=0;i<args.length;i++){
+      if(args[i]==='-s')size=args[++i];
+      else if(args[i].startsWith('-s'))size=args[i].slice(2);
+      else if(!v5IsFlag(args[i]))files.push(args[i]);
+    }
+    if(size===null||!files.length){ctx.err('truncate: usage: truncate -s SIZE file');return '';}
+    const target=v5SizeValue(size);
+    for(const file of files){
+      const node=getNode(normPath(shell.cwd,file));
+      const old=node&&node.type==='file'?node.content:'';
+      v5Write(file,old.length>=target?old.slice(0,target):old+'\0'.repeat(target-old.length));
+    }
+    return '';
+  },
+  dd(args,stdin,ctx){
+    const opts={};args.forEach(a=>{const i=a.indexOf('=');if(i>0)opts[a.slice(0,i)]=a.slice(i+1);});
+    const bs=v5SizeValue(opts.bs||'512')||512,count=opts.count?Number(opts.count):Infinity;
+    const skip=Number(opts.skip||0),seek=Number(opts.seek||0);
+    let data='';
+    if(!opts.if||opts.if==='-')data=stdin||'';
+    else if(opts.if==='/dev/zero')data='\0'.repeat(Math.min(bs*(count===Infinity?1:count),1048576));
+    else if(opts.if==='/dev/urandom'||opts.if==='/dev/random')data=v5RandomBase64(Math.min(bs*(count===Infinity?1:count),1048576));
+    else{
+      const node=getNode(normPath(shell.cwd,opts.if));
+      if(!node||node.type!=='file'){ctx.err('dd: failed to open '+opts.if);return '';}
+      data=node.content;
+    }
+    data=data.slice(skip*bs,count===Infinity?undefined:(skip+count)*bs);
+    if(opts.of&&opts.of!=='/dev/null'){
+      let old='';const node=getNode(normPath(shell.cwd,opts.of));
+      if(node&&node.type==='file')old=node.content;
+      const prefix=old.slice(0,seek*bs).padEnd(seek*bs,'\0');
+      v5Write(opts.of,prefix+data+old.slice(seek*bs+data.length));
+    }
+    ctx.print(Math.ceil(data.length/bs)+' records in\n'+Math.ceil(data.length/bs)+' records out\n'+data.length+' bytes copied (نظام ملفات افتراضي)','t-dim');
+    return opts.of?'':data;
+  },
+  install(args,stdin,ctx){
+    const rest=args.filter(a=>!v5IsFlag(a));
+    if(args.includes('-d')){rest.forEach(d=>v5EnsureDir(d));return '';}
+    if(rest.length<2){ctx.err('install: usage: install source dest');return '';}
+    const src=getNode(normPath(shell.cwd,rest[0]));
+    if(!src){ctx.err('install: cannot stat '+rest[0]);return '';}
+    const destNode=getNode(normPath(shell.cwd,rest[1]));
+    const dest=destNode&&destNode.type==='dir'?rest[1].replace(/\/$/,'')+'/'+rest[0].split('/').pop():rest[1];
+    const {parent,name}=parentOf(normPath(shell.cwd,dest));
+    if(!parent||parent.type!=='dir'){ctx.err('install: cannot create '+dest);return '';}
+    parent.children[name]=v5Clone(src);saveFS();return '';
+  },
+  link(args,stdin,ctx){
+    const [src,dst]=args.filter(a=>!v5IsFlag(a));
+    if(!src||!dst){ctx.err('link: usage: link source dest');return '';}
+    const node=getNode(normPath(shell.cwd,src));
+    if(!node||node.type!=='file'){ctx.err('link: cannot access '+src);return '';}
+    const copy=v5Clone(node);copy.hardlink=normPath(shell.cwd,src);
+    const {parent,name}=parentOf(normPath(shell.cwd,dst));
+    if(!parent||parent.type!=='dir'){ctx.err('link: cannot create '+dst);return '';}
+    parent.children[name]=copy;saveFS();return '';
+  },
+  unlink(args,stdin,ctx){
+    const file=args.find(a=>!v5IsFlag(a));
+    if(!file){ctx.err('unlink: missing operand');return '';}
+    const {parent,name}=parentOf(normPath(shell.cwd,file));
+    if(!parent||!parent.children[name]||parent.children[name].type!=='file'){ctx.err('unlink: cannot unlink '+file);return '';}
+    delete parent.children[name];saveFS();return '';
+  },
+  dir(args,stdin,ctx){return COMMANDS.ls(args,stdin,ctx);},
+  vdir(args,stdin,ctx){return COMMANDS.ls(['-l',...args],stdin,ctx);},
+  pathchk(args,stdin,ctx){
+    const paths=args.filter(a=>!v5IsFlag(a));
+    if(!paths.length){ctx.err('pathchk: missing operand');return '';}
+    const bad=paths.filter(p=>!p||p.includes('\0')||p.split('/').some(x=>x.length>255));
+    if(bad.length){ctx.err('pathchk: invalid path: '+bad.join(', '));return '';}
+    return paths.map(p=>p+': OK').join('\n');
+  },
+  namei(args,stdin,ctx){
+    const path=args.find(a=>!v5IsFlag(a))||shell.cwd;
+    const abs=normPath(shell.cwd,path),parts=abs.split('/').filter(Boolean);
+    const lines=['f: '+abs,' d /'];let cur='';
+    parts.forEach((part,i)=>{cur+='/'+part;const node=getNode(cur);
+      lines.push(' '+' '.repeat(i)+(node?(node.type==='dir'?'d ':'f '):'? ')+part);});
+    return lines.join('\n');
+  },
+  lsattr(args,stdin,ctx){
+    const file=args.find(a=>!v5IsFlag(a))||'.';
+    const node=getNode(normPath(shell.cwd,file));
+    if(!node){ctx.err('lsattr: '+file+': No such file');return '';}
+    return (node.attrs||'--------------')+' '+file;
+  },
+  getfacl(args,stdin,ctx){
+    const file=args.find(a=>!v5IsFlag(a))||'.';
+    const node=getNode(normPath(shell.cwd,file));
+    if(!node){ctx.err('getfacl: '+file+': No such file');return '';}
+    return '# file: '+file+'\n# owner: ahmed\n# group: darksector\nuser::rw-\ngroup::r--\nother::r--'+(node.acl?'\n'+node.acl:'');
+  },
+  setfacl(args,stdin,ctx){
+    const file=args.filter(a=>!v5IsFlag(a)).pop();
+    const spec=args.find(a=>a.includes(':'))||'u:operator:rwx';
+    const node=file?getNode(normPath(shell.cwd,file)):null;
+    if(!node){ctx.err('setfacl: '+file+': No such file');return '';}
+    node.acl='user:'+spec.split(':').slice(1).join(':');saveFS();
+    return 'setfacl: اتطبقت ACL على '+file+' (افتراضي)';
+  },
+  fallocate(args,stdin,ctx){
+    let size='1M';const files=[];
+    for(let i=0;i<args.length;i++){
+      if(args[i]==='-l')size=args[++i];
+      else if(!v5IsFlag(args[i]))files.push(args[i]);
+    }
+    if(!files.length){ctx.err('fallocate: usage: fallocate -l SIZE file');return '';}
+    return COMMANDS.truncate(['-s',size,...files],stdin,ctx);
+  },
+  sync(){saveFS();return 'sync: نظام الملفات الافتراضي اتحفظ ✅';},
+  eject(){return 'eject: مفيش CD هنا يا مشغّل 😄 المنطقة المظلمة كلها سحابية/افتراضية.';},
+  blkid(){return '/dev/darksector0: LABEL="DARK_SECTOR" TYPE="darkfs" UUID="'+v5RandomHex(4)+'-dead-beef" (محاكاة)';},
+  findmnt(){return 'TARGET SOURCE          FSTYPE OPTIONS\n/      /dev/darksector darkfs rw,relatime\n/tmp   tmpfs           tmpfs  rw,nosuid,nodev\n/home  /dev/darksector darkfs rw,relatime (محاكاة)';},
+});
+
+/* ---------- shell / process / system tools ---------- */
+Object.assign(COMMANDS,{
+  async timeout(args,stdin,ctx){
+    const secs=Number(String(args[0]||'').replace(/s$/,''));
+    const cmd=args.slice(1).join(' ');
+    if(!secs||!cmd){ctx.err('timeout: usage: timeout SECONDS command');return '';}
+    let timer;
+    const result=await Promise.race([
+      runSegment(cmd,stdin,{...ctx,pipeCapture:true}),
+      new Promise(resolve=>{timer=setTimeout(()=>resolve('__V5_TIMEOUT__'),secs*1000);})
+    ]);
+    clearTimeout(timer);
+    if(result==='__V5_TIMEOUT__'){shell.cancelled=true;ctx.err('timeout: الأمر تجاوز '+secs+' ثانية واتوقف');return '';}
+    return result||'';
+  },
+  nohup(args,stdin,ctx){
+    const cmd=args.join(' ');
+    if(!cmd){ctx.err('nohup: missing command');return '';}
+    const job={id:++shell.jobSeq,cmd,done:false};shell.jobs.push(job);
+    runSegment(cmd,null,{...ctx,pipeCapture:true}).then(out=>{
+      job.done=true;v5Write('nohup.out',(out||'')+'\n');
+    });
+    return 'nohup: شغال في الخلفية ['+job.id+'] — الخرج هيروح nohup.out';
+  },
+  disown(args,stdin,ctx){
+    if(!shell.jobs.length)return 'disown: مفيش jobs شغالة';
+    const n=shell.jobs.length;shell.jobs=[];return 'disown: اتفصل '+n+' job عن الجلسة';
+  },
+  async wait(args,stdin,ctx){
+    const pending=shell.jobs.filter(j=>!j.done);
+    if(!pending.length)return 'wait: كل الـ jobs خلصت ✅';
+    for(let i=0;i<60&&shell.jobs.some(j=>!j.done);i++)await sleepSh(100);
+    return 'wait: خلص الانتظار — '+shell.jobs.filter(j=>j.done).length+'/'+shell.jobs.length+' jobs done';
+  },
+  umask(args,stdin,ctx){
+    if(args[0]){shell.umask=args[0].padStart(4,'0');return '';}
+    return shell.umask;
+  },
+  ulimit(){return 'core file size          (blocks, -c) 0\nfile size               (blocks, -f) unlimited\nopen files                      (-n) 1024\nstack size              (kbytes, -s) 8192\nmax user processes              (-u) 4096 (محاكاة)';},
+  getent(args,stdin,ctx){
+    const db=args[0],key=args[1];
+    if(db==='passwd'){
+      const rows=shell.users.map((u,i)=>u+':x:'+(u==='root'?0:1000+i)+':'+(u==='root'?0:1000+i)+':'+u+':/home/'+u+':/bin/dark-sh');
+      return key?rows.filter(r=>r.startsWith(key+':')).join('\n')||(ctx.err('getent: '+key+' not found'),'') :rows.join('\n');
+    }
+    if(db==='hosts'){
+      const rows=['127.0.0.1 localhost dark-sector',...SITES.map((s,i)=>'10.13.37.'+(i+1)+' '+new URL(s.url).hostname+' '+s.name)];
+      return key?rows.filter(r=>r.includes(key)).join('\n')||(ctx.err('getent: '+key+' not found'),'') :rows.join('\n');
+    }
+    ctx.err('getent: usage: getent passwd|hosts [key]');return '';
+  },
+  logname(){return 'ahmed';},
+  tty(){return '/dev/pts/0';},
+  stty(args){
+    if(args.includes('size'))return '24 120';
+    return 'speed 38400 baud; rows 24; columns 120; line = 0;\n-isig icanon iexten echo echoe echok (محاكاة)';
+  },
+  reset(){if(termOutEl)termOutEl.innerHTML='';return 'reset: التيرمينال اتنضف واتهيأ من جديد 💀';},
+  tput(args,stdin,ctx){
+    const cap=args[0];
+    if(cap==='cols')return '120';
+    if(cap==='lines')return '24';
+    if(cap==='colors')return '256';
+    if(cap==='bold')return '\x1b[1m';
+    if(cap==='sgr0')return '\x1b[0m';
+    if(cap==='clear'){if(termOutEl)termOutEl.innerHTML='';return '';}
+    ctx.err('tput: unknown capability: '+(cap||''));return '';
+  },
+  pgrep(args,stdin,ctx){
+    const pattern=args.find(a=>!v5IsFlag(a))||'';
+    const hits=V5_PROCESSES.filter(([pid,name])=>name.includes(pattern)&&!shell.killed.has(name));
+    if(!hits.length){ctx.err('pgrep: no process matched');return '';}
+    return args.includes('-a')||args.includes('-l')?hits.map(([pid,name])=>pid+' '+name).join('\n'):hits.map(([pid])=>pid).join('\n');
+  },
+  pkill(args,stdin,ctx){
+    const pattern=args.find(a=>!v5IsFlag(a))||'';
+    const hits=V5_PROCESSES.filter(([pid,name])=>name.includes(pattern)&&!shell.killed.has(name));
+    if(!hits.length){ctx.err('pkill: no process matched');return '';}
+    hits.forEach(([pid,name])=>shell.killed.add(name));
+    return 'pkill: اتبعت SIGTERM لـ '+hits.map(([,n])=>n).join(', ')+' (محاكاة)';
+  },
+  pstree(){
+    return 'dark-sector─┬─matrix-rain\n             ├─galaxy-engine\n             ├─status-pinger\n             ├─gate-guard\n             ├─audit-logger\n             └─dark-sh───operator';
+  },
+  pidof(args,stdin,ctx){
+    const name=args.find(a=>!v5IsFlag(a))||'';
+    const hit=V5_PROCESSES.find(([,n])=>n===name||n.includes(name));
+    if(!hit){ctx.err('pidof: '+name+' not running');return '';}
+    return String(hit[0]);
+  },
+  htop(args,stdin,ctx){
+    if(shell.topTimer)return 'htop/top شغال أصلاً — اضغط q للخروج';
+    const render=()=>{
+      const cpu=Math.round(18+Math.random()*38),mem=Math.round(28+Math.random()*30);
+      const bar=v=>'█'.repeat(Math.round(v/5))+'░'.repeat(20-Math.round(v/5));
+      return 'htop — DARK SECTOR (محاكاة ملونة) — q للخروج\n'
+        +'CPU ['+bar(cpu)+'] '+cpu+'%\nMEM ['+bar(mem)+'] '+mem+'%\n'
+        +'  PID USER      %CPU  %MEM COMMAND\n'
+        +V5_PROCESSES.filter(([,n])=>!shell.killed.has(n)).map(([pid,name])=>
+          String(pid).padStart(5)+' ahmed     '+(Math.random()*18).toFixed(1).padStart(5)+'  '
+          +(Math.random()*8).toFixed(1).padStart(4)+' '+name).join('\n');
+    };
+    if(!termOutEl)return render();
+    const d=document.createElement('div');d.className='t-dim';d.textContent=render();
+    termOutEl.appendChild(d);termOutEl.scrollTop=termOutEl.scrollHeight;
+    shell.topTimer=setInterval(()=>{d.textContent=render();},1000);shell.topEl=d;
+    return null;
+  },
+  mpstat(){return 'Linux dark-6.6.6 (dark-sector)  '+new Date().toDateString()+'  _x86_64_ (محاكاة)\nCPU    %usr   %sys   %idle\nall    '+(8+Math.random()*12).toFixed(2)+'   '+(2+Math.random()*5).toFixed(2)+'   '+(76+Math.random()*14).toFixed(2);},
+  pidstat(){return 'PID    %usr  %system  %CPU  Command (محاكاة)\n'+V5_PROCESSES.slice(0,6).map(([pid,name])=>String(pid).padEnd(7)+(Math.random()*9).toFixed(2).padEnd(7)+(Math.random()*3).toFixed(2).padEnd(9)+(Math.random()*12).toFixed(2).padEnd(6)+name).join('\n');},
+  sysctl(args,stdin,ctx){
+    if(args.includes('-a'))return Object.entries(shell.sysctl).map(([k,v])=>k+' = '+v).join('\n');
+    const pair=args.find(a=>a.includes('='));
+    if(pair){const [k,v]=pair.split('=');shell.sysctl[k]=v;return k+' = '+v;}
+    const key=args.find(a=>!v5IsFlag(a));
+    if(key&&key in shell.sysctl)return key+' = '+shell.sysctl[key];
+    if(key){ctx.err('sysctl: cannot stat '+key);return '';}
+    return Object.entries(shell.sysctl).map(([k,v])=>k+' = '+v).join('\n');
+  },
+  insmod(args,stdin,ctx){
+    const mod=(args[0]||'').replace(/\.ko$/,'');
+    if(!mod){ctx.err('insmod: missing module');return '';}
+    if(!shell.modules.includes(mod))shell.modules.push(mod);
+    return 'insmod: اتحملت وحدة '+mod+' (محاكاة كيرنل)';
+  },
+  rmmod(args,stdin,ctx){
+    const mod=args[0]||'';
+    if(mod==='dark_sector'){ctx.err('rmmod: dark_sector is in use by the whole sector ☠️');return '';}
+    if(!shell.modules.includes(mod)){ctx.err('rmmod: module '+mod+' not loaded');return '';}
+    shell.modules=shell.modules.filter(m=>m!==mod);return 'rmmod: اتشالت وحدة '+mod+' (محاكاة)';
+  },
+  lastb(){return v5AuditText(true);},
+  audit(){return v5AuditText(false);},
+  passcheck(args,stdin,ctx){return v5Passcheck(args.join(' ')||stdin||'',ctx);},
+  hydra(args,stdin,ctx){
+    ctx.err('hydra: مش مثبتة في المنطقة المظلمة — ومش هنثبت أدوات تخمين كلمات سر ☠️');
+    ctx.print('البديل الدفاعي: passcheck لفحص قوة كلمة سرك · audit/lastb لمراجعة محاولات الدخول · fail2ban-client لحالة الحماية.','t-warn');
+    v5RecordAudit('hydra-refused','operator typed hydra; defensive alternatives shown');
+    return '';
+  },
+  alert(args,stdin,ctx){
+    const a=(args[0]||'toggle').toLowerCase();
+    const on=a==='on'||a==='تشغيل'?true:a==='off'||a==='إيقاف'||a==='ايقاف'?false:undefined;
+    const next=v5SetAlert(on,'linux-terminal');
+    shell.sysctl['darksector.red_alert']=next?'1':'0';
+    return next?'🚨 RED ALERT ON — إنذار أحمر بصري (من غير صوت عالي)':'✅ RED ALERT OFF — رجعنا للرعب الطبيعي';
+  },
+});
+/* real gate-audit backed overrides */
+COMMANDS['fail2ban-client']=function(args){
+  const events=v5AuditEvents();
+  const failed=events.filter(e=>/failed|denied|lockout/.test(e.type)).length;
+  const refused=events.filter(e=>/refused/.test(e.type)).length;
+  return 'Status\n|- Number of jail: 1\n`- Jail list: dark-gate 🔐\n'
+    +'   |- Currently failed: '+failed+' (محاولات بوابة حقيقية في الجلسة)\n'
+    +'   |- External targets refused: '+refused+'\n'
+    +'   `- Action: 5 محاولات = قفل مؤقت 30 ثانية';
+};
+COMMANDS.faillog=function(){return v5AuditText(true);};
+COMMANDS.lsmod=function(){
+  return 'Module                  Size  Used by\n'+shell.modules.map((m,i)=>m.padEnd(24)+String(16384+i*4096).padEnd(7)+'0').join('\n')+'\n(محاكاة كيرنل)';
+};
+
+/* ---------- network tools: own nodes only where a target is scanned/contacted ---------- */
+Object.assign(COMMANDS,{
+  nmap:v5Nmap,
+  async nc(args,stdin,ctx){
+    const rest=args.filter(a=>!v5IsFlag(a));
+    const target=rest[0]||'',port=rest[1]||'443';
+    const idx=v5OwnSiteIndex(target);
+    if(idx===undefined)return v5RefuseExternal(ctx,'nc',target||'(missing host)');
+    const site=SITES[idx];
+    ctx.print('nc: محاكاة اتصال بعقدتنا '+site.name+' على منفذ '+port+' …','t-warn');
+    const ping=await v5PingSite(site);
+    return ping.ok?'Connection to '+new URL(site.url).hostname+' '+port+' port [tcp/https] succeeded! ('+ping.ms+'ms — محاكاة + قياس حقيقي)'
+      :'nc: connect to '+site.name+' failed — العقدة مش بترد دلوقتي';
+  },
+  telnet(args,stdin,ctx){
+    const target=args.find(a=>!v5IsFlag(a))||'';
+    const idx=v5OwnSiteIndex(target);
+    if(idx===undefined)return v5RefuseExternal(ctx,'telnet',target||'(missing host)');
+    return 'Trying '+new URL(SITES[idx].url).hostname+'…\nConnected to '+SITES[idx].name+' (محاكاة).\nEscape character is \'^]\'.\nTelnet قديم وغير مشفر — استخدم ssh/status بدلاً منه 🔐';
+  },
+  ftp(args,stdin,ctx){
+    const target=args.find(a=>!v5IsFlag(a));
+    if(target&&v5OwnSiteIndex(target)===undefined)return v5RefuseExternal(ctx,'ftp',target);
+    return 'ftp: عقد المنطقة المظلمة المتاحة (محاكاة نقل داخلي):\n'+SITES.map(s=>'  '+s.icon+' '+s.name+' — '+new URL(s.url).hostname).join('\n')
+      +'\nاستخدم scp/rsync لنقل ملفات افتراضية بين عقدنا.';
+  },
+  sftp(args,stdin,ctx){
+    const target=(args.find(a=>!v5IsFlag(a))||'').replace(/^.*@/,'');
+    if(target&&v5OwnSiteIndex(target)===undefined)return v5RefuseExternal(ctx,'sftp',target);
+    return 'Connected to '+(target?SITES[v5OwnSiteIndex(target)].name:'dark-sector')+' (محاكاة SFTP داخلية).\nsftp> ls projects\n'+SITES.map(s=>s.name).join('  ');
+  },
+  scp(args,stdin,ctx){
+    const rest=args.filter(a=>!v5IsFlag(a));
+    if(rest.length<2){ctx.err('scp: usage: scp file project:/path');return '';}
+    const [src,dst]=rest;
+    const remote=dst.match(/^([^:]+):(.*)$/);
+    if(remote&&v5OwnSiteIndex(remote[1])===undefined)return v5RefuseExternal(ctx,'scp',remote[1]);
+    const node=getNode(normPath(shell.cwd,src));
+    if(!node||node.type!=='file'){ctx.err('scp: '+src+': No such file');return '';}
+    const destPath=remote?('/tmp/'+SITES[v5OwnSiteIndex(remote[1])].name+'-'+src.split('/').pop()):dst;
+    v5Write(destPath,node.content);
+    return src+'  100%  '+fmtSize(node.content.length)+'  -> '+(remote?SITES[v5OwnSiteIndex(remote[1])].name+':'+remote[2]:dst)+' (محاكاة نقل داخلي، نسخة افتراضية في '+destPath+')';
+  },
+  rsync(args,stdin,ctx){
+    const rest=args.filter(a=>!v5IsFlag(a));
+    if(rest.length<2){ctx.err('rsync: usage: rsync -av source dest');return '';}
+    const [src,dst]=rest;
+    const remote=dst.match(/^([^:]+):(.*)$/);
+    if(remote&&v5OwnSiteIndex(remote[1])===undefined)return v5RefuseExternal(ctx,'rsync',remote[1]);
+    const node=getNode(normPath(shell.cwd,src));
+    if(!node){ctx.err('rsync: link_stat "'+src+'" failed');return '';}
+    const destPath=remote?('/tmp/rsync-'+src.split('/').filter(Boolean).pop()):dst;
+    const {parent,name}=parentOf(normPath(shell.cwd,destPath));
+    if(!parent||parent.type!=='dir'){ctx.err('rsync: cannot create '+destPath);return '';}
+    parent.children[name]=v5Clone(node);saveFS();
+    return 'sending incremental file list\n'+src+'\n\nsent '+fmtSize(nodeSize(node))+' bytes  received 0 bytes  (نظام ملفات افتراضي)';
+  },
+  route(){return 'Kernel IP routing table (محاكاة)\nDestination     Gateway         Genmask         Flags Iface\n0.0.0.0         dark-gateway    0.0.0.0         UG    dark0\n10.13.37.0      0.0.0.0         255.255.255.0   U     dark0';},
+  arp(){return 'Address                  HWtype  HWaddress           Flags Iface (محاكاة)\n'+SITES.map((s,i)=>('10.13.37.'+(i+1)).padEnd(25)+'ether   de:ad:se:ct:or:'+String(i+1).padStart(2,'0')+'   C     dark0  # '+s.name).join('\n');},
+  iwconfig(){return 'dark0     IEEE 802.11  ESSID:"DARK-SECTOR"\n          Mode:Managed  Frequency:5.18 GHz  Access Point: DE:AD:SE:CT:OR:01\n          Bit Rate=866.7 Mb/s   Link Quality=70/70  Signal level=-38 dBm (محاكاة)';},
+  ethtool(){return 'Settings for dark0 (محاكاة):\n\tSpeed: 1000Mb/s\n\tDuplex: Full\n\tAuto-negotiation: on\n\tLink detected: yes';},
+  tcpdump(args,stdin,ctx){
+    ctx.print('tcpdump: محاكاة حزم داخلية فقط — مش التقاط شبكة حقيقي','t-warn');
+    return SITES.map((s,i)=>new Date().toLocaleTimeString('en-GB')+'.'+String(100+i)+' IP dark-sector.443 > '+new URL(s.url).hostname+'.https: Flags [S], length 0 (محاكاة)').join('\n')
+      +'\n6 packets captured (محاكاة)';
+  },
+  tshark(args,stdin,ctx){
+    ctx.print('tshark: محاكاة حركة عقدنا فقط','t-warn');
+    return SITES.map((s,i)=>String(i+1).padStart(3)+' 0.000'+i+' dark-sector -> '+new URL(s.url).hostname+' TLS Client Hello (محاكاة)').join('\n');
+  },
+  async mtr(args,stdin,ctx){
+    const target=args.find(a=>!v5IsFlag(a))||'';
+    const idx=v5OwnSiteIndex(target);
+    if(idx===undefined)return v5RefuseExternal(ctx,'mtr',target||'(missing host)');
+    const site=SITES[idx];
+    ctx.print('mtr — محاكاة مسار لعقدتنا '+site.name+' + قياس أخير حقيقي','t-warn');
+    const ping=await v5PingSite(site);
+    return 'HOST: dark-sector        Loss%   Snt   Last   Avg\n'
+      +' 1. dark-gateway          0.0%    10    1ms    1ms (محاكاة)\n'
+      +' 2. sector-relay          0.0%    10    8ms    9ms (محاكاة)\n'
+      +' 3. '+new URL(site.url).hostname.padEnd(22)+(ping.ok?'0.0%    10   '+ping.ms+'ms  '+ping.ms+'ms (قياس حقيقي)':'100%    10    —      —');
+  },
+  async host(args,stdin,ctx){
+    const target=args.find(a=>!v5IsFlag(a));
+    if(!target){ctx.err('host: missing domain');return '';}
+    const idx=v5OwnSiteIndex(target);
+    const domain=idx!==undefined?new URL(SITES[idx].url).hostname:target.replace(/^https?:\/\//,'').split('/')[0];
+    try{
+      const res=await fetch('https://cloudflare-dns.com/dns-query?name='+encodeURIComponent(domain)+'&type=A',
+        {headers:{accept:'application/dns-json'}});
+      const data=await res.json();
+      const answers=(data.Answer||[]).filter(a=>a.type===1).map(a=>a.data);
+      return answers.length?answers.map(ip=>domain+' has address '+ip).join('\n'):domain+' has no A record (DNS حقيقي عبر Cloudflare DoH)';
+    }catch(e){ctx.err('host: DNS lookup failed');return '';}
+  },
+  whois(args,stdin,ctx){
+    const target=args.find(a=>!v5IsFlag(a))||'';
+    const idx=v5OwnSiteIndex(target);
+    if(idx===undefined)return v5RefuseExternal(ctx,'whois',target||'(missing domain)');
+    const site=SITES[idx];
+    return 'Domain: '+new URL(site.url).hostname+'\nProject: '+site.icon+' '+site.name+'\nURL: '+site.url
+      +'\nRegistrar: عقدة مراقبة من المنطقة المظلمة\nStatus: '+(site.state==='off'?'مش بيرد':'نشطة/قيد المراقبة')
+      +'\n(بيانات مشروعنا المعروفة — مش استعلام WHOIS خارجي)';
+  },
+  async openssl(args,stdin,ctx){
+    const sub=(args[0]||'').toLowerCase();
+    if(sub==='version')return 'OpenSSL 3.5.0 (DARK SECTOR browser build — dgst/rand/base64 حقيقي)';
+    if(sub==='rand'){
+      const n=Math.min(4096,Number(args.find(a=>/^\d+$/.test(a))||16));
+      return args.includes('-base64')?v5RandomBase64(n):v5RandomHex(n);
+    }
+    if(sub==='base64'||sub==='enc'&&args.includes('-base64')){
+      const decode=args.includes('-d')||args.includes('-decode');
+      const file=args.filter(a=>!v5IsFlag(a)&&a!=='base64'&&a!=='enc')[0];
+      const text=v5FileText(file,stdin,ctx,'openssl');if(text===null)return '';
+      try{return decode?decodeURIComponent(escape(atob(text.trim()))):btoa(unescape(encodeURIComponent(text)));}
+      catch(e){ctx.err('openssl: base64 decode failed');return '';}
+    }
+    if(sub==='dgst'){
+      const algoArg=args.find(a=>/^-(sha1|sha256|sha384|sha512)$/.test(a))||'-sha256';
+      const algo=algoArg.slice(1).toUpperCase().replace('SHA','SHA-');
+      const file=args.filter(a=>!v5IsFlag(a)&&a!=='dgst')[0];
+      const text=v5FileText(file,stdin,ctx,'openssl');if(text===null)return '';
+      return algoArg.slice(1).toUpperCase()+'('+(file||'stdin')+')= '+await v5DigestHex(algo,text);
+    }
+    ctx.err('openssl: مدعوم هنا version | rand | base64 | dgst -sha256 (حقيقي في المتصفح)');return '';
+  },
+  async gpg(args,stdin,ctx){
+    if(args.includes('--version'))return 'gpg (GnuPG) 2.4 — DARK SECTOR browser edition (hash/demo فقط)';
+    const file=args.filter(a=>!v5IsFlag(a))[0];
+    if(args.some(a=>a.includes('hash'))||file){
+      const text=v5FileText(file,stdin,ctx,'gpg');if(text===null)return '';
+      return 'SHA256('+(file||'stdin')+')= '+await v5DigestHex('SHA-256',text);
+    }
+    return 'gpg: جرّب gpg --version أو gpg --hash-algo SHA256 file.txt';
+  },
+  'ssh-keygen'(args,stdin,ctx){
+    let file=null;for(let i=0;i<args.length;i++)if(args[i]==='-f')file=args[++i];
+    const pub='ssh-ed25519 AAAAC3NzaC1lZDI1NTE5'+v5RandomBase64(32)+' ahmed@dark-sector';
+    const priv='-----BEGIN OPENSSH PRIVATE KEY-----\n'+v5RandomBase64(96)+'\n-----END OPENSSH PRIVATE KEY-----';
+    if(file){v5Write(file,priv+'\n');v5Write(file+'.pub',pub+'\n');}
+    return 'Generating public/private ed25519 key pair (DEMO — مفاتيح تمثيلية، مش للاستخدام الحقيقي).\n'
+      +(file?'Your identification has been saved in '+file+'\nYour public key has been saved in '+file+'.pub\n':'')
+      +'Public key:\n'+pub+'\nSHA256 fingerprint: SHA256:'+v5RandomBase64(24);
+  },
+});
+
+/* ---------- dev / fun simulated tools ---------- */
+Object.assign(COMMANDS,{
+  git(args,stdin,ctx){
+    const sub=(args[0]||'status').toLowerCase();
+    if(sub==='status')return 'On branch main\nYour branch is up to date with \'origin/main\'.\n\nnothing to commit, working tree clean\n(محاكاة Git داخل المنطقة المظلمة)';
+    if(sub==='log')return 'commit deadbeefcafebabe (HEAD -> main)\nAuthor: ahmed <operator@dark-sector>\nDate:   '+new Date().toDateString()+'\n\n    DARK SECTOR v5: linux arsenal + red alert\n\ncommit 1337c0de\n    المنطقة المظلمة — DARK SECTOR';
+    if(sub==='branch')return '* main\n  dark-sector\n  red-alert';
+    if(sub==='clone'){
+      const target=args[1]||'',idx=v5OwnSiteIndex(target);
+      if(idx===undefined){ctx.err('git clone: مسموح استنساخ مشاريعنا بس هنا — جرّب git clone شفوي');return '';}
+      const folder=target.toLowerCase().replace(/[^a-z0-9-]/g,'')||'project';
+      v5EnsureDir(folder);v5Write(folder+'/README.md','# '+SITES[idx].name+'\n\n'+SITES[idx].desc+'\n\n'+SITES[idx].url+'\n');
+      return 'Cloning into \''+folder+'\'… (نسخة افتراضية)\nremote: عقدة '+SITES[idx].name+'\nReceiving objects: 100%, done.';
+    }
+    if(sub==='remote')return 'origin  https://github.com/ahmedpoints111asa-web (مشاريعنا)';
+    ctx.err('git: مدعوم status | log | branch | clone <مشروعنا> | remote (محاكاة)');return '';
+  },
+  docker(args,stdin,ctx){
+    const sub=(args[0]||'ps').toLowerCase();
+    if(sub==='ps')return 'CONTAINER ID   IMAGE                 STATUS          NAMES (محاكاة)\n'
+      +SITES.map((s,i)=>v5RandomHex(6).padEnd(15)+(new URL(s.url).hostname).padEnd(22)+'Up '+(s.state==='off'?'—':'healthy').padEnd(16)+s.name).join('\n');
+    if(sub==='images')return 'REPOSITORY              TAG       SIZE (محاكاة)\ndark-sector/os          5.0       666MB\ndark-sector/galaxy      latest    240MB\ndark-sector/tools       latest    120MB';
+    if(sub==='run')return 'Hello from DARK SECTOR Docker (محاكاة) 💀\nContainer started, red alert watch active.';
+    if(sub==='version')return 'Docker version 27.0-darksector (محاكاة واجهة)';
+    ctx.err('docker: مدعوم ps | images | run | version (محاكاة)');return '';
+  },
+  kubectl(args,stdin,ctx){
+    const what=(args[1]||args[0]||'pods').toLowerCase();
+    if(what.includes('node'))return 'NAME           STATUS   ROLES           AGE (محاكاة)\n'
+      +SITES.map(s=>s.name.padEnd(15)+(s.state==='off'?'NotReady':'Ready').padEnd(9)+'dark-node       6d').join('\n');
+    return 'NAME                         READY   STATUS    RESTARTS (محاكاة)\n'
+      +SITES.map((s,i)=>(new URL(s.url).hostname.split('.')[0]+'-pod').padEnd(29)+'1/1     '+(s.state==='off'?'Pending':'Running').padEnd(10)+'0').join('\n');
+  },
+  make(args,stdin,ctx){
+    const target=args.find(a=>!v5IsFlag(a))||'all';
+    const mf=getNode(normPath(shell.cwd,'Makefile'))||getNode(normPath(shell.cwd,'makefile'));
+    if(mf&&mf.type==='file'){
+      const lines=v5Lines(mf.content),start=lines.findIndex(l=>l.startsWith(target+':'));
+      if(start>=0){
+        const cmds=[];for(let i=start+1;i<lines.length&&/^\t/.test(lines[i]);i++)cmds.push(lines[i].trim());
+        return cmds.length?cmds.map(c=>'$ '+c).join('\n')+'\nmake: target \''+target+'\' جاهز (عرض أوامر Makefile)':'make: \''+target+'\' is up to date.';
+      }
+    }
+    return 'make: *** No rule to make target \''+target+'\'.  Stop.\n(اعمل Makefile في الفولدر الحالي وجرّب تاني)';
+  },
+  gcc(args,stdin,ctx){
+    const src=args.find(a=>/\.(c|cpp|cc)$/.test(a));
+    let out='a.out';for(let i=0;i<args.length;i++)if(args[i]==='-o')out=args[++i]||out;
+    if(!src){ctx.err('gcc: fatal error: no input files');return '';}
+    const node=getNode(normPath(shell.cwd,src));
+    if(!node||node.type!=='file'){ctx.err('gcc: error: '+src+': No such file');return '';}
+    v5Write(out,'\x7fELF DARK-SECTOR demo binary compiled from '+src+'\n');
+    return 'gcc: اتجمع '+src+' -> '+out+' (محاكاة تجميع — ملف افتراضي)';
+  },
+  screen(args){return 'screen: جلسة dark-sector شغالة (محاكاة)\n[detached from 1000.dark-sector]';},
+  tmux(args){return 'tmux: جلسة dark-sector: 1 windows (created '+new Date().toLocaleTimeString('en-GB')+') (محاكاة)';},
+  patch(args,stdin,ctx){
+    const file=args.find(a=>!v5IsFlag(a));
+    const diff=stdin;
+    if(!file||!diff){ctx.err('patch: usage: cat change.patch | patch file.txt');return '';}
+    const node=getNode(normPath(shell.cwd,file));
+    if(!node||node.type!=='file'){ctx.err('patch: '+file+': No such file');return '';}
+    let lines=v5Lines(node.content),applied=0;
+    v5Lines(diff).forEach(l=>{
+      if(l.startsWith('-')&&!l.startsWith('---')){
+        const idx=lines.indexOf(l.slice(1));if(idx>=0){lines.splice(idx,1);applied++;}
+      }else if(l.startsWith('+')&&!l.startsWith('+++')){lines.push(l.slice(1));applied++;}
+    });
+    node.content=lines.join('\n')+'\n';node.mtime=Date.now();saveFS();
+    return 'patching file '+file+'\nHunk applied ('+applied+' تغيير) ✅';
+  },
+  ed(args,stdin,ctx){
+    const file=args.find(a=>!v5IsFlag(a));
+    if(!file){ctx.err('ed: missing file');return '';}
+    const node=getNode(normPath(shell.cwd,file));
+    if(!node||node.type!=='file'){ctx.err('ed: '+file+': No such file');return '';}
+    if(!stdin)return node.content.length+'\n(ed: ابعت أوامر عبر pipe — مثال: printf "1p\\n" | ed file.txt)';
+    const lines=v5Lines(node.content),out=[];
+    v5Lines(stdin).forEach(cmd=>{
+      if(cmd==='p'||cmd===',p')out.push(...lines);
+      else if(/^\d+p$/.test(cmd))out.push(lines[Number(cmd)-1]||'?');
+      else if(/^\d+d$/.test(cmd))lines.splice(Number(cmd)-1,1);
+      else if(cmd==='w'){node.content=lines.join('\n')+'\n';saveFS();out.push(String(node.content.length));}
+    });
+    return out.join('\n');
+  },
+  ex(args,stdin,ctx){return COMMANDS.ed(args,stdin,ctx);},
+});
+
+/* ---------- encoding / archive / desktop integration ---------- */
+const V5_B32='ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';
+function v5Base32Encode(text){
+  const bytes=new TextEncoder().encode(text);let bits=0,val=0,out='';
+  for(const b of bytes){val=(val<<8)|b;bits+=8;while(bits>=5){out+=V5_B32[(val>>(bits-5))&31];bits-=5;}}
+  if(bits>0)out+=V5_B32[(val<<(5-bits))&31];
+  while(out.length%8)out+='=';return out;
+}
+function v5Base32Decode(text){
+  const clean=text.toUpperCase().replace(/=+$/,'');let bits=0,val=0;const bytes=[];
+  for(const ch of clean){const i=V5_B32.indexOf(ch);if(i<0)throw new Error('base32: حرف غير صالح');
+    val=(val<<5)|i;bits+=5;if(bits>=8){bytes.push((val>>(bits-8))&255);bits-=8;}}
+  return new TextDecoder().decode(new Uint8Array(bytes));
+}
+const V5_CRC_TABLE=(()=>{const t=[];for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0;}return t;})();
+function v5Crc32(text){
+  let crc=0xFFFFFFFF;for(const b of new TextEncoder().encode(text))crc=V5_CRC_TABLE[(crc^b)&255]^(crc>>>8);
+  return ((crc^0xFFFFFFFF)>>>0).toString(16).padStart(8,'0');
+}
+Object.assign(COMMANDS,{
+  base32(args,stdin,ctx){
+    const decode=args.includes('-d')||args.includes('--decode');
+    const file=args.find(a=>!v5IsFlag(a));
+    const text=v5FileText(file,stdin,ctx,'base32');if(text===null)return '';
+    try{return decode?v5Base32Decode(text.trim()):v5Base32Encode(text);}
+    catch(e){ctx.err(e.message);return '';}
+  },
+  basenc(args,stdin,ctx){
+    const mode=args.find(a=>a.startsWith('--'))||'--base64';
+    const file=args.find(a=>!v5IsFlag(a));
+    const text=v5FileText(file,stdin,ctx,'basenc');if(text===null)return '';
+    if(mode==='--base32')return v5Base32Encode(text);
+    if(mode==='--hex'||mode==='--base16')return [...new TextEncoder().encode(text)].map(b=>b.toString(16).padStart(2,'0')).join('');
+    return btoa(unescape(encodeURIComponent(text)));
+  },
+  crc32(args,stdin,ctx){
+    const file=args.find(a=>!v5IsFlag(a));
+    const text=v5FileText(file,stdin,ctx,'crc32');if(text===null)return '';
+    return v5Crc32(text)+(file?'  '+file:'');
+  },
+  '7z'(args,stdin,ctx){
+    const sub=(args[0]||'').toLowerCase();
+    if(sub==='a'&&args[1]&&args[2]){
+      const node=getNode(normPath(shell.cwd,args[2]));
+      if(!node||node.type!=='file'){ctx.err('7z: '+args[2]+': No such file');return '';}
+      v5Write(args[1],'DARK7Z\n'+btoa(unescape(encodeURIComponent(node.content))));
+      return '7-Zip: اتعمل أرشيف افتراضي '+args[1]+' من '+args[2];
+    }
+    if(sub==='x'&&args[1]){
+      const node=getNode(normPath(shell.cwd,args[1]));
+      if(!node||!node.content.startsWith('DARK7Z\n')){ctx.err('7z: أرشيف غير صالح');return '';}
+      const name=args[1].replace(/\.7z$/,'')||'extracted.txt';
+      v5Write(name,decodeURIComponent(escape(atob(node.content.slice(7)))));
+      return '7-Zip: اتفك '+args[1]+' -> '+name;
+    }
+    return '7-Zip (DARK SECTOR): 7z a archive.7z file | 7z x archive.7z (أرشيف افتراضي)';
+  },
+  rar(args,stdin,ctx){
+    const sub=(args[0]||'').toLowerCase();
+    if(sub==='a'&&args[1]&&args[2]){
+      const node=getNode(normPath(shell.cwd,args[2]));
+      if(!node||node.type!=='file'){ctx.err('rar: '+args[2]+': No such file');return '';}
+      v5Write(args[1],'DARKRAR\n'+btoa(unescape(encodeURIComponent(node.content))));
+      return 'RAR: اتعمل أرشيف افتراضي '+args[1];
+    }
+    if(sub==='x'&&args[1]){
+      const node=getNode(normPath(shell.cwd,args[1]));
+      if(!node||!node.content.startsWith('DARKRAR\n')){ctx.err('rar: أرشيف غير صالح');return '';}
+      const name=args[1].replace(/\.rar$/,'')||'extracted.txt';
+      v5Write(name,decodeURIComponent(escape(atob(node.content.slice(8)))));
+      return 'RAR: اتفك '+args[1]+' -> '+name;
+    }
+    return 'RAR (DARK SECTOR): rar a archive.rar file | rar x archive.rar (أرشيف افتراضي)';
+  },
+  xz(args,stdin,ctx){
+    const decode=args.includes('-d');
+    const file=args.find(a=>!v5IsFlag(a));
+    const text=v5FileText(file,stdin,ctx,'xz');if(text===null)return '';
+    if(decode){
+      if(!text.startsWith('DARKXZ\n')){ctx.err('xz: not in xz format');return '';}
+      return decodeURIComponent(escape(atob(text.slice(7).trim())));
+    }
+    return 'DARKXZ\n'+btoa(unescape(encodeURIComponent(text)));
+  },
+  bzip2(args,stdin,ctx){
+    const decode=args.includes('-d');
+    const file=args.find(a=>!v5IsFlag(a));
+    const text=v5FileText(file,stdin,ctx,'bzip2');if(text===null)return '';
+    if(decode){
+      if(!text.startsWith('DARKBZ2\n')){ctx.err('bzip2: not in bzip2 format');return '';}
+      return decodeURIComponent(escape(atob(text.slice(8).trim())));
+    }
+    return 'DARKBZ2\n'+btoa(unescape(encodeURIComponent(text)));
+  },
+  'xdg-open'(args,stdin,ctx){
+    const target=args.join(' ').trim();
+    if(!target){ctx.err('xdg-open: missing target');return '';}
+    const idx=v5OwnSiteIndex(target);
+    if(idx!==undefined){window.open(SITES[idx].url,'_blank','noopener');return 'xdg-open: فتح '+SITES[idx].name;}
+    const appMap={ops:'ops',galaxy:'galaxy',tools:'tools',company:'company',terminal:'terminal',linux:'terminal',files:'files',settings:'settings',about:'about',cmdref:'cmdref',report:'report'};
+    if(appMap[target.toLowerCase()]){openApp(appMap[target.toLowerCase()]);return 'xdg-open: فتح تطبيق '+target;}
+    const node=getNode(normPath(shell.cwd,target));
+    if(node&&node.type==='file'){openFileEditor(normPath(shell.cwd,target));return 'xdg-open: فتح '+target+' في المحرر';}
+    ctx.err('xdg-open: مش عارف أفتح '+target);return '';
+  },
+  'notify-send'(args,stdin,ctx){
+    const title=args[0]||'المنطقة المظلمة',body=args.slice(1).join(' ')||'تنبيه من تيرمينال لينكس 💀';
+    notify('💀 '+title,body);return '';
+  },
+  zenity(args,stdin,ctx){
+    const textArg=args.find(a=>a.startsWith('--text='))?.slice(7)||args.filter(a=>!v5IsFlag(a)).join(' ')||'المنطقة المظلمة 💀';
+    if(args.includes('--question')){
+      const ok=confirm(textArg);shell.lastExit=ok?0:1;return ok?'yes':'no';
+    }
+    notify('💀 zenity',textArg);return textArg;
+  },
+  dialog(args,stdin,ctx){
+    const text=args.filter(a=>!v5IsFlag(a)).join(' ')||'المنطقة المظلمة 💀';
+    notify('💀 dialog',text);return '┌─ DARK SECTOR ─────────────┐\n│ '+text+'\n└───────────────────────────┘';
+  },
+});
+
+/* ---------- man pages + categories ---------- */
+Object.assign(MAN,{
+  sed:["sed 's/old/new/g' [file]","محرر نصوص حقيقي: استبدال وحذف وطباعة وتحويل حروف، و-i للتعديل في الملف."],
+  awk:["awk [-F sep] '{print $1}' [file]","معالجة أعمدة حقيقية: $0 $1 $NF NR NF وأنماط /regex/ وBEGIN/END."],
+  jq:["jq [-r] '.key' [file]","استعلام JSON حقيقي: مفاتيح ومصفوفات وkeys وlength."],
+  yq:["yq '.key' [file]","قراءة مفتاح YAML/JSON بسيط."],
+  unexpand:['unexpand [file]','تحويل مسافات أول السطر لتابات.'],
+  column:['column [file]','محاذاة أعمدة النص.'],
+  split:['split [-l N] file [prefix]','تقسيم ملف لملفات أصغر.'],
+  csplit:['csplit file /pattern/','تقسيم ملف عند نمط.'],
+  shred:['shred [-u] file','الكتابة فوق ملف افتراضي بعشوائي وحذفه اختيارياً.'],
+  mktemp:['mktemp [-d]','إنشاء ملف/فولدر مؤقت في /tmp.'],
+  truncate:['truncate -s SIZE file','ضبط حجم ملف افتراضي.'],
+  dd:['dd if=src of=dst bs=512 count=1','نسخ بايتات داخل نظام الملفات الافتراضي.'],
+  install:['install src dest | install -d dir','نسخ ملف أو إنشاء فولدرات.'],
+  link:['link src dest','إنشاء رابط صلب افتراضي.'],
+  unlink:['unlink file','حذف ملف.'],
+  dir:['dir [path]','عرض فولدر (زي ls).'],vdir:['vdir [path]','عرض مفصل (زي ls -l).'],
+  pathchk:['pathchk path','فحص صلاحية مسار.'],namei:['namei path','تفكيك مكونات مسار.'],
+  lsattr:['lsattr file','سمات ملف افتراضي.'],getfacl:['getfacl file','عرض ACL افتراضي.'],
+  setfacl:['setfacl -m u:user:rwx file','ضبط ACL افتراضي.'],
+  fallocate:['fallocate -l SIZE file','حجز حجم لملف افتراضي.'],
+  sync:['sync','حفظ نظام الملفات الافتراضي.'],eject:['eject','طرد قرص (مزحة — مفيش CD).'],
+  blkid:['blkid','معلومات جهاز تخزين (محاكاة).'],findmnt:['findmnt','أنظمة ملفات مركبة (محاكاة).'],
+  timeout:['timeout SECONDS command','تشغيل أمر بمهلة.'],nohup:['nohup command','تشغيل في الخلفية والخرج في nohup.out.'],
+  disown:['disown','فصل jobs عن الجلسة.'],wait:['wait','انتظار jobs الخلفية.'],
+  umask:['umask [mask]','عرض/ضبط قناع إنشاء الملفات.'],ulimit:['ulimit','حدود موارد الجلسة (محاكاة).'],
+  getent:['getent passwd|hosts [key]','قواعد بيانات النظام.'],logname:['logname','اسم تسجيل الدخول.'],
+  tty:['tty','اسم التيرمينال.'],stty:['stty [size]','إعدادات التيرمينال (محاكاة).'],
+  reset:['reset','تنظيف وإعادة تهيئة التيرمينال.'],tput:['tput cols|lines|colors','قدرات التيرمينال.'],
+  pgrep:['pgrep [-a] pattern','بحث عمليات (محاكاة).'],pkill:['pkill pattern','إنهاء عمليات مطابقة (محاكاة).'],
+  pstree:['pstree','شجرة العمليات.'],pidof:['pidof name','رقم عملية.'],
+  htop:['htop','مراقب عمليات ملون حي — q للخروج (محاكاة).'],
+  mpstat:['mpstat','إحصائيات معالج (محاكاة).'],pidstat:['pidstat','إحصائيات عمليات (محاكاة).'],
+  sysctl:['sysctl [-a] [key[=value]]','إعدادات كيرنل افتراضية.'],
+  insmod:['insmod module','تحميل وحدة كيرنل (محاكاة).'],rmmod:['rmmod module','إزالة وحدة كيرنل (محاكاة).'],
+  lastb:['lastb','محاولات دخول فاشلة حقيقية من جلسة البوابة.'],
+  audit:['audit','سجل أحداث الجلسة: بوابة وتبويب وإنذار.'],
+  passcheck:['passcheck <password>','فحص قوة كلمة سر محلياً بإنتروبيا ونصائح — من غير إرسال أو تسجيل.'],
+  hydra:['hydra','غير مثبتة عمداً — بدائل دفاعية: passcheck وaudit.'],
+  alert:['alert on|off','إنذار أحمر بصري للمنطقة المظلمة.'],
+  nmap:['nmap [project]','مسح محاكاة معلّمة لعقدنا الست فقط + زمن استجابة حقيقي. أي هدف خارجي مرفوض.'],
+  nc:['nc project 443','اتصال محاكاة بعقدة من عقدنا فقط.'],
+  telnet:['telnet project','جلسة محاكاة لعقدة من عقدنا فقط.'],
+  ftp:['ftp [project]','قائمة عقد النقل الداخلية (محاكاة).'],
+  sftp:['sftp project','جلسة نقل محاكاة لعقدة من عقدنا.'],
+  scp:['scp file project:/path','نسخ افتراضي لعقدة من عقدنا (محاكاة نقل).'],
+  rsync:['rsync -av src dest','مزامنة ملفات افتراضية.'],
+  route:['route','جدول مسارات (محاكاة).'],arp:['arp','جدول ARP لعقدنا (محاكاة).'],
+  iwconfig:['iwconfig','واي فاي (محاكاة).'],ethtool:['ethtool','إعدادات كارت شبكة (محاكاة).'],
+  tcpdump:['tcpdump','حزم داخلية محاكاة ومعلّمة فقط.'],tshark:['tshark','حركة عقدنا محاكاة ومعلّمة فقط.'],
+  mtr:['mtr project','مسار محاكاة + قياس أخير حقيقي لعقدة من عقدنا.'],
+  host:['host domain','استعلام DNS حقيقي عبر Cloudflare DoH.'],
+  whois:['whois project','بيانات مشروعنا المعروفة فقط.'],
+  openssl:['openssl dgst|rand|base64|version','هاش وعشوائي وBase64 حقيقي في المتصفح.'],
+  gpg:['gpg --version | gpg --hash-algo SHA256 file','هاش حقيقي/معلومات GPG.'],
+  'ssh-keygen':['ssh-keygen [-f file]','مفاتيح Demo تمثيلية — مش للاستخدام الحقيقي.'],
+  git:['git status|log|branch|clone project','Git محاكاة لمشاريعنا.'],
+  docker:['docker ps|images|run','حاويات محاكاة لعقدنا.'],
+  kubectl:['kubectl get pods|nodes','عنقود محاكاة لعقدنا.'],
+  make:['make [target]','قراءة Makefile وعرض أوامر الهدف.'],
+  gcc:['gcc file.c -o app','تجميع محاكاة وملف افتراضي.'],
+  screen:['screen','جلسة طرفية محاكاة.'],tmux:['tmux','جلسة tmux محاكاة.'],
+  patch:['cat change.patch | patch file','تطبيق Patch بسيط على ملف افتراضي.'],
+  ed:['printf "1p\\n" | ed file','محرر أسطر أساسي.'],ex:['ex file','محرر أسطر أساسي.'],
+  base32:['base32 [-d] [file]','ترميز/فك Base32 حقيقي.'],
+  basenc:['basenc --base64|--base32|--hex [file]','ترميزات حقيقية.'],
+  crc32:['crc32 [file]','بصمة CRC32 حقيقية.'],
+  '7z':['7z a archive.7z file | 7z x archive.7z','أرشيف افتراضي.'],
+  rar:['rar a archive.rar file | rar x archive.rar','أرشيف افتراضي.'],
+  xz:['xz [-d] [file]','حاوية ضغط افتراضية معلّمة.'],
+  bzip2:['bzip2 [-d] [file]','حاوية ضغط افتراضية معلّمة.'],
+  'xdg-open':['xdg-open app|project|file','فتح تطبيق أو مشروع أو ملف.'],
+  'notify-send':['notify-send title body','إشعار حقيقي على سطح مكتب المنطقة المظلمة.'],
+  zenity:['zenity --info --text=...','حوار/إشعار سطح مكتب.'],
+  dialog:['dialog --msgbox text','صندوق حوار نصي وإشعار.'],
+});
+const V5_CATEGORY_ADDS={
+  '📁 ملفات وفولدرات':['shred','mktemp','truncate','dd','install','link','unlink','dir','vdir','pathchk','namei','lsattr','getfacl','setfacl','fallocate','sync','eject','blkid','findmnt'],
+  '📝 معالجة نصوص':['sed','awk','jq','yq','unexpand','column','split','csplit'],
+  '🔐 هاش وتشفير وأرشيف':['base32','basenc','crc32','openssl','gpg','ssh-keygen','7z','rar','xz','bzip2','passcheck'],
+  '🖥️ نظام ومعلومات':['timeout','nohup','disown','wait','umask','ulimit','getent','logname','tty','stty','reset','tput','pgrep','pkill','pstree','pidof','htop','mpstat','pidstat','sysctl','insmod','rmmod','lastb','audit'],
+  '🌐 شبكة':['nmap','nc','telnet','ftp','sftp','scp','rsync','route','arp','iwconfig','ethtool','tcpdump','tshark','mtr','host','whois','hydra'],
+  '⚙️ خدمات وعمليات':['git','docker','kubectl','make','gcc','screen','tmux','patch','ed','ex'],
+  '💀 المنطقة المظلمة':['xdg-open','notify-send','zenity','dialog','alert'],
+};
+for(const [cat,cmds] of Object.entries(V5_CATEGORY_ADDS)){
+  const row=V4_CATEGORIES.find(([name])=>name===cat);
+  if(row)cmds.forEach(c=>{if(!row[1].includes(c))row[1].push(c);});
+}
+const v5Categorized=new Set(V4_CATEGORIES.flatMap(([,cmds])=>cmds));
+const v5Missing=Object.keys(COMMANDS).filter(c=>!v5Categorized.has(c));
+if(v5Missing.length){
+  const row=V4_CATEGORIES.find(([name])=>name==='💀 المنطقة المظلمة');
+  if(row)v5Missing.forEach(c=>row[1].push(c));
+}
+window.__v5Commands=()=>Object.keys(COMMANDS);
+window.__v5CommandCount=Object.keys(COMMANDS).length;
+
+/* ---------- printable system report app ---------- */
+APPS.report={icon:'🧾',name:'تقرير النظام',w:900,h:680};
+function v5ReportHTML(){
+  const events=v5AuditEvents();
+  const failed=events.filter(e=>/failed|denied|lockout/.test(e.type)).length;
+  const on=SITES.filter(s=>s.state!=='off').length;
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  return '<div class="report-wrap"><h3>🧾 تقرير المنطقة المظلمة — DARK SECTOR</h3>'
+    +'<p>اتولد: '+esc(new Date().toLocaleString('ar-EG'))+' · المشغّل: ahmed@dark-sector</p>'
+    +'<div class="report-grid">'
+    +'<div class="report-card"><b>'+on+'/'+SITES.length+'</b>عقد نشطة/قيد المراقبة</div>'
+    +'<div class="report-card"><b>'+Object.keys(COMMANDS).length+'</b>أمر لينكس</div>'
+    +'<div class="report-card"><b>'+TOOLS.length+'</b>أداة في المنصة</div>'
+    +'<div class="report-card"><b>'+failed+'</b>محاولة بوابة فاشلة في الجلسة</div>'
+    +'</div><table class="report-table"><thead><tr><th>العقدة</th><th>الحالة</th><th>زمن الاستجابة</th><th>الرابط</th></tr></thead><tbody>'
+    +SITES.map(s=>'<tr><td>'+esc(s.icon+' '+s.name)+'</td><td>'+esc(s.state==='off'?'مش بيرد':s.state==='slow'?'بطيء':'شغال/غير مفحوص')+'</td><td>'+esc(s.ms?s.ms+'ms':'—')+'</td><td dir="ltr">'+esc(s.url)+'</td></tr>').join('')
+    +'</tbody></table><p style="margin-top:14px;color:var(--muted);font-weight:700">Nmap والمنافذ داخل الموقع محاكاة آمنة لعقدنا فقط؛ أزمنة الاستجابة قياسات حقيقية من المتصفح.</p>'
+    +'<button type="button" class="hack-btn" id="reportPrint">🖨️ طباعة / حفظ PDF</button></div>';
+}
+function buildReport(body){
+  body.innerHTML=v5ReportHTML();
+  const btn=body.querySelector('#reportPrint');
+  if(btn)btn.addEventListener('click',()=>window.print());
+}
+const v5OrigOpenApp=openApp;
+openApp=function(id){
+  if(id!=='report')return v5OrigOpenApp(id);
+  closeMenus();
+  const w=createWin('report',APPS.report.name,APPS.report.icon,{w:APPS.report.w,h:APPS.report.h});
+  buildReport(w.body);afterWinShown('report');return w;
+};
+window.__osOpenApp=openApp;
+(function(){
+  const desk=document.getElementById('deskIcons'),sm=document.getElementById('smApps');
+  if(desk&&!desk.querySelector('[data-app="report"]')){
+    const b=document.createElement('button');b.type='button';b.className='desk-icon';b.dataset.app='report';
+    b.innerHTML='<span class="dic">🧾</span><span class="dlb">تقرير النظام</span>';
+    b.addEventListener('click',()=>openApp('report'));desk.appendChild(b);
+  }
+  if(sm&&!sm.querySelector('[data-app="report"]')){
+    const b=document.createElement('button');b.type='button';b.className='sm-app';b.dataset.app='report';
+    b.innerHTML='<span class="sic">🧾</span>تقرير النظام';
+    b.addEventListener('click',()=>openApp('report'));sm.appendChild(b);
+  }
+})();
+
+/* ---------- upgraded control terminal (تيرمينال التحكم) ---------- */
+const V5_COMPANY_ALIASES={'عقد':'nodes','تقرير':'report','تنبيهات':'alerts','مهام':'missions','إنجازات':'missions','إذاعة':'broadcast','إنذار':'alert','نشر':'deploy-status','مشغل':'profile','مطر':'rain'};
+const V5_COMPANY_CMDS=['help','status','scan','nodes','deploy-status','broadcast','report','alerts','profile','missions','achievements','rain','alert','nmap','passcheck','audit','lastb','banner','history','open','ops','galaxy','tools','files','settings','about','linux','matrix','crt','sound','theme','whoami','date','echo','clear','secret','exit'];
+function v5CompanyBanner(){
+  return [
+    '██████╗  █████╗ ██████╗ ██╗  ██╗',
+    '██╔══██╗██╔══██╗██╔══██╗██║ ██╔╝',
+    '██║  ██║███████║██████╔╝█████╔╝ ',
+    '██║  ██║██╔══██║██╔══██╗██╔═██╗ ',
+    '██████╔╝██║  ██║██║  ██║██║  ██╗',
+    '╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝  SECTOR CONTROL 💀'
+  ].join('\n');
+}
+function v5Missions(){
+  const events=v5AuditEvents();
+  const linuxRuns=shell.history.length,companyRuns=companyShell.history.length;
+  const rows=[
+    ['فتح بوابة المنطقة المظلمة',unlocked],
+    ['فحص العقد الست',SITES.every(s=>s.state)],
+    ['تشغيل 5 أوامر لينكس',linuxRuns>=5],
+    ['تشغيل 5 أوامر تحكم',companyRuns>=5],
+    ['تجربة nmap على عقدنا',events.some(e=>e.type==='nmap-own-nodes')],
+    ['تفعيل الإنذار الأحمر',events.some(e=>e.type==='red-alert-on')],
+    ['مراجعة سجل الحماية',events.some(e=>/hydra|refused/.test(e.type))],
+    ['فتح تقرير النظام',wins.has('report')],
+  ];
+  return '🏆 مهام وإنجازات المشغّل\n'+rows.map(([name,done])=>(done?'[✓] ':'[ ] ')+name).join('\n')
+    +'\nالتقدم: '+rows.filter(([,d])=>d).length+'/'+rows.length;
+}
+const v5OrigCompanyRun=runCompanyLine;
+runCompanyLine=async function(line){
+  const trimmed=String(line||'').trim();
+  const parts=trimmed.split(/\s+/).filter(Boolean);
+  let cmd=(parts[0]||'').toLowerCase();
+  if(V5_COMPANY_ALIASES[parts[0]])cmd=V5_COMPANY_ALIASES[parts[0]];
+  const arg=parts.slice(1).join(' ');
+  const v5Cmds=['help','banner','nodes','deploy-status','deploy','broadcast','report','alerts','profile','operator','missions','achievements','rain','alert','nmap','passcheck','audit','lastb','history'];
+  if(!v5Cmds.includes(cmd))return v5OrigCompanyRun(line);
+  companyPrint('root@dark-sector:~# '+line,'t-cmd');
+  if(trimmed){companyShell.history.unshift(trimmed);companyShell.histIdx=-1;}
+  const ctx={print:(t,cls)=>companyPrint(t,cls),err:t=>companyPrint(t,'t-err')};
+  try{
+    if(cmd==='banner')companyPrint(v5CompanyBanner(),'t-big');
+    else if(cmd==='help'){
+      companyPrint(v5CompanyBanner(),'t-big');
+      companyPrint('💀 تيرمينال التحكم — DARK SECTOR CONTROL','t-big');
+      [
+        ['status / scan','فحص حقيقي للمواقع الستة'],
+        ['nodes [refresh]','جدول العقد الست وحالتها'],
+        ['deploy-status','حالة نشر تمثيلية + فحص حقيقي (مش نشر فعلي)'],
+        ['broadcast <رسالة>','إذاعة إشعار على سطح المكتب'],
+        ['report','تقرير نظام قابل للطباعة'],
+        ['alerts / audit / lastb','تنبيهات وسجل حماية الجلسة'],
+        ['profile','ملف المشغّل'],
+        ['missions','مهام وإنجازات'],
+        ['rain speed|mode|density|status','التحكم في مطر الماتريكس'],
+        ['alert on|off','إنذار أحمر بصري'],
+        ['nmap [مشروع]','مسح محاكاة لعقدنا فقط'],
+        ['passcheck <كلمة>','فحص قوة كلمة سر محلياً'],
+        ['open <مشروع>','فتح مشروع مراقب'],
+        ['ops/galaxy/tools/files/settings/about','فتح التطبيقات'],
+        ['linux','تيرمينال لينكس الكامل ('+Object.keys(COMMANDS).length+' أمر)'],
+        ['theme/matrix/crt/sound','الشكل والصوت والمطر'],
+        ['banner/history/clear/exit','بانر وسجل ومسح وخروج'],
+      ].forEach(([c,d])=>companyPrint('  '+c.padEnd(34,' ')+' '+d));
+      companyPrint('↑↓ للسجل · Tab للإكمال · أوامر عربية: عقد · تقرير · تنبيهات · مهام · إنذار','t-dim');
+    }
+    else if(cmd==='nodes'){
+      if(arg==='refresh'||arg==='تحديث')await pingAll();
+      companyPrint('📡 عقد المنطقة المظلمة','t-big');
+      SITES.forEach((s,i)=>companyPrint('  '+(i+1)+'. '+s.icon+' '+s.name.padEnd(16,' ')+' '
+        +(s.state==='off'?'🔴 مش بيرد':s.state==='slow'?'🟡 بطيء':'🟢 شغال/مراقب')
+        +'  '+(s.ms?s.ms+'ms':'—')+'  '+new URL(s.url).hostname));
+      companyPrint('nodes refresh = فحص حقيقي جديد','t-dim');
+    }
+    else if(cmd==='deploy-status'||cmd==='deploy'){
+      companyPrint('🚀 فحص حالة النشر (محاكاة نشر — مش هيتنشر حاجة فعلياً)','t-warn');
+      for(const l of ['[*] تجميع الحزمة…','[*] فحص العقد…','[*] التحقق من البوابة والحماية…']){
+        companyPrint(l,'t-dim');await sleepSh(320);
+      }
+      await pingAll();
+      const on=SITES.filter(s=>s.state!=='off').length;
+      companyPrint('النتيجة: '+on+'/'+SITES.length+' عقد بترد — جاهز للنشر اليدوي عند أمرك يا مشغّل ✅','t-big');
+      renderWidgetSites();
+    }
+    else if(cmd==='broadcast'){
+      if(!arg){ctx.err('broadcast: اكتب رسالة — مثال: broadcast اجتماع العمليات بعد 5 دقائق');return;}
+      notify('📣 إذاعة المنطقة المظلمة',arg,7000);
+      companyPrint('📣 اتبعتت الإذاعة لسطح المكتب: '+arg,'t-warn');
+      v5RecordAudit('broadcast',arg);
+    }
+    else if(cmd==='report'){openApp('report');companyPrint('🧾 تقرير النظام اتفتح — جاهز للطباعة.');}
+    else if(cmd==='alerts'||cmd==='audit')companyPrint(v5AuditText(false));
+    else if(cmd==='lastb')companyPrint(v5AuditText(true));
+    else if(cmd==='profile'){
+      companyPrint('💀 ملف المشغّل','t-big');
+      companyPrint('الاسم: أحمد\nالرتبة: مشغّل المنطقة المظلمة\nالهوية: root@dark-sector\nالصلاحيات: كل الأذونات ممنوحة\nالعقد: '+SITES.length+' · أدوات لينكس: '+Object.keys(COMMANDS).length+' · أدوات المنصة: '+TOOLS.length);
+    }
+    else if(cmd==='missions'||cmd==='achievements')companyPrint(v5Missions());
+    else if(cmd==='rain'){
+      const [sub,val]=arg.toLowerCase().split(/\s+/);
+      if(sub==='speed'&&val){settings.rainSpeed=Math.max(.2,Math.min(3,Number(val)||1));saveSettings();
+        if(window.__rain)window.__rain.setSpeed(settings.rainSpeed);companyPrint('🌧️ سرعة المطر: '+settings.rainSpeed);}
+      else if(sub==='mode'&&val){settings.rainMode=['repel','attract','off'].includes(val)?val:'repel';saveSettings();
+        if(window.__rain)window.__rain.setMode(settings.rainMode);companyPrint('🌧️ وضع المطر: '+settings.rainMode);}
+      else if(sub==='density'&&val){settings.rain=Math.max(.3,Math.min(1.8,Number(val)||1));saveSettings();
+        if(window.__rain)window.__rain.setDensity(settings.rain);companyPrint('🌧️ كثافة المطر: '+settings.rain);}
+      else companyPrint('🌧️ المطر: speed='+settings.rainSpeed+' mode='+settings.rainMode+' density='+settings.rain
+        +'\nجرّب: rain speed 2 · rain mode attract · rain density 1.8');
+    }
+    else if(cmd==='alert'){
+      const a=arg.toLowerCase();
+      const on=a==='on'||a==='تشغيل'?true:a==='off'||a==='إيقاف'||a==='ايقاف'?false:undefined;
+      const next=v5SetAlert(on,'company-terminal');
+      companyPrint(next?'🚨 RED ALERT ON':'✅ RED ALERT OFF','t-warn');
+    }
+    else if(cmd==='nmap')await COMMANDS.nmap(parts.slice(1),null,ctx);
+    else if(cmd==='passcheck')companyPrint(v5Passcheck(arg,ctx));
+    else if(cmd==='history')companyPrint(companyShell.history.map((h,i)=>String(companyShell.history.length-i).padStart(4)+'  '+h).reverse().join('\n')||'مفيش سجل لسه');
+  }catch(e){ctx.err('خطأ: '+e.message);}
+};
+window.__osCompanyRun=runCompanyLine;
+/* expanded company autocomplete (capture phase, works after rebuilds) */
+document.addEventListener('keydown',e=>{
+  if(e.key!=='Tab'||!e.target||e.target.id!=='companyInput')return;
+  const v=e.target.value,parts=v.split(/\s+/);
+  if(parts.length!==1||!v)return;
+  const hits=V5_COMPANY_CMDS.filter(c=>c.startsWith(v.toLowerCase()));
+  if(hits.length===1){e.preventDefault();e.stopPropagation();e.target.value=hits[0]+' ';}
+  else if(hits.length>1){e.preventDefault();e.stopPropagation();companyPrint(hits.join('  '),'t-dim');}
+},true);
+
+v5RecordAudit('v5-loaded',Object.keys(COMMANDS).length+' linux commands');
+})();
+/* DARK-SECTOR-V5-JS:END */
 
 })();
 </script>
