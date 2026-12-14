@@ -872,7 +872,65 @@ body.red-alert .win.focused{border-color:#ff1e3c;box-shadow:0 0 54px rgba(255,30
   .earth-regions{bottom:126px}
   .earth-places{bottom:170px}
 }
+/* v7: planet integrity + damage states */
+.earth-threat .bar.integrity{border-color:#39ff88}
+.earth-threat .bar.integrity .fill{width:100%;background:linear-gradient(90deg,#1d7a4a,#39ff88);box-shadow:0 0 10px rgba(57,255,136,.7)}
+.earth-repair{border-color:rgba(57,255,136,.65);color:#c9ffe0}
+.earth-repair:hover{background:rgba(29,122,74,.45)}
+.earth-critical{box-shadow:inset 0 0 90px rgba(255,20,40,.55)}
+.earth-critical .earth-title{color:#ff5a6e;animation:earthPulse 1s infinite}
+@media (prefers-reduced-motion:reduce){.earth-critical .earth-title{animation:none}}
 /* DARK-SECTOR-V6-CSS:END */
+/* DARK-SECTOR-V7-CSS:START */
+/* v7: operator widget, profile app, extra walls */
+.wall-purple{background:radial-gradient(1100px 600px at 75% 15%,rgba(178,107,255,.20),transparent 60%),radial-gradient(900px 700px at 15% 90%,rgba(232,121,249,.14),transparent 60%)}
+.wall-toxic{background:radial-gradient(1100px 600px at 75% 15%,rgba(163,230,53,.16),transparent 60%),radial-gradient(900px 700px at 15% 90%,rgba(250,204,21,.12),transparent 60%)}
+#dsWidget{position:absolute;inset-inline-start:16px;bottom:64px;width:250px;z-index:2;text-align:start;
+  background:rgba(5,8,10,.78);border:1px solid var(--accent-dim,rgba(57,255,136,.35));border-radius:16px;
+  padding:12px 14px;color:#eafff2;font-family:inherit;cursor:pointer;backdrop-filter:blur(6px);
+  box-shadow:0 8px 30px rgba(0,0,0,.55),0 0 18px var(--accent-dim,rgba(57,255,136,.25));transition:transform .15s}
+#dsWidget:hover{transform:translateY(-2px)}
+.dsw-head{display:flex;align-items:center;gap:10px}
+.dsw-ava{font-size:26px;filter:drop-shadow(0 0 6px var(--accent,#39ff88))}
+.dsw-head b{display:block;font-size:15px;color:var(--accent,#39ff88)}
+.dsw-head small{color:#9fb8ab;font-weight:700}
+.dsw-clock{margin-inline-start:auto;font-weight:900;color:#ffd7dd;direction:ltr}
+.dsw-bar{height:9px;border:1px solid var(--accent-dim,rgba(57,255,136,.4));border-radius:6px;overflow:hidden;background:rgba(0,0,0,.6);margin:10px 0 7px}
+.dsw-fill{height:100%;width:0;background:linear-gradient(90deg,var(--accent,#39ff88),#ffd166);transition:width .5s;box-shadow:0 0 10px var(--accent,#39ff88)}
+.dsw-row{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;font-weight:800;color:#cfe8d8}
+@media (max-width:640px){#dsWidget{display:none}}
+.op-wrap{padding:18px;color:#eafff2}
+.op-hero{display:flex;gap:18px;align-items:center;background:rgba(0,0,0,.45);
+  border:1px solid var(--accent-dim,rgba(57,255,136,.35));border-radius:18px;padding:16px}
+.op-ring{width:92px;height:92px;flex:0 0 92px;border-radius:50%;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;border:3px solid var(--accent,#39ff88);
+  box-shadow:0 0 24px var(--accent-dim,rgba(57,255,136,.5)),inset 0 0 18px rgba(0,0,0,.7);background:rgba(0,0,0,.6)}
+.op-ring span{font-size:38px;font-weight:900;color:var(--accent,#39ff88);line-height:1}
+.op-ring small{font-size:11px;font-weight:800;color:#9fb8ab}
+.op-hero-txt{flex:1}.op-hero-txt h3{margin:0 0 4px;font-size:24px}
+.op-hero-txt p{margin:0 0 10px;color:#b9d6c4;font-weight:700}
+.op-bar{height:13px;border:1px solid var(--accent-dim,rgba(57,255,136,.45));border-radius:8px;overflow:hidden;background:rgba(0,0,0,.65)}
+.op-fill{height:100%;background:linear-gradient(90deg,var(--accent,#39ff88),#ffd166);box-shadow:0 0 14px var(--accent,#39ff88);transition:width .6s}
+.op-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:10px;margin:16px 0 4px}
+.op-stats div{background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.10);border-radius:14px;padding:12px;text-align:center}
+.op-stats b{display:block;font-size:24px;color:#ffd166}
+.op-stats small{color:#9fb8ab;font-weight:800}
+.op-h{margin:20px 0 10px;font-size:18px;color:var(--accent,#39ff88)}
+.op-badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.op-badge{background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.10);border-radius:14px;
+  padding:12px;opacity:.55;filter:grayscale(.7)}
+.op-badge.got{opacity:1;filter:none;border-color:var(--accent-dim,rgba(57,255,136,.55));
+  box-shadow:0 0 14px var(--accent-dim,rgba(57,255,136,.3))}
+.op-badge-ic{font-size:26px;display:block}
+.op-badge b{display:block;margin:4px 0 2px}
+.op-badge small{display:block;color:#9fb8ab;font-weight:700;line-height:1.5}
+.op-badge em{display:block;margin-top:5px;color:#ffd166;font-style:normal;font-weight:900;font-size:12px}
+.op-themes{display:flex;flex-wrap:wrap;gap:8px}
+.op-theme{background:rgba(0,0,0,.55);color:#eafff2;border:1px solid var(--accent-dim,rgba(57,255,136,.4));
+  border-radius:11px;padding:9px 14px;font-weight:800;cursor:pointer;font-family:inherit}
+.op-theme:hover{background:var(--accent-dim,rgba(57,255,136,.3))}
+.op-note{color:#9fb8ab;font-weight:700;line-height:1.8;margin-top:16px}
+/* DARK-SECTOR-V7-CSS:END */
 </style>
 </head>
 <body>
@@ -6740,27 +6798,122 @@ const LAND=[
 /* Antarctica */[[-180,-70],[180,-70],[180,-90],[-180,-90]],
 ];
 function earthTexture(){
+  const W=2048,H=1024,c=document.createElement('canvas');c.width=W;c.height=H;
+  const x=c.getContext('2d');
+  const bumpC=document.createElement('canvas');bumpC.width=W;bumpC.height=H;
+  const bx=bumpC.getContext('2d');
+  const specC=document.createElement('canvas');specC.width=W;specC.height=H;
+  const sx=specC.getContext('2d');
+  const px=lng=>(lng+180)/360*W, py=lat=>(90-lat)/180*H;
+  const trace=(ctx,poly)=>{ctx.beginPath();
+    poly.forEach(([lng,lat],i)=>i?ctx.lineTo(px(lng),py(lat)):ctx.moveTo(px(lng),py(lat)));
+    ctx.closePath();};
+  /* deterministic pseudo-random for stable texture */
+  let seed=1337;const rnd=()=>{seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;};
+  function drawBase(){
+    seed=1337;
+    /* ocean: deep gradient + depth noise */
+    const ocean=x.createLinearGradient(0,0,0,H);
+    ocean.addColorStop(0,'#061f38');ocean.addColorStop(.28,'#083a63');
+    ocean.addColorStop(.5,'#0a4d7d');ocean.addColorStop(.72,'#083a63');
+    ocean.addColorStop(1,'#061f38');
+    x.fillStyle=ocean;x.fillRect(0,0,W,H);
+    for(let i=0;i<2600;i++){
+      x.fillStyle='rgba('+(20+rnd()*40|0)+','+(90+rnd()*70|0)+','+(150+rnd()*70|0)+','+(.03+rnd()*.07)+')';
+      const r=4+rnd()*36;x.beginPath();x.ellipse(rnd()*W,rnd()*H,r,r*.45,rnd()*3,0,7);x.fill();
+    }
+    /* shallow coastal shelf glow */
+    LAND.forEach(poly=>{trace(x,poly);
+      x.strokeStyle='rgba(64,190,220,.20)';x.lineWidth=15;x.stroke();
+      x.strokeStyle='rgba(90,215,240,.22)';x.lineWidth=6;x.stroke();});
+    /* land biome gradient by latitude */
+    const biome=x.createLinearGradient(0,0,0,H);
+    const stops=[[0,'#e8f2f8'],[.07,'#cfd8dc'],[.13,'#8a9a7b'],[.20,'#4d7c4f'],
+      [.27,'#7d9b57'],[.33,'#c2a15c'],[.385,'#d9b878'],[.44,'#8fae4e'],
+      [.5,'#2e7d46'],[.56,'#8fae4e'],[.615,'#d9b878'],[.67,'#c2a15c'],
+      [.73,'#7d9b57'],[.80,'#4d7c4f'],[.87,'#8a9a7b'],[.93,'#cfd8dc'],[1,'#eef6fb']];
+    stops.forEach(([o,col])=>biome.addColorStop(o,col));
+    LAND.forEach(poly=>{
+      trace(x,poly);x.fillStyle=biome;x.fill();
+      x.save();x.clip();
+      /* relief speckle + terrain shading */
+      for(let i=0;i<520;i++){
+        const gx=rnd()*W,gy=rnd()*H,r=2+rnd()*15;
+        x.fillStyle=rnd()<.5?'rgba(0,0,0,'+(.04+rnd()*.10)+')':'rgba(255,255,240,'+(.03+rnd()*.08)+')';
+        x.beginPath();x.ellipse(gx,gy,r,r*.55,rnd()*3,0,7);x.fill();
+      }
+      x.restore();
+      trace(x,poly);
+      x.strokeStyle='rgba(240,255,245,.55)';x.lineWidth=1.4;x.stroke();
+      x.strokeStyle='rgba(10,40,25,.35)';x.lineWidth=3.2;x.stroke();
+    });
+    /* polar caps with ragged edge */
+    const cap=(top)=>{
+      x.beginPath();
+      const baseY=top?py(76):py(-70);
+      x.moveTo(0,top?0:H);
+      for(let gx=0;gx<=W;gx+=32){
+        const y=baseY+(rnd()-.5)*26+(top?Math.sin(gx*.01)*7:-Math.sin(gx*.01)*7);
+        x.lineTo(gx,y);
+      }
+      x.lineTo(W,top?0:H);x.closePath();
+      x.fillStyle='rgba(238,248,255,.96)';x.fill();
+    };
+    cap(true);cap(false);
+    /* city-light dots near coasts (warm, subtle) */
+    LAND.forEach(poly=>{
+      poly.forEach(([lng,lat])=>{
+        if(Math.abs(lat)>62||Math.abs(lat)<4)return;
+        for(let i=0;i<7;i++){
+          x.fillStyle='rgba(255,196,96,'+(.25+rnd()*.5)+')';
+          x.fillRect(px(lng)+(rnd()-.5)*46,py(lat)+(rnd()-.5)*30,1.7,1.7);
+        }
+      });
+    });
+    /* faint graticule */
+    x.strokeStyle='rgba(140,225,255,.07)';x.lineWidth=1;
+    for(let lng=-150;lng<180;lng+=30){x.beginPath();x.moveTo(px(lng),0);x.lineTo(px(lng),H);x.stroke();}
+    for(let lat=-60;lat<90;lat+=30){x.beginPath();x.moveTo(0,py(lat));x.lineTo(W,py(lat));x.stroke();}
+    /* bump: land raised, ocean flat */
+    bx.fillStyle='#000';bx.fillRect(0,0,W,H);
+    LAND.forEach(poly=>{trace(bx,poly);bx.fillStyle='#b8b8b8';bx.fill();});
+    for(let i=0;i<1800;i++){bx.fillStyle='rgba(255,255,255,'+(.05+rnd()*.16)+')';
+      bx.beginPath();bx.ellipse(rnd()*W,rnd()*H,2+rnd()*13,1+rnd()*6,rnd()*3,0,7);bx.fill();}
+    /* specular: ocean shiny, land matte */
+    sx.fillStyle='#9fd4ff';sx.fillRect(0,0,W,H);
+    LAND.forEach(poly=>{trace(sx,poly);sx.fillStyle='#101418';sx.fill();});
+  }
+  drawBase();
+  const tex=new THREE.CanvasTexture(c);
+  const bump=new THREE.CanvasTexture(bumpC);
+  const spec=new THREE.CanvasTexture(specC);
+  return {tex,bump,spec,canvas:c,ctx:x,W,H,drawBase,
+    refresh(){tex.needsUpdate=true;}};
+}
+function cloudTexture(){
   const W=1024,H=512,c=document.createElement('canvas');c.width=W;c.height=H;
   const x=c.getContext('2d');
-  const ocean=x.createLinearGradient(0,0,0,H);
-  ocean.addColorStop(0,'#0a2e4a');ocean.addColorStop(.5,'#0b4a6e');ocean.addColorStop(1,'#0a2e4a');
-  x.fillStyle=ocean;x.fillRect(0,0,W,H);
-  const px=lng=>(lng+180)/360*W, py=lat=>(90-lat)/180*H;
-  LAND.forEach(poly=>{
-    x.beginPath();
-    poly.forEach(([lng,lat],i)=>i?x.lineTo(px(lng),py(lat)):x.moveTo(px(lng),py(lat)));
-    x.closePath();
-    x.fillStyle='#1d7a4a';x.fill();
-    x.strokeStyle='rgba(57,255,136,.85)';x.lineWidth=1.6;x.stroke();
-  });
-  /* ice caps */
-  x.fillStyle='rgba(230,245,255,.9)';x.fillRect(0,0,W,py(78));x.fillRect(0,py(-72),W,H-py(-72));
-  /* graticule */
-  x.strokeStyle='rgba(120,220,255,.13)';x.lineWidth=1;
-  for(let lng=-150;lng<180;lng+=30){x.beginPath();x.moveTo(px(lng),0);x.lineTo(px(lng),H);x.stroke();}
-  for(let lat=-60;lat<90;lat+=30){x.beginPath();x.moveTo(0,py(lat));x.lineTo(W,py(lat));x.stroke();}
-  const tex=new THREE.CanvasTexture(c);
-  return tex;
+  let seed=4242;const rnd=()=>{seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;};
+  x.clearRect(0,0,W,H);
+  for(let i=0;i<340;i++){
+    const gx=rnd()*W,gy=H*.08+rnd()*H*.84;
+    const blobs=4+(rnd()*6|0);
+    for(let j=0;j<blobs;j++){
+      const r=9+rnd()*30;
+      const g=x.createRadialGradient(gx+(rnd()-.5)*70,gy+(rnd()-.5)*22,0,gx,gy,r);
+      g.addColorStop(0,'rgba(255,255,255,'+(.16+rnd()*.24)+')');
+      g.addColorStop(1,'rgba(255,255,255,0)');
+      x.fillStyle=g;x.beginPath();x.arc(gx,gy,r,0,7);x.fill();
+    }
+  }
+  /* equatorial + storm bands */
+  for(let i=0;i<130;i++){
+    const gy=H*(.44+rnd()*.12),gx=rnd()*W,r=8+rnd()*22;
+    const g=x.createRadialGradient(gx,gy,0,gx,gy,r);
+    g.addColorStop(0,'rgba(255,255,255,.30)');g.addColorStop(1,'rgba(255,255,255,0)');
+    x.fillStyle=g;x.beginPath();x.arc(gx,gy,r,0,7);x.fill();
+  }
+  return new THREE.CanvasTexture(c);
 }
 function latLngToVec(lat,lng,r){
   const phi=(90-lat)*Math.PI/180, theta=(lng+180)*Math.PI/180;
@@ -6810,10 +6963,12 @@ function buildEarth(body){
         <div class="earth-stats">
           <span>🔴 ضربات الليزر <b id="earthStrikes">0</b></span>
           <span>⚡ كومبو <b id="earthCombo">×0</b></span>
+          <span>🌍 سلامة الكوكب <b id="earthIntegrity">100%</b></span>
         </div>
       </div>
       <div class="earth-threat">🚨 مستوى التهديد <span id="earthThreatLbl">منخفض</span>
         <div class="bar"><div class="fill" id="earthThreatFill"></div></div>
+        <div class="bar integrity"><div class="fill" id="earthIntegrityFill" style="width:100%"></div></div>
       </div>
       <div class="earth-coords" id="earthCoords">LAT -- · LNG --</div>
       <div class="earth-info" id="earthInfo"></div>
@@ -6825,6 +6980,7 @@ function buildEarth(body){
         <button type="button" class="earth-btn" id="earthZoomOut" title="إبعاد">－</button>
         <button type="button" class="earth-btn" id="earthMapToggle">🛰️ عرض حقيقي</button>
         <button type="button" class="earth-btn" id="earthReset">🌍 رجوع للكوكب</button>
+        <button type="button" class="earth-btn earth-repair" id="earthRepair">🛠️ إصلاح الكوكب</button>
         <div class="earth-log" id="earthLog">اسحب للتدوير · عجلة الماوس للزوم · اضغط على الكوكب لإطلاق الليزر</div>
       </div>
     </div>
@@ -6842,6 +6998,7 @@ function buildEarth(body){
     az:2.13,pol:1.1,dist:4.4,tAz:2.13,tPol:1.1,tDist:4.4,
     autoRotate:!earthReduced,lastInteract:0,beams:[],rings:[],sats:[],
     seqDone:false,seqTimers:[],labels:[],mode:'globe',map:null,mapMarker:null,mapSize:'',
+    integrity:100,scorchMarkers:[],debris:[],warned:{},
   };
   runHackSequence(st);
   initEarthScene(st);
@@ -6858,6 +7015,7 @@ function buildEarth(body){
   body.querySelector('#earthZoomIn').addEventListener('click',()=>{st.tDist=Math.max(2.05,st.tDist*.78);st.lastInteract=Date.now();});
   body.querySelector('#earthZoomOut').addEventListener('click',()=>{st.tDist=Math.min(7,st.tDist*1.28);st.lastInteract=Date.now();});
   body.querySelector('#earthReset').addEventListener('click',()=>resetEarthView(st));
+  body.querySelector('#earthRepair').addEventListener('click',()=>repairEarth(st));
   return st;
 }
 
@@ -6869,6 +7027,11 @@ function updateEarthHud(st){
   st.body.querySelector('#earthThreatFill').style.width=threat+'%';
   st.body.querySelector('#earthThreatLbl').textContent=
     threat>=80?'☠ أقصى تهديد':threat>=55?'🔴 عالي جداً':threat>=30?'🟠 عالي':threat>=12?'🟡 متوسط':'منخفض';
+  const ig=Math.max(0,Math.round(st.integrity));
+  const igEl=st.body.querySelector('#earthIntegrity');if(igEl)igEl.textContent=ig+'%';
+  const igFill=st.body.querySelector('#earthIntegrityFill');
+  if(igFill){igFill.style.width=ig+'%';
+    igFill.style.background=ig>60?'linear-gradient(90deg,#1d7a4a,#39ff88)':ig>30?'linear-gradient(90deg,#b45309,#f5c451)':'linear-gradient(90deg,#7f1d1d,#ff2e4d)';}
 }
 
 function runHackSequence(st){
@@ -6920,8 +7083,9 @@ function initEarthScene(st){
   box.appendChild(renderer.domElement);
   const scene=new THREE.Scene();
   const cam=new THREE.PerspectiveCamera(45,1,.1,100);
-  scene.add(new THREE.AmbientLight(0xffffff,.95));
-  const sun=new THREE.DirectionalLight(0xffffff,.7);sun.position.set(5,3,4);scene.add(sun);
+  scene.add(new THREE.AmbientLight(0xbfd9ff,.52));
+  scene.add(new THREE.HemisphereLight(0xcfe8ff,0x1a2a3a,.35));
+  const sun=new THREE.DirectionalLight(0xfff2dd,1.25);sun.position.set(5,2.6,3.4);scene.add(sun);
 
   /* stars */
   const starPts=[];
@@ -6936,16 +7100,23 @@ function initEarthScene(st){
   scene.add(new THREE.Points(starGeo,new THREE.PointsMaterial({color:0xcfe8ff,size:.05,transparent:true,opacity:.85})));
 
   const globe=new THREE.Group();scene.add(globe);
-  const earthMesh=new THREE.Mesh(new THREE.SphereGeometry(EARTH_R,64,48),
-    new THREE.MeshPhongMaterial({map:earthTexture(),shininess:18,specular:new THREE.Color(0x224455)}));
+  st.texKit=earthTexture();
+  const earthMesh=new THREE.Mesh(new THREE.SphereGeometry(EARTH_R,72,54),
+    new THREE.MeshPhongMaterial({map:st.texKit.tex,bumpMap:st.texKit.bump,bumpScale:.028,
+      specularMap:st.texKit.spec,specular:new THREE.Color(0x8fc8ee),shininess:26}));
   globe.add(earthMesh);
   st.earthMesh=earthMesh;
+  /* drifting cloud layer */
+  const clouds=new THREE.Mesh(new THREE.SphereGeometry(EARTH_R*1.012,56,42),
+    new THREE.MeshPhongMaterial({map:cloudTexture(),transparent:true,opacity:.85,depthWrite:false}));
+  globe.add(clouds);st.clouds=clouds;
   /* atmosphere fresnel */
   const atmo=new THREE.Mesh(new THREE.SphereGeometry(EARTH_R*1.14,48,48),new THREE.ShaderMaterial({
     vertexShader:'varying vec3 vN;void main(){vN=normalize(normalMatrix*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}',
-    fragmentShader:'varying vec3 vN;void main(){float i=pow(0.72-dot(vN,vec3(0.0,0.0,1.0)),2.4);gl_FragColor=vec4(0.15,0.55,1.0,1.0)*i*1.15;}',
+    uniforms:{uColor:{value:new THREE.Color(0.15,0.55,1.0)}},
+    fragmentShader:'uniform vec3 uColor;varying vec3 vN;void main(){float i=pow(0.72-dot(vN,vec3(0.0,0.0,1.0)),2.4);gl_FragColor=vec4(uColor,1.0)*i*1.15;}',
     blending:THREE.AdditiveBlending,side:THREE.BackSide,transparent:true,depthWrite:false}));
-  scene.add(atmo);
+  scene.add(atmo);st.atmoMat=atmo.material;
   /* red threat ring around equator */
   const ring=new THREE.Mesh(new THREE.TorusGeometry(EARTH_R*1.28,.006,8,160),
     new THREE.MeshBasicMaterial({color:0xff2e4d,transparent:true,opacity:.55}));
@@ -7005,6 +7176,7 @@ function earthCamPos(st){
   const sp=Math.sin(st.pol);
   return new THREE.Vector3(st.dist*sp*Math.sin(st.az),st.dist*Math.cos(st.pol),st.dist*sp*Math.cos(st.az));
 }
+function tNowMs(){return Date.now();}
 function earthLoop(st){
   if(st.dead)return;
   st.raf=requestAnimationFrame(()=>earthLoop(st));
@@ -7029,6 +7201,17 @@ function earthLoop(st){
     s.sat.lookAt(0,0,0);
   });
   if(st.threatRing)st.threatRing.rotation.z=now*.15;
+  if(st.clouds&&!earthReduced)st.clouds.rotation.y=now*.006;
+  st.debris=st.debris.filter(d=>{
+    const age=(tNowMs()-d.born)/1100;
+    if(age>=1){st.scene.remove(d.pts);d.pts.geometry.dispose();return false;}
+    const pos=d.pts.geometry.attributes.position;
+    for(let i=0;i<d.vel.length;i++){
+      pos.array[i*3]+=d.vel[i].x*.016;pos.array[i*3+1]+=d.vel[i].y*.016;pos.array[i*3+2]+=d.vel[i].z*.016;
+    }
+    pos.needsUpdate=true;d.pts.material.opacity=.95*(1-age);
+    return true;
+  });
   /* beams + rings fade */
   const tNow=Date.now();
   st.beams=st.beams.filter(b=>{
@@ -7076,6 +7259,7 @@ function flyToRegion(st,r,btn){
   showRegionInfo(st,r);
   earthLog(st,'🛰️ جاري الطيران إلى '+r.name+'…');
   beep(740,.07,'sine',.03);
+  document.dispatchEvent(new CustomEvent('ds-region',{detail:{name:r.name}}));
 }
 function resetEarthView(st){
   if(st.mode==='map')toggleEarthMap(st,false);
@@ -7083,6 +7267,103 @@ function resetEarthView(st){
   st.body.querySelector('#earthInfo').classList.remove('show');
   st.body.querySelectorAll('#earthRegions button').forEach(b=>b.classList.remove('on'));
   earthLog(st,'🌍 رجعنا لعرض الكوكب الكامل.');
+}
+
+
+/* ---------- planetary damage (persistent scorch on the globe texture) ---------- */
+function scorchAt(st,lat,lng,power){
+  const kit=st.texKit;if(!kit)return;
+  const x=kit.ctx,W=kit.W,H=kit.H;
+  const cx=(lng+180)/360*W, cy=(90-lat)/180*H;
+  const R=(26+power*16)*(0.8+Math.random()*.5);
+  const draw=(ox)=>{
+    /* glowing cracks radiating */
+    x.save();x.translate(cx+ox,cy);
+    for(let i=0;i<9;i++){
+      const a=Math.random()*Math.PI*2,len=R*(1.1+Math.random()*1.5);
+      x.beginPath();x.moveTo(0,0);
+      let px0=0,py0=0;
+      for(let seg=1;seg<=4;seg++){
+        px0+=Math.cos(a+(Math.random()-.5)*.7)*len/4;
+        py0+=Math.sin(a+(Math.random()-.5)*.7)*len/4;
+        x.lineTo(px0,py0);
+      }
+      x.strokeStyle='rgba(255,'+(90+Math.random()*70|0)+',20,'+(.55+Math.random()*.4)+')';
+      x.lineWidth=1.6+Math.random()*2.2;x.shadowColor='#ff5a1f';x.shadowBlur=9;x.stroke();
+    }
+    x.shadowBlur=0;
+    /* scorch crater */
+    const g=x.createRadialGradient(0,0,0,0,0,R);
+    g.addColorStop(0,'rgba(8,4,2,.97)');g.addColorStop(.45,'rgba(26,10,4,.94)');
+    g.addColorStop(.72,'rgba(90,32,8,.82)');g.addColorStop(.9,'rgba(255,92,26,.5)');
+    g.addColorStop(1,'rgba(255,92,26,0)');
+    x.fillStyle=g;x.beginPath();
+    for(let a=0;a<=Math.PI*2+.1;a+=.35){
+      const rr=R*(0.82+Math.sin(a*3+cx)*.14+Math.random()*.1);
+      const vx=Math.cos(a)*rr,vy=Math.sin(a)*rr*.82;
+      a===0?x.moveTo(vx,vy):x.lineTo(vx,vy);
+    }
+    x.closePath();x.fill();
+    /* molten core */
+    const core=x.createRadialGradient(0,0,0,0,0,R*.34);
+    core.addColorStop(0,'rgba(255,214,120,.95)');core.addColorStop(.6,'rgba(255,110,30,.8)');
+    core.addColorStop(1,'rgba(255,110,30,0)');
+    x.fillStyle=core;x.beginPath();x.arc(0,0,R*.34,0,7);x.fill();
+    x.restore();
+  };
+  draw(0);
+  if(cx<R*2.4)draw(W); if(cx>W-R*2.4)draw(-W); /* wrap seam */
+  kit.refresh();
+}
+function applyDamage(st,lat,lng,power){
+  scorchAt(st,lat,lng,power);
+  const dmg=1.5+power*.85+Math.min(2.2,st.combo*.28);
+  st.integrity=Math.max(0,st.integrity-dmg);
+  updateEarthHud(st);
+  /* atmosphere reddens as the planet burns */
+  if(st.atmoMat){
+    const t=1-st.integrity/100;
+    st.atmoMat.uniforms.uColor.value.setRGB(.15+t*.95,.55-t*.38,1-t*.82);
+  }
+  if(st.threatRing)st.threatRing.material.opacity=.45+(1-st.integrity/100)*.55;
+  const ig=Math.round(st.integrity);
+  const warn=(key,msg)=>{if(!st.warned[key]){st.warned[key]=1;earthLog(st,msg);
+    if(typeof notify==='function')notify('🌍 HACK THE EARTH',msg);}};
+  if(ig<=75&&ig>50)warn('w75','⚠️ سلامة الكوكب '+ig+'% — الحرائق بتنتشر على السطح (محاكاة)');
+  if(ig<=50&&ig>25)warn('w50','🔴 سلامة الكوكب '+ig+'% — الغلاف الجوي بيحمرّ والشقوق بتكبر!');
+  if(ig<=25&&ig>0){warn('w25','☠ سلامة الكوكب '+ig+'% بس — الكوكب على وشك الانهيار! دوس «إصلاح الكوكب» لو عايز ترجعه');
+    if(!earthReduced){st.wrap.classList.add('earth-critical');}}
+  if(ig<=0){warn('w0','💀 سلامة الكوكب 0% — الكوكب اتدمر في المحاكاة. دوس «إصلاح الكوكب» عشان ترجعه للحياة');
+    beep(140,.5,'sawtooth',.06);setTimeout(()=>beep(90,.7,'sawtooth',.06),220);}
+  document.dispatchEvent(new CustomEvent('ds-strike',{detail:{strikes:st.strikes,combo:st.combo,integrity:ig,lat,lng}}));
+}
+function repairEarth(st){
+  st.integrity=100;st.warned={};
+  if(st.texKit){st.texKit.drawBase();st.texKit.refresh();}
+  if(st.atmoMat)st.atmoMat.uniforms.uColor.value.setRGB(.15,.55,1);
+  if(st.threatRing)st.threatRing.material.opacity=.55;
+  st.wrap.classList.remove('earth-critical');
+  st.scorchMarkers.forEach(m=>{if(st.map)st.map.removeLayer(m);});
+  st.scorchMarkers=[];
+  updateEarthHud(st);
+  earthLog(st,'🛠️ تم إصلاح الكوكب — سلامة الكوكب رجعت 100% والحرائق انطفت.');
+  beep(660,.09,'sine',.04);setTimeout(()=>beep(990,.12,'sine',.04),110);
+  document.dispatchEvent(new CustomEvent('ds-repair',{detail:{}}));
+}
+function spawnDebris(st,target){
+  const N=90,pos=new Float32Array(N*3),vel=[];
+  const n=target.clone().normalize();
+  for(let i=0;i<N;i++){
+    pos[i*3]=target.x;pos[i*3+1]=target.y;pos[i*3+2]=target.z;
+    const spread=new THREE.Vector3((Math.random()-.5)*.9,(Math.random()-.5)*.9,(Math.random()-.5)*.9);
+    vel.push(n.clone().multiplyScalar(.35+Math.random()*.85).add(spread.multiplyScalar(.55)));
+  }
+  const geo=new THREE.BufferGeometry();
+  geo.setAttribute('position',new THREE.BufferAttribute(pos,3));
+  const pts=new THREE.Points(geo,new THREE.PointsMaterial({color:0xffa53c,size:.035,
+    transparent:true,opacity:.95,blending:THREE.AdditiveBlending,depthWrite:false}));
+  st.scene.add(pts);
+  st.debris.push({pts,vel,born:Date.now()});
 }
 
 function fireLaser(st,targetVec){
@@ -7134,8 +7415,10 @@ function fireLaser(st,targetVec){
   st.lastStrike=now;st.strikes++;
   updateEarthHud(st);
   const ll=vecToLatLng(target);
+  spawnDebris(st,target);
+  applyDamage(st,ll.lat,ll.lng,1+Math.min(2,st.combo*.22));
   st.body.querySelector('#earthCoords').textContent=
-    'LAT '+ll.lat.toFixed(2)+'° · LNG '+ll.lng.toFixed(2)+'° · HIT 🔴';
+    'LAT '+ll.lat.toFixed(2)+'° · LNG '+ll.lng.toFixed(2)+'° · HIT 🔴 · سلامة '+Math.round(st.integrity)+'%';
   if(targetVec)earthLog(st,'🔴 إصابة مباشرة عند '+ll.lat.toFixed(1)+'°, '+ll.lng.toFixed(1)+'° — كومبو ×'+st.combo+' (محاكاة)');
   if(!earthReduced){st.wrap.classList.remove('earth-shake');void st.wrap.offsetWidth;st.wrap.classList.add('earth-shake');}
   beep(1500,.07,'sawtooth',.035);setTimeout(()=>beep(320,.12,'sawtooth',.03),60);
@@ -7227,7 +7510,8 @@ openApp=function(id){
 };
 window.__osOpenApp=openApp;
 window.__earthFire=()=>earthState?fireLaser(earthState):null;
-window.__earthState=()=>earthState?{strikes:earthState.strikes,combo:earthState.combo,
+window.__earthRepair=()=>earthState?repairEarth(earthState):null;
+window.__earthState=()=>earthState?{strikes:earthState.strikes,combo:earthState.combo,integrity:earthState.integrity,scorch:earthState.scorchMarkers.length,
   dist:earthState.dist,tDist:earthState.tDist,seqDone:earthState.seqDone,noThree:!!earthState.noThree}:null;
 window.__earthFly=i=>{if(earthState&&EARTH_REGIONS[i])flyToRegion(earthState,EARTH_REGIONS[i],null);};
 window.__earthReset=()=>earthState&&resetEarthView(earthState);
@@ -7337,8 +7621,8 @@ function initEarthMap(st){
     'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
     {maxZoom:19,attribution:'صور الأقمار © Esri — Esri, Maxar, Earthstar Geographics'});
   st.tileLayer.addTo(map);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_only_labels/{z}/{x}/{y}{r}.png',
-    {maxZoom:19,subdomains:'abcd',attribution:'© OpenStreetMap © CARTO'}).addTo(map);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',
+    {maxZoom:19,maxNativeZoom:15,attribution:'التسميات © Esri — Esri, HERE, Garmin, © OpenStreetMap contributors'}).addTo(map);
   st.map=map;
   const coords=st.body.querySelector('#earthCoords');
   const showCoords=(lat,lng)=>{
@@ -7364,6 +7648,7 @@ function flyToPlace(st,pl,btn){
     setMapMarker(st,pl);
     st.body.querySelectorAll('#earthPlaces button').forEach(b=>b.classList.toggle('on',b===btn));
     earthLog(st,'🛰️ '+pl.name+' — صورة قمر صناعي حقيقية. قرّب أكتر أو اضغط لإطلاق الليزر (محاكاة).');
+    document.dispatchEvent(new CustomEvent('ds-place',{detail:{name:pl.name}}));
     beep(990,.07,'sine',.03);
   };
   if(st.mode!=='map')toggleEarthMap(st,true).then(ok=>{if(ok)setTimeout(go,150);});
@@ -7392,7 +7677,13 @@ function fireLaserMap(st,latlng){
   updateEarthHud(st);
   st.body.querySelector('#earthCoords').textContent=
     'LAT '+target.lat.toFixed(4)+'° · LNG '+target.lng.toFixed(4)+'° · HIT 🔴';
-  earthLog(st,'🔴 ضربة ليزر على الخريطة الحقيقية عند '+target.lat.toFixed(3)+'°, '+target.lng.toFixed(3)+'° — كومبو ×'+st.combo+' (محاكاة)');
+  const scorch=L.circleMarker([target.lat,target.lng],{radius:16+Math.min(14,st.combo*2),
+    color:'#ff5a1f',weight:2.5,fillColor:'#140a04',fillOpacity:.82}).addTo(st.map);
+  scorch.bindTooltip('🔥 منطقة محروقة (محاكاة) — سلامة الكوكب '+Math.round(st.integrity)+'%',
+    {direction:'top',offset:[0,-14]});
+  st.scorchMarkers.push(scorch);
+  applyDamage(st,target.lat,target.lng,1+Math.min(2,st.combo*.22));
+  earthLog(st,'🔴 ضربة ليزر على الخريطة الحقيقية عند '+target.lat.toFixed(3)+'°, '+target.lng.toFixed(3)+'° — كومبو ×'+st.combo+' · سلامة الكوكب '+Math.round(st.integrity)+'% (محاكاة)');
   if(!earthReduced){st.wrap.classList.remove('earth-shake');void st.wrap.offsetWidth;st.wrap.classList.add('earth-shake');}
   beep(1500,.07,'sawtooth',.035);setTimeout(()=>beep(320,.12,'sawtooth',.03),60);
   if(typeof v5RecordAudit==='function')v5RecordAudit('earth-laser-map','strike '+st.strikes);
@@ -7461,6 +7752,290 @@ document.addEventListener('keydown',e=>{
 if(typeof v5RecordAudit==='function')v5RecordAudit('v6-loaded','hack-the-earth ready');
 })();
 /* DARK-SECTOR-V6-JS:END */
+/* DARK-SECTOR-V7-JS:START */
+/* ================= DARK SECTOR v7 — operator XP, badges, themes, sound ================= */
+(function(){
+'use strict';
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- operator profile (persisted) ---------- */
+const OP_KEY='darksector.operator';
+let op={xp:0,badges:[],stats:{strikes:0,maxCombo:0,regions:0,places:0,apps:0,commands:0,repairs:0,lowestIntegrity:100}};
+try{const saved=JSON.parse(localStorage.getItem(OP_KEY)||'null');
+  if(saved)op=Object.assign(op,saved,{stats:Object.assign(op.stats,saved.stats||{})});}catch(e){}
+const saveOp=()=>{try{localStorage.setItem(OP_KEY,JSON.stringify(op));}catch(e){}};
+const levelOf=xp=>Math.floor(Math.sqrt(xp/50))+1;
+const xpForLevel=l=>50*(l-1)*(l-1);
+const TITLES=['مبتدئ الظل','مراقب القطاع','مشغّل معتمد','صياد الإشارات','سيد الأقمار','قائد المنطقة المظلمة','أسطورة القطاع صفر'];
+const titleOf=l=>TITLES[Math.min(TITLES.length-1,l-1)];
+
+/* ---------- sound design (synth, gated by the OS sound toggle) ---------- */
+function dsTone(freq0,freq1,dur,type,vol,delay){
+  if(typeof soundOn==='undefined'||!soundOn)return;
+  try{
+    audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();
+    const t0=audioCtx.currentTime+(delay||0);
+    const o=audioCtx.createOscillator(),g=audioCtx.createGain();
+    o.type=type||'sine';o.frequency.setValueAtTime(freq0,t0);
+    o.frequency.exponentialRampToValueAtTime(Math.max(30,freq1),t0+dur);
+    g.gain.setValueAtTime(vol||.04,t0);
+    g.gain.exponentialRampToValueAtTime(.001,t0+dur);
+    o.connect(g);g.connect(audioCtx.destination);o.start(t0);o.stop(t0+dur+.02);
+  }catch(e){}
+}
+const dsSound={
+  laser(){dsTone(1900,180,.22,'sawtooth',.028);dsTone(320,60,.3,'triangle',.05,.03);},
+  badge(){[880,1174,1568].forEach((f,i)=>dsTone(f,f,.16,'sine',.045,i*.09));},
+  levelup(){[523,659,784,1046].forEach((f,i)=>dsTone(f,f,.22,'triangle',.05,i*.11));},
+  alarm(){dsTone(740,740,.16,'square',.035);dsTone(740,740,.16,'square',.035,.2);},
+  repair(){[392,523,659].forEach((f,i)=>dsTone(f,f,.18,'sine',.04,i*.1));},
+  boot(){dsTone(196,392,.5,'triangle',.04);dsTone(392,784,.5,'triangle',.035,.18);},
+};
+window.__dsSound=dsSound;
+
+/* ---------- achievements ---------- */
+const BADGES=[
+  {id:'first-strike',icon:'🔴',name:'أول ضربة',desc:'أطلق أول ليزر على الكوكب',xp:20,ok:()=>op.stats.strikes>=1},
+  {id:'strikes-10',icon:'💥',name:'قصف مداري',desc:'10 ضربات ليزر',xp:40,ok:()=>op.stats.strikes>=10},
+  {id:'strikes-37',icon:'☄️',name:'مطر النار',desc:'37 ضربة ليزر',xp:80,ok:()=>op.stats.strikes>=37},
+  {id:'strikes-100',icon:'🌋',name:'نهاية العالم',desc:'100 ضربة ليزر',xp:200,ok:()=>op.stats.strikes>=100},
+  {id:'combo-5',icon:'⚡',name:'كومبو ناري',desc:'كومبو ×5',xp:50,ok:()=>op.stats.maxCombo>=5},
+  {id:'combo-10',icon:'🔥',name:'لا يرحم',desc:'كومبو ×10',xp:120,ok:()=>op.stats.maxCombo>=10},
+  {id:'burn-50',icon:'🌍',name:'نصف الكوكب',desc:'نزّل سلامة الكوكب تحت 50%',xp:70,ok:()=>op.stats.lowestIntegrity<50},
+  {id:'burn-0',icon:'💀',name:'مدمر العوالم',desc:'وصّل سلامة الكوكب لـ0%',xp:250,ok:()=>op.stats.lowestIntegrity<=0},
+  {id:'repair',icon:'🛠️',name:'المنقذ',desc:'أصلح الكوكب بعد تدميره',xp:60,ok:()=>op.stats.repairs>=1},
+  {id:'explorer',icon:'🧭',name:'مستكشف',desc:'زور 5 مناطق من الكوكب',xp:50,ok:()=>op.stats.regions>=5},
+  {id:'satellite',icon:'🛰️',name:'عين القمر',desc:'شوف 5 أماكن حقيقية بالأقمار',xp:50,ok:()=>op.stats.places>=5},
+  {id:'apps-10',icon:'🖥️',name:'مشغّل نشط',desc:'افتح 10 تطبيقات',xp:40,ok:()=>op.stats.apps>=10},
+  {id:'cmds-25',icon:'🐧',name:'سيد التيرمينال',desc:'نفّذ 25 أمر',xp:60,ok:()=>op.stats.commands>=25},
+  {id:'level-5',icon:'🏆',name:'قائد القطاع',desc:'اوصل للمستوى 5',xp:100,ok:()=>levelOf(op.xp)>=5},
+];
+function gainXp(n,why){
+  const before=levelOf(op.xp);
+  op.xp+=n;saveOp();updateWidget();
+  const after=levelOf(op.xp);
+  if(after>before){
+    dsSound.levelup();
+    if(typeof notify==='function')notify('🏆 مستوى جديد!','وصلت للمستوى '+after+' — '+titleOf(after)+' (+'+n+' XP'+(why?' · '+why:'')+')');
+    if(typeof v5RecordAudit==='function')v5RecordAudit('operator-level','level '+after);
+  }
+  checkBadges();
+}
+function checkBadges(){
+  let changed=false;
+  BADGES.forEach(b=>{
+    if(!op.badges.includes(b.id)&&b.ok()){
+      op.badges.push(b.id);changed=true;
+      dsSound.badge();
+      if(typeof notify==='function')notify(b.icon+' إنجاز جديد: '+b.name,b.desc+' · +'+b.xp+' XP');
+      op.xp+=b.xp;
+      if(typeof v5RecordAudit==='function')v5RecordAudit('badge',b.id);
+    }
+  });
+  if(changed){saveOp();updateWidget();}
+}
+
+/* ---------- event wiring ---------- */
+document.addEventListener('ds-strike',e=>{
+  const d=e.detail||{};
+  op.stats.strikes++;op.stats.maxCombo=Math.max(op.stats.maxCombo,d.combo||0);
+  if(typeof d.integrity==='number')op.stats.lowestIntegrity=Math.min(op.stats.lowestIntegrity,d.integrity);
+  saveOp();dsSound.laser();
+  if(d.integrity<=25&&d.integrity>0)dsSound.alarm();
+  gainXp(5,'ضربة ليزر');
+});
+document.addEventListener('ds-repair',()=>{op.stats.repairs++;saveOp();dsSound.repair();gainXp(15,'إصلاح الكوكب');});
+document.addEventListener('ds-region',()=>{op.stats.regions++;saveOp();gainXp(8,'استكشاف منطقة');});
+document.addEventListener('ds-place',()=>{op.stats.places++;saveOp();gainXp(8,'مكان حقيقي');});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Enter'&&e.target&&(e.target.id==='companyInput'||e.target.id==='termInput'||e.target.classList.contains('term-input'))){
+    if(e.target.value&&e.target.value.trim()){op.stats.commands++;saveOp();gainXp(2,'أمر');}
+  }
+},true);
+
+/* ---------- themes: cyber purple + toxic ---------- */
+if(typeof THEMES!=='undefined'){
+  THEMES.purple={accent:'#b26bff',teal:'#e879f9'};
+  THEMES.toxic={accent:'#a3e635',teal:'#facc15'};
+}
+
+/* ---------- desktop widget ---------- */
+const desktopEl=document.getElementById('desktop');
+let widget=null;
+function buildWidget(){
+  if(!desktopEl||document.getElementById('dsWidget'))return;
+  widget=document.createElement('button');widget.type='button';widget.id='dsWidget';
+  widget.title='ملف المشغّل — دوس للفتح';
+  widget.innerHTML=`<div class="dsw-head"><span class="dsw-ava">💀</span>
+    <div><b id="dswTitle"></b><small id="dswLevel"></small></div>
+    <span class="dsw-clock" id="dswClock"></span></div>
+    <div class="dsw-bar"><div class="dsw-fill" id="dswFill"></div></div>
+    <div class="dsw-row"><span id="dswXp"></span><span id="dswBadges"></span><span id="dswEarth"></span></div>`;
+  widget.addEventListener('click',()=>openApp('operator'));
+  desktopEl.appendChild(widget);
+  updateWidget();
+  setInterval(()=>{
+    const c=document.getElementById('dswClock');
+    if(c)c.textContent=new Date().toLocaleTimeString('ar-EG',{hour:'2-digit',minute:'2-digit'});
+    const es=window.__earthState?window.__earthState():null;
+    const ee=document.getElementById('dswEarth');
+    if(ee)ee.textContent=es?'🌍 سلامة الكوكب '+Math.round(es.integrity)+'%':'';
+  },1000);
+}
+function updateWidget(){
+  const l=levelOf(op.xp);
+  const t=document.getElementById('dswTitle'),lv=document.getElementById('dswLevel'),
+        f=document.getElementById('dswFill'),xp=document.getElementById('dswXp'),
+        bd=document.getElementById('dswBadges');
+  if(!t)return;
+  t.textContent=titleOf(l);lv.textContent='المستوى '+l;
+  const cur=op.xp-xpForLevel(l),need=xpForLevel(l+1)-xpForLevel(l);
+  f.style.width=Math.min(100,cur/need*100)+'%';
+  xp.textContent='⭐ '+op.xp+' XP';
+  bd.textContent='🏆 '+op.badges.length+'/'+BADGES.length+' إنجاز';
+}
+
+/* ---------- operator app ---------- */
+APPS.operator={icon:'🏆',name:'ملف المشغّل',w:760,h:680};
+function buildOperator(body){
+  const l=levelOf(op.xp),cur=op.xp-xpForLevel(l),need=xpForLevel(l+1)-xpForLevel(l);
+  const st=op.stats;
+  body.innerHTML=`
+  <div class="op-wrap">
+    <div class="op-hero">
+      <div class="op-ring"><span>${l}</span><small>مستوى</small></div>
+      <div class="op-hero-txt"><h3>💀 ${titleOf(l)}</h3>
+        <p>مشغّل المنطقة المظلمة — ⭐ ${op.xp} XP · باقي ${need-cur} XP للمستوى ${l+1}</p>
+        <div class="op-bar"><div class="op-fill" style="width:${Math.min(100,cur/need*100)}%"></div></div>
+      </div>
+    </div>
+    <div class="op-stats">
+      <div><b>${st.strikes}</b><small>🔴 ضربة ليزر</small></div>
+      <div><b>×${st.maxCombo}</b><small>⚡ أعلى كومبو</small></div>
+      <div><b>${st.lowestIntegrity}%</b><small>🌍 أقل سلامة كوكب</small></div>
+      <div><b>${st.repairs}</b><small>🛠️ إصلاح كوكب</small></div>
+      <div><b>${st.regions+st.places}</b><small>🧭 منطقة ومكان</small></div>
+      <div><b>${st.commands}</b><small>🐧 أمر منفّذ</small></div>
+    </div>
+    <h4 class="op-h">🏆 الإنجازات (${op.badges.length}/${BADGES.length})</h4>
+    <div class="op-badges">
+      ${BADGES.map(b=>{const got=op.badges.includes(b.id);
+        return `<div class="op-badge${got?' got':''}" title="${b.desc}">
+          <span class="op-badge-ic">${got?b.icon:'🔒'}</span>
+          <b>${b.name}</b><small>${b.desc}</small><em>+${b.xp} XP</em></div>`;}).join('')}
+    </div>
+    <h4 class="op-h">🎨 ثيمات سريعة</h4>
+    <div class="op-themes">
+      ${[['red','🩸 أحمر دموي'],['green','☣️ أخضر سام'],['purple','🔮 بنفسجي سايبر'],['toxic','🧪 توكسيك'],['cyan','🧊 سماوي'],['gold','👑 ذهبي']]
+        .map(([n,label])=>`<button type="button" class="op-theme" data-theme="${n}">${label}</button>`).join('')}
+    </div>
+    <p class="op-note">الإنجازات والـXP بتتحفظ على جهازك. كل ضربة ليزر وأمر واستكشاف بيقرّبك من لقب «أسطورة القطاع صفر».</p>
+  </div>`;
+  body.querySelectorAll('.op-theme').forEach(b=>b.addEventListener('click',()=>{
+    applyTheme(b.dataset.theme,true);
+    if(typeof notify==='function')notify('🎨 الثيم اتغير','ثيم «'+b.textContent.trim()+'» اشتغل في كل المنطقة المظلمة.');
+    gainXp(3,'ثيم جديد');
+  }));
+}
+function openOperator(){
+  closeMenus();
+  const existing=wins.get('operator');
+  if(existing){
+    if(existing.min){existing.min=false;existing.el.classList.remove('minimized');}
+    focusWin('operator');afterWinShown('operator');
+    buildOperator(existing.body);return existing;
+  }
+  const w=createWin('operator',APPS.operator.name,APPS.operator.icon,{w:APPS.operator.w,h:APPS.operator.h});
+  buildOperator(w.body);
+  afterWinShown('operator');
+  return w;
+}
+const v7OrigOpenApp=openApp;
+openApp=function(id){
+  op.stats.apps++;saveOp();checkBadges();
+  if(id==='operator')return openOperator();
+  return v7OrigOpenApp(id);
+};
+window.__osOpenApp=openApp;
+window.__operatorState=()=>({xp:op.xp,level:levelOf(op.xp),badges:op.badges.slice(),stats:Object.assign({},op.stats)});
+
+/* desktop icon + start menu */
+(function(){
+  const desk=document.getElementById('deskIcons'),sm=document.getElementById('smApps');
+  if(desk&&!desk.querySelector('[data-app="operator"]')){
+    const b=document.createElement('button');b.type='button';b.className='desk-icon';b.dataset.app='operator';
+    b.innerHTML='<span class="dic">🏆</span><span class="dlb">ملف المشغّل</span>';
+    b.addEventListener('click',()=>openApp('operator'));
+    desk.appendChild(b);
+  }
+  if(sm&&!sm.querySelector('[data-app="operator"]')){
+    const b=document.createElement('button');b.type='button';b.className='sm-app';b.dataset.app='operator';
+    b.innerHTML='<span class="sic">🏆</span>ملف المشغّل والإنجازات';
+    b.addEventListener('click',()=>openApp('operator'));
+    sm.appendChild(b);
+  }
+})();
+
+/* shortcuts overlay + Alt+E / Alt+O */
+(function(){
+  const tbl=document.querySelector('#shortcuts table');
+  if(tbl&&!tbl.querySelector('.v7-row')){
+    tbl.insertAdjacentHTML('beforeend',
+      '<tr class="v7-row"><td><kbd>Alt</kbd>+<kbd>E</kbd></td><td>🌍 HACK THE EARTH</td></tr>'
+      +'<tr class="v7-row"><td><kbd>Alt</kbd>+<kbd>O</kbd></td><td>🏆 ملف المشغّل والإنجازات</td></tr>'
+      +'<tr class="v7-row"><td><kbd>6</kbd></td><td>🌍 HACK THE EARTH</td></tr>');
+  }
+  document.addEventListener('keydown',e=>{
+    const tag=(e.target.tagName||'').toLowerCase();
+    if(tag==='input'||tag==='textarea'||tag==='select'||e.target.isContentEditable)return;
+    if(typeof unlocked!=='undefined'&&!unlocked)return;
+    if(e.altKey&&(e.key==='e'||e.key==='E')){e.preventDefault();openApp('earth');}
+    else if(e.altKey&&(e.key==='o'||e.key==='O')){e.preventDefault();openApp('operator');}
+    else if(e.key==='6'&&!e.altKey&&!e.ctrlKey&&!e.metaKey){e.preventDefault();openApp('earth');}
+  },true);
+})();
+
+/* Linux commands */
+COMMANDS['operator']=function(){
+  openApp('operator');
+  const l=levelOf(op.xp);
+  return '🏆 '+titleOf(l)+' — المستوى '+l+' · ⭐ '+op.xp+' XP · إنجازات '+op.badges.length+'/'+BADGES.length;
+};
+COMMANDS['achievements']=function(){
+  return '🏆 إنجازات المشغّل ('+op.badges.length+'/'+BADGES.length+')\n'
+    +BADGES.map(b=>(op.badges.includes(b.id)?'[✓] ':'[ ] ')+b.icon+' '+b.name+' — '+b.desc+' (+'+b.xp+' XP)').join('\n');
+};
+if(typeof MAN!=='undefined'){
+  MAN['operator']=['operator','يفتح ملف المشغّل: المستوى والـXP والإنجازات والثيمات.'];
+  MAN['achievements']=['achievements','يعرض إنجازات المشغّل وحالة كل إنجاز.'];
+}
+if(typeof V4_CATEGORIES!=='undefined'){
+  const row=V4_CATEGORIES.find(([name])=>name==='💀 المنطقة المظلمة');
+  if(row)['operator','achievements'].forEach(c=>{if(!row[1].includes(c))row[1].push(c);});
+}
+window.__v5CommandCount=Object.keys(COMMANDS).length;
+
+/* company terminal: badges */
+const v7OrigCompanyRun=runCompanyLine;
+runCompanyLine=async function(line){
+  const first=(String(line||'').trim().split(/\s+/)[0]||'').toLowerCase();
+  if(first==='badges'||first==='operator'){
+    companyPrint('root@dark-sector:~# '+line,'t-cmd');
+    if(line.trim()){companyShell.history.unshift(line.trim());companyShell.histIdx=-1;}
+    openApp('operator');
+    companyPrint('🏆 '+titleOf(levelOf(op.xp))+' — مستوى '+levelOf(op.xp)+' · '+op.xp+' XP · إنجازات '+op.badges.length+'/'+BADGES.length,'t-warn');
+    return;
+  }
+  await v7OrigCompanyRun(line);
+  if(first==='help')companyPrint('  '+'badges'.padEnd(34,' ')+' 🏆 ملف المشغّل والإنجازات والـXP');
+};
+window.__osCompanyRun=runCompanyLine;
+
+buildWidget();
+checkBadges();
+if(typeof v5RecordAudit==='function')v5RecordAudit('v7-loaded','operator xp/badges/themes ready');
+})();
+/* DARK-SECTOR-V7-JS:END */
 
 })();
 </script>
